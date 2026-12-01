@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b1a3a">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="민주님의 DELF B1 프랑스어 단어장 — 필수 어휘·표현과 실전 퀴즈를 매일 쌓는 모바일 단어장.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="델프 B1">
+<title>🇫🇷 델프 B1 단어장 · 민주님</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>🇫🇷</text></svg>">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,600&display=swap">
+<style>
+  :root{
+    --navy:#0b1a3a;
+    --royal:#1b3a8c;
+    --azure:#2f6fdc;
+    --azure-2:#6aa4f5;
+    --ink:#131a2e;
+    --ink-2:#3b4560;
+    --muted:#858ea6;
+    --muted-2:#a3abc2;
+    --line:#e7ecf7;
+    --bg:#f3f6fc;
+    --card:#ffffff;
+    --bleu-soft:#eaf1ff;
+    --rouge:#d43b43;
+    --rouge-soft:#fdeef0;
+    --ok:#0f8a5f;
+    --ok-soft:#e6f6ef;
+    --gold:#f4c85a;
+    --shadow:0 8px 24px rgba(16,32,74,.07), 0 1px 2px rgba(16,32,74,.05);
+    --shadow-sm:0 2px 8px rgba(16,32,74,.05);
+    --r:20px;
+    --ease:cubic-bezier(.22,.8,.3,1);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    font-family:Pretendard,"Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI",Roboto,sans-serif;
+    color:var(--ink-2);
+    background:
+      radial-gradient(760px 460px at 50% -8%, #e4ecff 0%, rgba(228,236,255,0) 70%),
+      linear-gradient(180deg,#f6f8fd 0%,#eff3fb 100%);
+    background-attachment:fixed;
+    -webkit-font-smoothing:antialiased;
+    letter-spacing:-.01em;
+  }
+  button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  a{color:inherit}
+  h1,h2,h3,h4,p,ul,li{margin:0}
+  ul{list-style:none;padding:0}
+  [hidden]{display:none!important}
+  .app{width:100%;max-width:480px;margin:0 auto;padding-bottom:calc(30px + env(safe-area-inset-bottom,0px))}
+
+  /* ── 헤더 ───────────────────────────── */
+  .hero{
+    position:relative;overflow:hidden;isolation:isolate;
+    padding:calc(20px + env(safe-area-inset-top,0px)) 18px 20px;
+    border-radius:0 0 26px 26px;color:#fff;
+    background:linear-gradient(135deg,#0a1733 0%,#173474 46%,#2a63c8 100%);
+    box-shadow:0 10px 26px rgba(14,38,92,.22);
+  }
+  .hero::before{
+    content:"";position:absolute;z-index:-1;top:-90px;right:-70px;width:230px;height:230px;border-radius:50%;
+    background:radial-gradient(circle,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 68%);
+  }
+  .hero::after{
+    content:"";position:absolute;z-index:-1;bottom:-110px;left:-70px;width:220px;height:220px;border-radius:50%;
+    background:radial-gradient(circle,rgba(106,164,245,.30) 0%,rgba(106,164,245,0) 70%);
+  }
+  .tricolor{
+    position:absolute;left:0;right:0;top:0;height:4px;
+    background:linear-gradient(90deg,#2447c6 0 33.33%,#ffffff 33.33% 66.66%,#d43b43 66.66% 100%);
+    opacity:.92;
+  }
+  .hero__eyebrow{
+    font-size:9.5px;letter-spacing:.2em;font-weight:800;
+    color:rgba(255,255,255,.58);text-transform:uppercase;margin-bottom:7px;
+  }
+  .hero__row{display:flex;align-items:flex-start;gap:10px}
+  .hero__row > div:first-child{flex:1;min-width:0}
+  .hero__title{font-size:19px;line-height:1.32;font-weight:800;letter-spacing:-.025em}
+  .hero__sub{font-size:11.5px;line-height:1.55;color:rgba(255,255,255,.78);margin-top:6px;font-weight:500}
+  .level{
+    flex:none;min-width:74px;text-align:center;padding:9px 10px 8px;border-radius:16px;
+    background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.30);
+    backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  }
+  .level b{display:block;font-size:21px;font-weight:800;letter-spacing:.01em;color:#fff;line-height:1.05;
+    font-family:"Source Serif 4",Georgia,serif}
+  .level i{display:block;font-style:normal;font-size:9px;font-weight:700;color:rgba(255,255,255,.70);margin-top:4px;letter-spacing:.08em}
+  .hero__chips{display:flex;gap:6px;margin-top:14px;flex-wrap:wrap}
+  .hchip{
+    font-size:11px;font-weight:600;color:rgba(255,255,255,.86);
+    padding:5px 9px;border-radius:999px;background:rgba(255,255,255,.13);
+    border:1px solid rgba(255,255,255,.14);
+  }
+  .hchip b{color:#fff;font-weight:800}
+
+  /* ── 요약 바 ─────────────────────────── */
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding:14px 14px 0}
+  .stat{
+    background:var(--card);border-radius:16px;padding:12px 13px 13px;
+    box-shadow:var(--shadow-sm);border:1px solid rgba(231,236,247,.9);
+  }
+  .stat--wide{grid-column:1 / -1}
+  .stat__k{display:block;font-size:10.5px;font-weight:700;color:var(--muted);letter-spacing:-.005em}
+  .stat__v{display:flex;align-items:baseline;gap:3px;margin-top:4px;font-size:21px;font-weight:800;color:var(--ink);letter-spacing:-.03em}
+  .stat__v small{font-size:11.5px;font-weight:700;color:var(--muted-2)}
+  .stat__v em{font-style:normal;font-size:11px;font-weight:700;color:var(--ok);margin-left:auto}
+  .stat--wide .stat__v{font-size:20px}
+  .bar{display:block;height:5px;margin-top:9px;border-radius:99px;background:#eef1fa;overflow:hidden}
+  .bar > i{display:block;height:100%;width:0%;border-radius:99px;transition:width .5s var(--ease);
+    background:linear-gradient(90deg,#2f6fdc,#6aa4f5)}
+  .bar--quiz > i{background:linear-gradient(90deg,#0f8a5f,#5ac9a0)}
+
+  /* ── 필터 ───────────────────────────── */
+  .filters{display:flex;gap:6px;padding:14px 14px 0;overflow-x:auto;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .fchip{
+    flex:none;font-size:12px;font-weight:700;color:#6a748d;
+    padding:8px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);
+    box-shadow:var(--shadow-sm);transition:all .18s var(--ease);
+  }
+  .fchip b{font-weight:800;color:var(--muted-2);margin-left:3px;font-size:11px}
+  .fchip.is-active{background:linear-gradient(135deg,#173474,#2f6fdc);color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(31,78,170,.26)}
+  .fchip.is-active b{color:rgba(255,255,255,.82)}
+
+  /* ── Day 세트 ───────────────────────── */
+  #sets{padding:14px 14px 0}
+  .day{margin-bottom:16px}
+  .day__head{background:var(--card);border-radius:var(--r);padding:14px 15px;box-shadow:var(--shadow);border:1px solid rgba(231,236,247,.9)}
+  .day__top{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .day__no{
+    font-size:12px;font-weight:800;color:#fff;letter-spacing:-.01em;
+    padding:3px 9px;border-radius:8px;background:linear-gradient(135deg,#173474,#2f6fdc);
+  }
+  .day__date{font-size:11.5px;font-weight:700;color:var(--muted)}
+  .day__lvl{
+    font-size:10px;font-weight:800;color:#1d4ea8;background:var(--bleu-soft);
+    border:1px solid #d6e3ff;padding:2px 7px;border-radius:99px;letter-spacing:.02em;
+  }
+  .day__prog{margin-left:auto;font-size:11px;font-weight:800;color:var(--azure);letter-spacing:-.01em}
+  .day__prog.is-done{color:var(--ok)}
+  .day__topic{margin-top:9px;font-size:13.5px;line-height:1.5;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .day__topic span{color:var(--muted);font-weight:600;font-size:12px}
+
+  /* 핵심 포인트 */
+  .points{display:grid;gap:8px;margin-top:9px}
+  .point{
+    background:linear-gradient(135deg,#f4f8ff,#eaf1ff);border:1px solid #dbe6fb;
+    border-radius:14px;padding:11px 13px;
+  }
+  .point h4{font-size:11.5px;font-weight:800;color:#1d4ea8;letter-spacing:-.01em;display:flex;align-items:center;gap:5px}
+  .point p{margin-top:5px;font-size:12px;line-height:1.66;color:#46527a;letter-spacing:-.01em}
+  .point b{color:#173474;font-weight:800}
+  .point .fr{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#1b3a8c}
+
+  /* ── 단어 카드 ──────────────────────── */
+  .words{display:grid;gap:9px;margin-top:9px}
+  .word{
+    background:var(--card);border-radius:var(--r);padding:14px 15px 12px;
+    box-shadow:var(--shadow-sm);border:1px solid rgba(231,236,247,.9);
+    position:relative;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
+  }
+  .word.is-memo{border-color:#c9e6da;box-shadow:0 4px 14px rgba(15,138,95,.08)}
+  .word__head{display:flex;align-items:flex-start;gap:10px}
+  .word__no{
+    flex:none;width:22px;height:22px;border-radius:8px;background:#eef2fb;color:#7a85a3;
+    font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:3px;
+  }
+  .word.is-memo .word__no{background:var(--ok-soft);color:var(--ok)}
+  .word__body{flex:1;min-width:0}
+  .word__t{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+  .word__t h3{
+    font-family:"Source Serif 4",Georgia,"Noto Sans KR",serif;
+    font-size:19.5px;font-weight:700;color:var(--ink);letter-spacing:-.005em;line-height:1.25;
+  }
+  .gnd{
+    font-size:9.5px;font-weight:800;color:#fff;background:var(--rouge);border-radius:5px;
+    padding:2px 5px;letter-spacing:0;line-height:1.3;
+  }
+  .gnd--f{background:#c9376f}
+  .word__pos{
+    font-size:9.5px;font-weight:800;color:#4a5a86;background:#eef2fb;border-radius:5px;
+    padding:2px 5px;letter-spacing:.01em;
+  }
+  .word__ipa{font-size:11px;color:var(--muted-2);margin-top:3px;letter-spacing:0;font-family:"Source Serif 4",Georgia,serif}
+  .word__mean{margin-top:5px;font-size:13px;font-weight:700;color:#33406b;line-height:1.45;letter-spacing:-.02em}
+  .memo{
+    flex:none;width:30px;height:30px;border-radius:9px;border:1.5px solid #dfe6f4;background:#fff;
+    display:flex;align-items:center;justify-content:center;transition:all .18s var(--ease);margin-top:1px;
+  }
+  .memo__box{width:15px;height:15px;border-radius:5px;border:1.5px solid #c6cfe4;transition:all .18s var(--ease)}
+  .memo[aria-pressed="true"]{background:var(--ok);border-color:var(--ok)}
+  .memo[aria-pressed="true"] .memo__box{border-color:#fff;background:#fff;position:relative}
+  .memo[aria-pressed="true"] .memo__box::after{
+    content:"";position:absolute;left:3.5px;top:1px;width:5px;height:9px;
+    border:solid var(--ok);border-width:0 2px 2px 0;transform:rotate(42deg);
+  }
+
+  .pron{display:flex;gap:5px;margin-top:11px;flex-wrap:wrap}
+  .pbtn{
+    font-size:11px;font-weight:700;color:#42548a;background:#f2f6ff;border:1px solid #e2eaf9;
+    padding:6px 10px;border-radius:9px;transition:all .15s var(--ease);text-decoration:none;
+    display:inline-flex;align-items:center;gap:4px;
+  }
+  .pbtn:active{transform:scale(.96);background:#e6eefe}
+  .pbtn.is-speaking{background:#e2eeff;border-color:#adc9ff;color:#1b4fb0}
+  .pbtn--link{margin-left:auto;color:#5b6b96;background:#fff;border-color:#e6ecf8}
+
+  .ex{margin-top:11px;background:#f8fafe;border-radius:12px;padding:10px 11px;border:1px solid #eff3fb}
+  .ex__fr{display:flex;gap:6px;align-items:flex-start}
+  .ex__spk{flex:none;font-size:11px;line-height:1.75;opacity:.7}
+  .ex__spk:active{opacity:1}
+  .ex__fr p{
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:13px;line-height:1.6;color:#232d4d;font-weight:600;letter-spacing:0;
+  }
+  .ex__ko{margin-top:5px;padding-left:20px;font-size:11.5px;line-height:1.55;color:#8b95ad}
+
+  .colls{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+  .coll{
+    font-size:10.5px;font-weight:600;color:#44558c;background:#f1f5fe;border-radius:7px;
+    padding:4px 7px;line-height:1.45;
+  }
+  .coll b{font-weight:700;color:#22397a;letter-spacing:0}
+
+  .note{margin-top:9px;font-size:11px;line-height:1.62;color:#7c86a0;letter-spacing:-.01em}
+  .note b{
+    font-size:9.5px;font-weight:800;color:#8a5a12;background:#fff4dc;border-radius:5px;
+    padding:1.5px 5px;margin-right:5px;letter-spacing:0;
+  }
+
+  /* ── 퀴즈 ───────────────────────────── */
+  .quiz{margin-top:12px}
+  .quiz__head{display:flex;align-items:center;gap:7px;padding:0 3px 8px}
+  .quiz__head h3{font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .quiz__head em{font-style:normal;font-size:10px;font-weight:700;color:#4a5a86;background:#e9eefb;padding:2px 7px;border-radius:99px}
+  .quiz__score{margin-left:auto;font-size:11px;font-weight:800;color:var(--muted)}
+  .q{
+    background:var(--card);border-radius:18px;padding:14px 15px 13px;margin-bottom:9px;
+    box-shadow:var(--shadow-sm);border:1px solid rgba(231,236,247,.9);
+  }
+  .q__no{font-size:10.5px;font-weight:800;color:#8792ad;letter-spacing:.06em;margin-bottom:7px}
+  .q__sent{
+    font-family:"Source Serif 4",Georgia,serif;
+    font-size:13.5px;line-height:1.7;color:#1f2743;font-weight:600;letter-spacing:0;
+  }
+  .q__sent .blank{
+    display:inline-block;min-width:58px;text-align:center;color:var(--royal);
+    border-bottom:2px solid #c4d3f0;font-weight:800;letter-spacing:.02em;padding:0 2px;
+  }
+  .q__sent .qnum{
+    font-family:Pretendard,"Noto Sans KR",sans-serif;
+    font-size:10px;font-weight:800;color:#fff;background:#a8b4cd;border-radius:5px;
+    padding:1px 5px;margin-right:5px;vertical-align:1.5px;letter-spacing:0;
+  }
+  .opts{display:grid;gap:6px;margin-top:10px}
+  .opt{
+    display:flex;align-items:center;gap:9px;text-align:left;
+    padding:9px 11px;border-radius:11px;border:1px solid #e8eef9;background:#fbfcff;
+    font-size:12.5px;font-weight:600;color:#374060;transition:all .16s var(--ease);
+  }
+  .opt i{
+    flex:none;font-style:normal;width:19px;height:19px;border-radius:6px;background:#eef2fb;
+    color:#7a85a3;font-size:10.5px;font-weight:800;display:flex;align-items:center;justify-content:center;
+  }
+  .opt span{font-family:"Source Serif 4",Georgia,serif;font-weight:600;letter-spacing:0}
+  .opt:active{transform:scale(.985)}
+  .q.is-answered .opt{cursor:default}
+  .opt.is-right{background:var(--ok-soft);border-color:#a9e0cd;color:#0b6b4d}
+  .opt.is-right i{background:var(--ok);color:#fff}
+  .opt.is-wrong{background:var(--rouge-soft);border-color:#f3c3c8;color:#9c2f38}
+  .opt.is-wrong i{background:var(--rouge);color:#fff}
+  .q.is-answered .opt:not(.is-right):not(.is-wrong){opacity:.55}
+
+  .ans{margin-top:10px;border-radius:12px;padding:11px 12px;background:#f7f9fe;border:1px solid #e9effa;
+    animation:pop .26s var(--ease) both}
+  @keyframes pop{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+  .ans__tag{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+  .ans.is-right{background:var(--ok-soft);border-color:#c6e8db}
+  .ans.is-right .ans__tag{color:#0b6b4d}
+  .ans.is-wrong{background:var(--rouge-soft);border-color:#f6d0d4}
+  .ans.is-wrong .ans__tag{color:#9c2f38}
+  .ans__body{margin-top:6px;font-size:11.5px;line-height:1.7;color:#525d7a;letter-spacing:-.01em}
+  .ans__body b{color:#242e4d;font-weight:800}
+  .ans__body .fr{font-family:"Source Serif 4",Georgia,serif;font-weight:600;color:#242e4d;letter-spacing:0}
+  .retry{
+    margin-top:9px;font-size:10.5px;font-weight:700;color:#6d789a;
+    border:1px solid #e4eaf6;background:#fff;border-radius:8px;padding:4px 9px;
+  }
+
+  .empty{background:#fff;border-radius:18px;padding:26px 18px;text-align:center;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
+  .empty span{font-size:26px;display:block}
+  .empty b{display:block;margin-top:8px;font-size:13px;font-weight:800;color:var(--ink)}
+  .empty p{margin-top:5px;font-size:11.5px;line-height:1.6;color:var(--muted)}
+
+  /* ── 푸터 ───────────────────────────── */
+  .foot{padding:8px 20px 0;font-size:10.5px;line-height:1.8;color:var(--muted-2);text-align:center;letter-spacing:-.01em}
+  .foot b{color:#8792ad;font-weight:700}
+  .foot__links{margin-top:8px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .foot__links button,.foot__links a{font-size:10.5px;font-weight:700;color:#8b9ab8;text-decoration:underline;text-underline-offset:2px}
+
+  /* ── 토스트 ─────────────────────────── */
+  .toast{
+    position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom,0px));transform:translate(-50%,14px);
+    background:rgba(19,26,46,.93);color:#fff;font-size:12px;font-weight:600;
+    padding:10px 16px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.22);
+    opacity:0;pointer-events:none;transition:all .26s var(--ease);z-index:50;max-width:88vw;text-align:center;
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  }
+  .toast.is-open{opacity:1;transform:translate(-50%,0)}
+
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <!-- ══ 헤더 ══ -->
+  <header class="hero">
+    <span class="tricolor" aria-hidden="true"></span>
+    <p class="hero__eyebrow">DELF B1 · FRANÇAIS</p>
+    <div class="hero__row">
+      <div>
+        <h1 class="hero__title">🇫🇷 델프 B1 단어장 · 민주님</h1>
+        <p class="hero__sub">DELF B1 필수 어휘 · 표현 · 실전 퀴즈</p>
+      </div>
+      <div class="level" aria-label="DELF B1 수준">
+        <b>B1</b><i>NIVEAU</i>
+      </div>
+    </div>
+    <div class="hero__chips">
+      <span class="hchip">📅 <b id="heroSets">1</b>세트</span>
+      <span class="hchip">🔤 <b id="heroWords">8</b>단어</span>
+      <span class="hchip">❓ <b id="heroQuiz">4</b>문제</span>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ══ 요약 바 ══ -->
+    <section class="stats" aria-label="학습 현황">
+      <div class="stat">
+        <span class="stat__k">📚 총 단어</span>
+        <span class="stat__v" id="statTotal">0<small>개</small></span>
+      </div>
+      <div class="stat">
+        <span class="stat__k">✅ 암기 완료</span>
+        <span class="stat__v" id="statDone">0<small>/ 0</small></span>
+        <span class="bar" aria-hidden="true"><i id="barMemo"></i></span>
+      </div>
+      <div class="stat stat--wide">
+        <span class="stat__k">❓ 오늘의 문제</span>
+        <span class="stat__v" id="statQuiz">0<small>/ 0</small><em id="statQuizRate">정답 0</em></span>
+        <span class="bar bar--quiz" aria-hidden="true"><i id="barQuiz"></i></span>
+      </div>
+    </section>
+
+    <!-- ══ 필터 ══ -->
+    <nav class="filters" id="filters" role="tablist" aria-label="단어 필터">
+      <button class="fchip is-active" role="tab" aria-selected="true" data-filter="all">전체 <b data-n="all">0</b></button>
+      <button class="fchip" role="tab" aria-selected="false" data-filter="todo">미암기 <b data-n="todo">0</b></button>
+      <button class="fchip" role="tab" aria-selected="false" data-filter="done">암기 <b data-n="done">0</b></button>
+    </nav>
+
+    <!-- ══ Day 세트 목록 (최신 Day가 맨 위) ══ -->
+    <div id="sets" aria-live="polite"></div>
+
+    <div class="foot">
+      <b id="footDate">2026-12-01 (화)</b> 기준 · <b>Day 1</b>부터 하루씩 쌓여요.<br>
+      🔊는 <b>프랑스어(fr-FR)</b> 음성으로 읽어요. 음성이 없으면 <b>사전 ↗</b>에서 들어 보세요.<br>
+      암기 체크와 문제 풀이는 <b>이 브라우저에만</b> 저장되고 다른 기기와 동기화되지 않아요.
+      <div class="foot__links">
+        <button type="button" id="resetAll">기록 초기화</button>
+        <a href="./toeic.html">🎯 토익 단어장</a>
+        <a href="./index.html">🏠 처음으로</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     ▼▼▼  DAY DATA — 새 Day/테마 세트는 이 배열의 맨 위(첫 요소)에 추가  ▼▼▼
+     ──────────────────────────────────────────────────────────────────────
+     아래 한 덩어리를 통째로 복사해 값만 바꾸면 됩니다. 필드가 빠져도 화면은 깨지지 않아요.
+
+       {
+         day: 2,                                    // Day 번호 (테마 세트면 1,2,3… 대신 이름을 써도 됨)
+         date: "2026-12-02",                        // YYYY-MM-DD (요일 자동 계산)
+         topic: "DELF B1 생산·여가 어휘",             // 주제
+         level: "B1",                               // 수준 배지
+         points: [                                  // 핵심 포인트 1~2개
+           { t: "제목", b: "설명 (HTML <b> 사용 가능)" }
+         ],
+         words: [                                   // 필수 어휘 6~8개
+           { word: "mot", ipa: "/mo/", pos: "명사", gender: "m.",   // 명사면 m. / f.
+             mean: "한국어 뜻",
+             ex: { fr: "Phrase d'exemple.", ko: "예문 해석." },
+             colls: [{ fr: "expression", ko: "뜻" }],
+             tip: "B1 실전 팁" }
+         ],
+         quiz: [                                    // 실전 문제 4개
+           { q: "문장 ------- 문장.", opts: ["A", "B", "C", "D"],
+             ans: 1,                                 // 정답 index (0=A, 1=B, 2=C, 3=D)
+             exp: "한국어 해설 (HTML <b> 사용 가능)" }
+         ]
+       }
+
+     · 배열 순서 = 화면 순서입니다. (date 기준 내림차순 자동 정렬)
+     · 저장 키: 암기 "delf-b1-memo-v1", 문제 "delf-b1-quiz-v1" (localStorage)
+     · 발음: Web Speech API의 fr-FR 음성. 예문은 data-say에 문장이 그대로 들어갑니다.
+     ══════════════════════════════════════════════════════════════════════ -->
+<script>
+window.SETS = [
+  {
+    day: 1,
+    date: "2026-12-01",
+    topic: "DELF B1 핵심 어휘",
+    subtopic: "의견 · 사회 · 일상 필수 세트",
+    level: "B1",
+    points: [
+      {
+        t: "① 에세이·말하기 점수를 올리는 연결어와 의견 표현",
+        b: "B1 생산(écrit/oral)은 <b>의견 → 근거 → 양보 → 결론</b> 구조가 점수를 만듭니다. 도입은 <span class=\"fr\">À mon avis / Selon moi / Je pense que + indicatif</span>, 근거는 <span class=\"fr\">d'abord · ensuite · enfin</span>, 양보는 <span class=\"fr\">cependant · néanmoins · malgré</span>, 마무리는 <span class=\"fr\">en conclusion / pour conclure</span>. 연결어를 하나도 쓰지 않은 답안은 내용이 좋아도 <b>cohérence</b>에서 감점됩니다."
+      },
+      {
+        t: "② 접속법(subjonctif) — 감점이 가장 많은 B1 문법",
+        b: "<span class=\"fr\">il faut que / bien que / pour que / avant que</span> 뒤에는 반드시 <b>접속법</b>이 옵니다. (예: <span class=\"fr\">Il faut que je <b>parte</b> tôt.</span>) 반대로 <span class=\"fr\">parce que / puisque / même si</span> 뒤는 <b>직설법</b>이에요. 특히 부정·의문의 <span class=\"fr\">penser/croire</span>는 <span class=\"fr\">Je ne pense pas qu'il <b>ait</b> raison</span>처럼 접속법이 됩니다."
+      }
+    ],
+    words: [
+      {
+        word: "cependant",
+        ipa: "/sə.pɑ̃.dɑ̃/",
+        pos: "부사",
+        mean: "그러나, 그렇지만 (대조)",
+        ex: {
+          fr: "Le stage était fatigant ; cependant, j'ai beaucoup appris sur moi-même.",
+          ko: "인턴십은 힘들었지만, 그럼에도 나 자신에 대해 많이 배웠다."
+        },
+        colls: [
+          { fr: "cependant que + 절", ko: "~하는 동안에 / ~인 반면에" },
+          { fr: "et cependant", ko: "그러나 한편으로는" }
+        ],
+        tip: "문장 첫머리에 Cela dit처럼 쓸 때는 « Cependant, » 뒤에 쉼표. 에세이에서 mais를 세 번 이상 반복하면 cohérence 점수가 깎이니, 두 번째 대조부터 cependant로 바꿔 주세요."
+      },
+      {
+        word: "néanmoins",
+        ipa: "/ne.ɑ̃.mwɛ̃/",
+        pos: "부사",
+        mean: "그럼에도 불구하고, 그렇지만",
+        ex: {
+          fr: "Ce logement est un peu cher ; néanmoins, il est très proche de mon travail.",
+          ko: "이 집은 조금 비싸지만, 그럼에도 직장과 아주 가깝다."
+        },
+        colls: [
+          { fr: "néanmoins, il faut noter que ~", ko: "그럼에도 ~라는 점은 짚어야 한다" },
+          { fr: "mais néanmoins", ko: "(구어) 그래도 여전히 — 문어체에서는 피하기" }
+        ],
+        tip: "cependant보다 한 단계 격식 있는 표현이라 DELF 작문·격식 편지에 잘 어울립니다. 한 글에서 같은 양보 표현을 두 번 쓰면 어색하니 Cependant과 Néanmoins를 번갈아 쓰세요."
+      },
+      {
+        word: "améliorer",
+        ipa: "/a.me.ljɔ.ʁe/",
+        pos: "타동사",
+        mean: "개선하다, 향상시키다",
+        ex: {
+          fr: "Pour améliorer ma prononciation, je répète chaque phrase à voix haute.",
+          ko: "발음을 향상시키기 위해 나는 문장을 소리 내어 반복한다."
+        },
+        colls: [
+          { fr: "améliorer son niveau / sa prononciation", ko: "실력·발음을 향상시키다" },
+          { fr: "s'améliorer", ko: "좋아지다 (대명동사)" }
+        ],
+        tip: "목적어가 필요한 타동사예요. « Mon français est amélioré »보다 « J'ai amélioré mon français » 또는 « Mon français s'est amélioré »가 자연스럽습니다. 시험 답안에는 « améliorer la qualité de vie »가 단골 표현."
+      },
+      {
+        word: "environnement",
+        ipa: "/ɑ̃.vi.ʁɔn.mɑ̃/",
+        pos: "명사",
+        gender: "m.",
+        mean: "환경 / 주변 상황",
+        ex: {
+          fr: "Cette association protège l'environnement depuis plus de dix ans.",
+          ko: "이 단체는 10년 넘게 환경을 보호해 왔다."
+        },
+        colls: [
+          { fr: "protéger l'environnement", ko: "환경을 보호하다" },
+          { fr: "être respectueux de l'environnement", ko: "환경 친화적이다" }
+        ],
+        tip: "끝의 -ment는 [mɑ̃]로 비음으로 읽어요(/ɑ̃.vi.ʁɔn.mɑ̃/). 남성 명사라 l'environnement, 환경 외에 « environnement de travail »(근무 환경)처럼 '주변 상황' 뜻으로도 자주 나옵니다."
+      },
+      {
+        word: "quotidien",
+        ipa: "/kɔ.ti.djɛ̃/",
+        pos: "명사·형용사",
+        gender: "m.",
+        mean: "일상(생활) / 매일의, 일상적인",
+        ex: {
+          fr: "Le vélo fait partie de mon quotidien : je vais au travail à vélo.",
+          ko: "자전거는 내 일상의 일부다: 나는 자전거로 출퇴근한다."
+        },
+        colls: [
+          { fr: "la vie quotidienne", ko: "일상생활 (형용사는 성 일치)" },
+          { fr: "au quotidien", ko: "일상에서, 매일" }
+        ],
+        tip: "형용사로 쓸 때는 여성형 quotidienne, 복수 quotidiens/quotidiennes. « un quotidien »은 '일간 신문'이라는 뜻도 있으니 문맥으로 구분하세요. 말하기에서 « dans ma vie quotidienne »은 감점 없는 안전한 표현입니다."
+      },
+      {
+        word: "convaincre",
+        ipa: "/kɔ̃.vɛ̃kʁ/",
+        pos: "타동사",
+        mean: "설득하다, 납득시키다",
+        ex: {
+          fr: "Elle a convaincu ses amis de participer au projet.",
+          ko: "그녀는 친구들을 설득해 프로젝트에 참여하게 했다."
+        },
+        colls: [
+          { fr: "convaincre qqn de faire qch", ko: "~에게 …하도록 설득하다" },
+          { fr: "être convaincu(e) que + indicatif", ko: "~라고 확신하다" }
+        ],
+        tip: "불규칙 동사: nous convainquons, ils convainquent, 과거분사 convaincu. persuader도 « persuader qqn de + 원형 »으로 같은 구조라 함께 외워 두면 작문에서 바로 씁니다."
+      },
+      {
+        word: "proposer",
+        ipa: "/pʁɔ.po.ze/",
+        pos: "타동사",
+        mean: "제안하다, 제시하다",
+        ex: {
+          fr: "Le professeur nous a proposé de faire un exposé en groupe.",
+          ko: "선생님은 우리에게 조별 발표를 하자고 제안하셨다."
+        },
+        colls: [
+          { fr: "proposer de + infinitif", ko: "…하자고 제안하다" },
+          { fr: "proposer que + subjonctif", ko: "~하기를 제안하다 (접속법)" }
+        ],
+        tip: "제안 내용의 주어가 같으면 de + 원형, 다르면 que + 접속법: « Je propose que nous partions tôt. » 사람에게는 전치사 à를 씁니다(proposer qch à qqn)."
+      },
+      {
+        word: "malgré",
+        ipa: "/mal.ɡʁe/",
+        pos: "전치사",
+        mean: "~에도 불구하고 (+ 명사)",
+        ex: {
+          fr: "Malgré le mauvais temps, ils ont décidé de pique-niquer.",
+          ko: "날씨가 좋지 않았음에도 그들은 소풍을 가기로 했다."
+        },
+        colls: [
+          { fr: "malgré tout", ko: "그럼에도 불구하고" },
+          { fr: "malgré moi / lui", ko: "내(그의) 의사와 상관없이" }
+        ],
+        tip: "뒤에는 반드시 명사(구)만 옵니다. « malgré qu'il pleuve »는 틀린 표현으로 채점에서 감점되니, 절이 오면 bien que + 접속법으로 바꾸세요: « Bien qu'il pleuve, … »."
+      }
+    ],
+    quiz: [
+      {
+        q: "Il a beaucoup travaillé ; -------, il n'a pas obtenu la bourse.",
+        opts: ["donc", "cependant", "en effet", "car"],
+        ans: 1,
+        exp: "앞은 '많이 노력했다', 뒤는 '장학금을 받지 못했다'로 <b>대조</b> 관계입니다. <span class=\"fr\">cependant</span>(그러나)가 정답. <span class=\"fr\">donc</span>(그래서), <span class=\"fr\">car</span>(왜냐하면)는 인과, <span class=\"fr\">en effet</span>(실제로)는 앞말을 확인·강조하는 표현이라 어긋납니다. 세미콜론 뒤 « Cependant, »는 B1 작문에서 그대로 쓸 수 있는 대조 표시예요."
+      },
+      {
+        q: "Pour ------- mon niveau de français, je regarde des séries en version originale.",
+        opts: ["aggraver", "améliorer", "éviter", "supprimer"],
+        ans: 1,
+        exp: "문맥이 '프랑스어 실력을 좋게 만들려고'이므로 <span class=\"fr\">améliorer</span>(향상시키다)입니다. <span class=\"fr\">aggraver</span>(악화시키다), <span class=\"fr\">éviter</span>(피하다), <span class=\"fr\">supprimer</span>(없애다)는 뜻이 반대이거나 맞지 않습니다. « améliorer son niveau / sa prononciation »은 B1 말하기에서 자기 소개 답변에 바로 쓰는 표현."
+      },
+      {
+        q: "------- la fatigue, elle a terminé son exposé sans hésiter.",
+        opts: ["Bien que", "Malgré", "Même si", "Pourtant"],
+        ans: 1,
+        exp: "빈칸 뒤에 <b>명사구</b>(la fatigue)만 있으므로 전치사 <span class=\"fr\">malgré</span>가 정답입니다. <span class=\"fr\">Bien que</span>·<span class=\"fr\">Même si</span>는 접속사라 절(S+V)이 와야 하고(<span class=\"fr\">Bien que la fatigue soit grande, …</span>), <span class=\"fr\">Pourtant</span>은 부사라 명사구를 받지 못합니다. <b>malgré + 명사 / bien que + 절(접속법)</b> 구분이 B1 단골 포인트."
+      },
+      {
+        q: "Il faut que tu ------- présent à la réunion de demain matin.",
+        opts: ["es", "sois", "seras", "serais"],
+        ans: 1,
+        exp: "<span class=\"fr\">il faut que</span> 뒤에는 <b>접속법</b>이 오므로 être의 접속법 현재 2인칭 단수 <span class=\"fr\">sois</span>가 정답입니다. <span class=\"fr\">es</span>는 직설법 현재, <span class=\"fr\">seras</span>는 단순미래, <span class=\"fr\">serais</span>는 조건법이라 모두 틀립니다. il faut que / bien que / pour que / avant que + subjonctif를 한 묶음으로 외워 두세요."
+      }
+    ]
+  }
+];
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  var MEMO_KEY = "delf-b1-memo-v1";
+  var QUIZ_KEY = "delf-b1-quiz-v1";
+  var SPEECH_LANG = "fr-FR";
+  var DICT_URL = "https://dict.naver.com/frkodict/#/search?query=";
+
+  var setsEl  = document.getElementById("sets");
+  var toastEl = document.getElementById("toast");
+  var state   = { filter: "all" };
+  var memo     = {};
+  var quizState = {};
+
+  try { memo = JSON.parse(localStorage.getItem(MEMO_KEY) || "{}") || {}; } catch (e) { memo = {}; }
+  try { quizState = JSON.parse(localStorage.getItem(QUIZ_KEY) || "{}") || {}; } catch (e) { quizState = {}; }
+
+  function persistMemo() { try { localStorage.setItem(MEMO_KEY, JSON.stringify(memo)); } catch (e) {} }
+  function persistQuiz() { try { localStorage.setItem(QUIZ_KEY, JSON.stringify(quizState)); } catch (e) {} }
+
+  /* ── 날짜 유틸 ───────────────────────── */
+  var WD = ["일", "월", "화", "수", "목", "금", "토"];
+
+  function parseYmd(str) {
+    var p = String(str || "").split("-").map(Number);
+    if (p.length !== 3 || !p[0] || !p[1] || !p[2]) return null;
+    return { y: p[0], m: p[1], d: p[2], utc: Date.UTC(p[0], p[1] - 1, p[2]) };
+  }
+
+  function fmtDate(str) {
+    var t = parseYmd(str);
+    if (!t) return String(str || "");
+    var w = WD[new Date(t.utc).getUTCDay()];
+    return t.y + "-" + (t.m < 10 ? "0" + t.m : t.m) + "-" + (t.d < 10 ? "0" + t.d : t.d) + " (" + w + ")";
+  }
+
+  /* ── 데이터 헬퍼 ─────────────────────── */
+  function sortedSets() {
+    var list = (window.SETS || []).slice();
+    list.sort(function (a, b) {
+      var da = String(a.date || ""), db = String(b.date || "");
+      if (da === db) return 0;
+      return da < db ? 1 : -1;
+    });
+    return list;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function memoKey(set, w) { return (set.day || set.date || "day") + "::" + w.word; }
+  function quizKey(set, i) { return (set.day || set.date || "day") + "-" + (i + 1); }
+
+  function allWords() {
+    var out = [];
+    sortedSets().forEach(function (set) {
+      (set.words || []).forEach(function (w, i) { out.push({ set: set, w: w, i: i }); });
+    });
+    return out;
+  }
+
+  function dictUrl(word) {
+    return DICT_URL + encodeURIComponent(String(word || "").toLowerCase());
+  }
+
+  function genderClass(g) { return /^f/i.test(String(g || "")) ? " gnd gnd--f" : " gnd"; }
+
+  /* ── 단어 카드 ───────────────────────── */
+  function wordHTML(set, w, idx) {
+    var key = memoKey(set, w);
+    var done = !!memo[key];
+    var h = [];
+
+    h.push('<article class="word' + (done ? " is-memo" : "") + '" data-word="' + esc(key) + '">');
+    h.push('  <div class="word__head">');
+    h.push('    <span class="word__no" aria-hidden="true">' + (idx + 1) + "</span>");
+    h.push('    <div class="word__body">');
+    h.push('      <div class="word__t"><h3>' + esc(w.word) + "</h3>");
+    if (w.gender) h.push('        <span class="' + genderClass(w.gender).slice(1) + '">' + esc(w.gender) + "</span>");
+    if (w.pos) h.push('        <span class="word__pos">' + esc(w.pos) + "</span>");
+    h.push("      </div>");
+    if (w.ipa) h.push('      <div class="word__ipa">' + esc(w.ipa) + "</div>");
+    if (w.mean) h.push('      <p class="word__mean">' + esc(w.mean) + "</p>");
+    h.push("    </div>");
+    h.push('    <button class="memo" type="button" data-memo="' + esc(key) + '" aria-pressed="' + (done ? "true" : "false") + '" aria-label="' + esc(w.word) + ' 암기 완료 표시"><span class="memo__box" aria-hidden="true"></span></button>');
+    h.push("  </div>");
+
+    h.push('  <div class="pron">');
+    h.push('    <button class="pbtn" type="button" data-say="' + esc(w.word) + '" data-lang="' + SPEECH_LANG + '" data-rate="1">🔊 단어 듣기</button>');
+    h.push('    <button class="pbtn" type="button" data-say="' + esc(w.word) + '" data-lang="' + SPEECH_LANG + '" data-rate="0.6">🐢 천천히</button>');
+    h.push('    <a class="pbtn pbtn--link" href="' + esc(dictUrl(w.word)) + '" target="_blank" rel="noopener noreferrer">📖 사전 ↗</a>');
+    h.push("  </div>");
+
+    if (w.ex && (w.ex.fr || w.ex.en)) {
+      var fr = w.ex.fr || w.ex.en;
+      h.push('  <div class="ex">');
+      h.push('    <div class="ex__fr">');
+      h.push('      <button class="ex__spk" type="button" data-say="' + esc(fr) + '" data-lang="' + SPEECH_LANG + '" data-rate="0.92" aria-label="예문 읽어 주기">🔊</button>');
+      h.push("      <p>" + esc(fr) + "</p>");
+      h.push("    </div>");
+      if (w.ex.ko) h.push('    <p class="ex__ko">' + esc(w.ex.ko) + "</p>");
+      h.push("  </div>");
+    }
+
+    if ((w.colls || []).length) {
+      h.push('  <div class="colls">');
+      (w.colls || []).forEach(function (c) {
+        var fr2 = typeof c === "string" ? c : (c.fr || c.en);
+        var ko = typeof c === "string" ? "" : (c.ko || "");
+        h.push('    <span class="coll">📌 <b>' + esc(fr2) + "</b>" + (ko ? " " + esc(ko) : "") + "</span>");
+      });
+      h.push("  </div>");
+    }
+
+    if (w.tip) h.push('  <p class="note"><b>B1</b>' + esc(w.tip) + "</p>");
+
+    h.push("</article>");
+    return h.join("\n");
+  }
+
+  /* ── 문제 카드 ───────────────────────── */
+  function quizHTML(set, q, idx) {
+    var key = quizKey(set, idx);
+    var picked = quizState[key];
+    var answered = typeof picked === "number";
+    var isRight = answered && picked === q.ans;
+    var letters = "ABCD";
+    var h = [];
+
+    h.push('<article class="q' + (answered ? " is-answered" : "") + '" data-q="' + esc(key) + '" data-ans="' + q.ans + '">');
+    h.push('  <p class="q__no">Q' + (idx + 1) + "</p>");
+    var sent = String(q.q || "").replace(/-{3,}/g, '<span class="blank">-------</span>');
+    h.push('  <p class="q__sent"><span class="qnum">' + (idx + 1) + "</span>" + sent + "</p>");
+    h.push('  <div class="opts" role="group" aria-label="Q' + (idx + 1) + ' 보기">');
+    (q.opts || []).forEach(function (opt, i) {
+      var cls = "opt";
+      if (answered && i === q.ans) cls += " is-right";
+      if (answered && i === picked && picked !== q.ans) cls += " is-wrong";
+      h.push('    <button class="' + cls + '" type="button" data-opt="' + i + '"' + (answered ? " disabled" : "") + ">");
+      h.push('      <i aria-hidden="true">' + letters.charAt(i) + "</i><span>" + esc(opt) + "</span>");
+      h.push("    </button>");
+    });
+    h.push("  </div>");
+
+    h.push('  <div class="ans' + (answered ? (isRight ? " is-right" : " is-wrong") : "") + '"' + (answered ? "" : " hidden") + ">");
+    if (answered) {
+      h.push('    <p class="ans__tag">' + (isRight ? "✅ 정답이에요" : "❌ 아쉬워요 · 정답은 " + letters.charAt(q.ans)) + "</p>");
+      h.push('    <div class="ans__body">' + (q.exp || "") + "</div>");
+      h.push('    <button class="retry" type="button" data-retry="' + esc(key) + '">다시 풀기</button>');
+    }
+    h.push("  </div>");
+    h.push("</article>");
+    return h.join("\n");
+  }
+
+  /* ── Day 블록 ────────────────────────── */
+  function dayHTML(set) {
+    var words = set.words || [];
+    var visible = words.map(function (w, i) { return { w: w, i: i }; }).filter(function (it) {
+      var done = !!memo[memoKey(set, it.w)];
+      if (state.filter === "todo") return !done;
+      if (state.filter === "done") return done;
+      return true;
+    });
+    if (!visible.length) return "";
+
+    var doneCount = words.filter(function (w) { return !!memo[memoKey(set, w)]; }).length;
+    var allDone = words.length > 0 && doneCount === words.length;
+    var h = [];
+
+    h.push('<section class="day" data-day="' + esc(set.day || set.date) + '">');
+    h.push('  <div class="day__head">');
+    h.push('    <div class="day__top">');
+    h.push('      <span class="day__no">Day ' + esc(set.day || 1) + "</span>");
+    h.push('      <span class="day__date">' + esc(fmtDate(set.date)) + "</span>");
+    if (set.level) h.push('      <span class="day__lvl">DELF ' + esc(set.level) + "</span>");
+    h.push('      <span class="day__prog' + (allDone ? " is-done" : "") + '">' + (allDone ? "다 외웠어요 ✨" : doneCount + "/" + words.length) + "</span>");
+    h.push("    </div>");
+    h.push('    <h2 class="day__topic">' + esc(set.topic || "") +
+      (set.subtopic ? ' <span>(' + esc(set.subtopic) + ")</span>" : "") + "</h2>");
+    h.push("  </div>");
+
+    if ((set.points || []).length) {
+      h.push('  <div class="points">');
+      (set.points || []).forEach(function (p) {
+        h.push('    <div class="point"><h4>' + (p.t || "") + "</h4><p>" + (p.b || "") + "</p></div>");
+      });
+      h.push("  </div>");
+    }
+
+    h.push('  <div class="words">');
+    visible.forEach(function (it) { h.push(wordHTML(set, it.w, it.i)); });
+    h.push("  </div>");
+
+    if ((set.quiz || []).length && state.filter === "all") {
+      h.push('  <section class="quiz">');
+      h.push('    <div class="quiz__head"><h3>오늘의 실전 문제</h3><em>DELF B1 · 4문항</em>');
+      h.push('      <span class="quiz__score" data-score="' + esc(set.day || set.date) + '"></span></div>');
+      (set.quiz || []).forEach(function (q, i) { h.push(quizHTML(set, q, i)); });
+      h.push("  </section>");
+    }
+
+    h.push("</section>");
+    return h.join("\n");
+  }
+
+  function emptyHTML() {
+    if (state.filter === "todo") {
+      return '<div class="empty"><span>🎉</span><b>지금은 다 외웠어요</b><p>새 Day가 올라오면 다시 채워져요.<br>Bravo !</p></div>';
+    }
+    return '<div class="empty"><span>🗂️</span><b>아직 암기한 단어가 없어요</b><p>단어 카드 오른쪽 체크 버튼을 눌러<br>외운 단어를 표시해 보세요.</p></div>';
+  }
+
+  /* ── 렌더 ────────────────────────────── */
+  function render() {
+    var flat = allWords();
+    var total = flat.length;
+    var doneCount = flat.filter(function (x) { return !!memo[memoKey(x.set, x.w)]; }).length;
+
+    document.getElementById("statTotal").innerHTML = total + "<small>개</small>";
+    document.getElementById("statDone").innerHTML = doneCount + "<small>/ " + total + "</small>";
+    document.getElementById("barMemo").style.width = (total ? Math.round(doneCount / total * 100) : 0) + "%";
+
+    var todaySet = sortedSets()[0] || { quiz: [] };
+    var tq = todaySet.quiz || [];
+    var answered = 0, correct = 0;
+    tq.forEach(function (q, i) {
+      var v = quizState[quizKey(todaySet, i)];
+      if (typeof v === "number") { answered++; if (v === q.ans) correct++; }
+    });
+    document.getElementById("statQuiz").innerHTML = answered + "<small>/ " + tq.length + "</small><em>정답 " + correct + "</em>";
+    document.getElementById("barQuiz").style.width = (tq.length ? Math.round(answered / tq.length * 100) : 0) + "%";
+
+    document.getElementById("heroSets").textContent = sortedSets().length;
+    document.getElementById("heroWords").textContent = total;
+    document.getElementById("heroQuiz").textContent = tq.length;
+
+    var counts = { all: total, todo: total - doneCount, done: doneCount };
+    Object.keys(counts).forEach(function (k) {
+      var b = document.querySelector('[data-n="' + k + '"]');
+      if (b) b.textContent = counts[k];
+    });
+
+    var html = "";
+    sortedSets().forEach(function (set) { html += dayHTML(set); });
+    setsEl.innerHTML = html || emptyHTML();
+
+    Array.prototype.forEach.call(document.querySelectorAll("[data-score]"), function (el) {
+      var set = sortedSets().filter(function (s) { return String(s.day || s.date) === el.getAttribute("data-score"); })[0];
+      if (!set) return;
+      var qs = set.quiz || [], a = 0, c = 0;
+      qs.forEach(function (q, i) {
+        var v = quizState[quizKey(set, i)];
+        if (typeof v === "number") { a++; if (v === q.ans) c++; }
+      });
+      el.textContent = a + "/" + qs.length + " 풀이 · 정답 " + c;
+    });
+
+    var latest = sortedSets()[0];
+    if (latest && latest.date) document.getElementById("footDate").textContent = fmtDate(latest.date);
+  }
+
+  /* ── 필터 ────────────────────────────── */
+  document.getElementById("filters").addEventListener("click", function (e) {
+    var chip = e.target.closest ? e.target.closest(".fchip") : null;
+    if (!chip) return;
+    state.filter = chip.getAttribute("data-filter");
+    Array.prototype.forEach.call(document.querySelectorAll(".fchip"), function (c) {
+      var on = c === chip;
+      c.classList.toggle("is-active", on);
+      c.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    render();
+  });
+
+  /* ── 암기 토글 ───────────────────────── */
+  setsEl.addEventListener("click", function (e) {
+    var btn = e.target.closest ? e.target.closest("[data-memo]") : null;
+    if (!btn) return;
+    var key = btn.getAttribute("data-memo");
+    if (memo[key]) delete memo[key]; else memo[key] = 1;
+    persistMemo();
+    render();
+    if (memo[key]) toast("암기 완료로 표시했어요 ✅");
+  });
+
+  /* ── 문제 풀이 ───────────────────────── */
+  setsEl.addEventListener("click", function (e) {
+    if (!e.target.closest) return;
+
+    var retry = e.target.closest("[data-retry]");
+    if (retry) {
+      delete quizState[retry.getAttribute("data-retry")];
+      persistQuiz();
+      render();
+      return;
+    }
+
+    var opt = e.target.closest(".opt");
+    if (!opt || opt.disabled) return;
+    var card = opt.closest(".q");
+    if (!card) return;
+    var key = card.getAttribute("data-q");
+    if (typeof quizState[key] === "number") return;
+    var ans = Number(card.getAttribute("data-ans"));
+    var pick = Number(opt.getAttribute("data-opt"));
+    quizState[key] = pick;
+    persistQuiz();
+    render();
+    if (pick === ans) toast("정답이에요 ✅ 해설을 확인해 보세요");
+    else toast("아쉬워요 ❌ 해설에서 포인트를 확인하세요");
+  });
+
+  /* ── 발음 (Web Speech API, fr-FR) ────── */
+  var synth = ("speechSynthesis" in window) ? window.speechSynthesis : null;
+  var voices = [];
+  var lastBtn = null;
+
+  function loadVoices() {
+    if (!synth) return;
+    try { voices = synth.getVoices() || []; } catch (e) { voices = []; }
+  }
+  if (synth) {
+    loadVoices();
+    if (typeof synth.addEventListener === "function") synth.addEventListener("voiceschanged", loadVoices);
+    else synth.onvoiceschanged = loadVoices;
+  }
+
+  function pickVoice(lang) {
+    if (!voices.length) loadVoices();
+    var want = String(lang || SPEECH_LANG).toLowerCase();
+    var base = want.slice(0, 2);
+    var exact = null, near = null;
+    for (var i = 0; i < voices.length; i++) {
+      var v = voices[i];
+      var l = String(v.lang || "").toLowerCase().replace("_", "-");
+      if (l === want) { if (!exact) exact = v; }
+      else if (l.indexOf(base) === 0) { if (!near) near = v; }
+    }
+    return exact || near || null;
+  }
+
+  function speak(text, btn, lang, rate) {
+    if (!synth || typeof window.SpeechSynthesisUtterance !== "function") {
+      toast("이 브라우저는 음성 재생을 지원하지 않아요. 사전 ↗에서 들어 보세요.");
+      return;
+    }
+    try {
+      synth.cancel();
+      var u = new window.SpeechSynthesisUtterance(text);
+      var v = pickVoice(lang);
+      u.lang = (v && v.lang) ? v.lang : (lang || SPEECH_LANG);
+      u.rate = Number(rate) || 0.95;
+      if (v) u.voice = v;
+      if (lastBtn && lastBtn !== btn) lastBtn.classList.remove("is-speaking");
+      lastBtn = btn || null;
+      u.onstart = function () { if (btn) btn.classList.add("is-speaking"); };
+      u.onend = u.onerror = function () { if (btn) btn.classList.remove("is-speaking"); };
+      synth.speak(u);
+    } catch (err) {
+      toast("음성을 재생하지 못했어요. 사전 ↗에서 들어 보세요.");
+    }
+  }
+
+  setsEl.addEventListener("click", function (e) {
+    var b = e.target.closest ? e.target.closest("[data-say]") : null;
+    if (!b) return;
+    speak(b.getAttribute("data-say"), b, b.getAttribute("data-lang"), b.getAttribute("data-rate"));
+  });
+
+  /* ── 토스트 ──────────────────────────── */
+  var toastTimer = null;
+  function toast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("is-open");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("is-open"); }, 2400);
+  }
+
+  /* ── 초기화 ──────────────────────────── */
+  document.getElementById("resetAll").addEventListener("click", function () {
+    if (!window.confirm("암기 체크와 문제 풀이 기록을 모두 지울까요?")) return;
+    memo = {}; quizState = {};
+    persistMemo(); persistQuiz();
+    render();
+    toast("기록을 초기화했어요");
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
