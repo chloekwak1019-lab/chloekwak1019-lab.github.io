@@ -5,6 +5,12 @@
 - 배포 주소: <https://chloekwak1019-lab.github.io/> (→ `toeic.html`로 자동 이동)
 - 직접 주소: <https://chloekwak1019-lab.github.io/toeic.html>
 
+## 배포 환경
+
+- 저장소: `chloekwak1019-lab/chloekwak1019-lab.github.io` (public, 브랜치 `main`)
+- GitHub Pages: **main 브랜치 루트**를 그대로 배포(별도 빌드 없음). 저장소 이름이 `<아이디>.github.io`여야 루트 주소로 열립니다. **이름을 바꾸면 주소가 깨지니 그대로 두세요.**
+- 반영 지연: push 후 보통 30~60초. CDN 캐시가 최대 10분 남을 수 있어 바로 확인이 안 되면 `?v=2` 같은 쿼리를 붙여 보세요.
+
 ## 파일 구성
 
 | 파일 | 역할 |
