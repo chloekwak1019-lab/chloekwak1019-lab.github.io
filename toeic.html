@@ -729,8 +729,8 @@ window.SETS = [
     h.push('    <div class="day__top">');
     h.push('      <span class="day__no">Day ' + esc(set.day || 1) + "</span>");
     h.push('      <span class="day__date">' + esc(fmtDate(set.date)) + "</span>");
-    var dd = ddayText(set.date);
-    if (dd) h.push('      <span class="day__d">' + esc(dd) + "</span>");
+    var dd = ddayText(EXAM_DAY);      // 시험일 기준 D-day (예: D-26)
+    if (dd) h.push('      <span class="day__d">시험 ' + esc(dd) + "</span>");
     h.push('      <span class="day__prog' + (allDone ? " is-done" : "") + '">' + (allDone ? "다 외웠어요 ✨" : doneCount + "/" + words.length) + "</span>");
     h.push("    </div>");
     h.push('    <h2 class="day__topic">' + esc(set.topic || "") +
