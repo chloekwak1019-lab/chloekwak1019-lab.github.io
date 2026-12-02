@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 2,
+    date: "2026-12-02",
+    topic: "Part 5 고난도 문법·어휘",
+    subtopic: "분사구문 능동·수동 · 복합관계사",
+    points: [
+      {
+        t: "① 분사구문 능동(-ing) vs 수동(p.p.) — 주절의 주어를 보세요",
+        b: "분사구문의 의미상 주어는 <b>주절의 주어</b>입니다. 주절 주어가 동작을 직접 하면 <b>-ing</b>(보통 뒤에 목적어 있음), 당하면 <b>p.p.</b>(보통 뒤에 목적어 없이 전치사구/부사구 이어짐). 접속사(Once, When, Although 등)가 남아 있어도 원리는 같습니다."
+      },
+      {
+        t: "② 복합관계대명사 whoever vs whomever — 선행사 유무와 격 확인",
+        b: "앞에 <b>선행사가 없고</b> 문장 안에서 명사절(주어·목적어·전치사 뒤) 역할을 하면 <b>whoever / whatever / whichever</b>를 씁니다. 특히 전치사 뒤라도 뒤 절에서 <b>주어</b> 자리면 목적격 whomever가 아니라 주격 <b>whoever</b>가 정답입니다."
+      }
+    ],
+    words: [
+      {
+        word: "remuneration",
+        ipa: "/rɪˌmjuːnəˈreɪʃən/",
+        pos: "명사",
+        mean: "보수, 급여, 보상",
+        ex: {
+          en: "The company offers a competitive remuneration package to attract experienced engineers.",
+          ko: "그 회사는 숙련된 엔지니어를 유치하기 위해 경쟁력 있는 보수 패키지를 제공한다."
+        },
+        colls: [
+          { en: "remuneration package", ko: "보수 패키지" },
+          { en: "additional remuneration", ko: "추가 보수" }
+        ],
+        note: "salary, compensation의 격식체 동의어로 Part 7 채용 공고·계약서 지문에 자주 나옵니다. 불가산명사로 쓰이는 경우가 많아요."
+      },
+      {
+        word: "stringent",
+        ipa: "/ˈstrɪndʒənt/",
+        pos: "형용사",
+        mean: "엄격한, 까다로운",
+        ex: {
+          en: "All medical device manufacturers must comply with stringent quality control standards.",
+          ko: "모든 의료기기 제조사는 엄격한 품질 관리 기준을 준수해야 한다."
+        },
+        colls: [
+          { en: "stringent standards", ko: "엄격한 기준" },
+          { en: "stringent regulations", ko: "엄격한 규정" }
+        ],
+        note: "strict의 고난도 유의어. safety, security, environmental regulations와 짝을 이뤄 Part 5/6 어휘 문제에 단골로 출제됩니다."
+      },
+      {
+        word: "waive",
+        ipa: "/weɪv/",
+        pos: "타동사",
+        mean: "면제하다, (권리를) 포기하다",
+        ex: {
+          en: "Management agreed to waive the cancellation fee for clients affected by the system outage.",
+          ko: "경영진은 시스템 장애 영향을 받은 고객의 취소 수수료를 면제하기로 합의했다."
+        },
+        colls: [
+          { en: "waive the fee", ko: "수수료를 면제하다" },
+          { en: "waive one's right", ko: "권리를 포기하다" }
+        ],
+        note: "명사형은 waiver(면제, 권리 포기 각서). 'fee / charge / requirement / right'가 목적어로 오면 정답 후보 1순위입니다."
+      },
+      {
+        word: "commensurate",
+        ipa: "/kəˈmenʃərət/",
+        pos: "형용사",
+        mean: "~에 비례하는, 상응하는",
+        ex: {
+          en: "The starting salary will be commensurate with the candidate's qualifications and prior experience.",
+          ko: "초봉은 지원자의 자격 요건과 이전 경력에 상응하여 책정될 것입니다."
+        },
+        colls: [
+          { en: "be commensurate with ~", ko: "~에 상응하다" },
+          { en: "commensurate compensation", ko: "그에 걸맞은 보상" }
+        ],
+        note: "전치사 with와 거의 세트처럼 쓰입니다. 빈칸 뒤에 with가 있고 급여·보상·노력 맥락이면 900+ 단골 정답이에요."
+      },
+      {
+        word: "unprecedented",
+        ipa: "/ʌnˈpresɪdentɪd/",
+        pos: "형용사",
+        mean: "전례 없는, 유례없는",
+        ex: {
+          en: "The newly launched electric sedan generated unprecedented demand across European markets.",
+          ko: "새로 출시된 전기 세단은 유럽 시장 전역에서 전례 없는 수요를 이끌어 냈다."
+        },
+        colls: [
+          { en: "unprecedented demand", ko: "전례 없는 수요" },
+          { en: "at an unprecedented rate", ko: "유례없는 속도로" }
+        ],
+        note: "un- + precedent(선례) + -ed. growth, demand, scale, level과 자주 결합하며 Part 7 기사·보도자료 지문에도 자주 등장합니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "------- in accordance with the updated safety regulations, the renovated laboratory will reopen next Monday.",
+        opts: ["Inspect", "Inspecting", "Inspected", "To inspect"],
+        ans: 2,
+        exp: "주절의 주어 <b>the renovated laboratory</b>는 '점검을 받는' 대상이고 빈칸 뒤에 목적어도 없으므로 수동 분사구문 <b>Inspected</b>(C)가 정답입니다."
+      },
+      {
+        q: "The committee will award the research grant to ------- submits the most feasible proposal by Friday.",
+        opts: ["who", "whoever", "whomever", "whichever"],
+        ans: 1,
+        exp: "전치사 to의 목적어인 명사절을 이끌면서 뒤 동사 submits의 <b>주어</b> 역할까지 해야 하므로 주격 복합관계대명사 <b>whoever</b>(B)가 정답입니다. whomever는 목적격이라 주어 자리에 쓸 수 없습니다."
+      },
+      {
+        q: "The starting salary for the senior analyst position will be ------- with the candidate's qualifications and experience.",
+        opts: ["commensurate", "consecutive", "contingent", "conducive"],
+        ans: 0,
+        exp: "<b>be commensurate with ~</b>는 '~에 상응하다/비례하다'라는 뜻의 900+ 필수 연어입니다. contingent on(~에 달려 있는), conducive to(~에 도움이 되는)와 전치사 짝을 구별하세요."
+      },
+      {
+        q: "First-time applicants who register before December 15 will have their application fee ------- automatically.",
+        opts: ["waived", "exerted", "rectified", "ensued"],
+        ans: 0,
+        exp: "<b>have + 목적어(their application fee) + p.p.</b> 구문으로 '신청 수수료가 면제되다'라는 의미가 자연스러우므로 <b>waived</b>(A)가 정답입니다."
+      }
+    ]
+  },
+  {
     day: 1,
     date: "2026-12-01",
     topic: "Part 5 고난도 문법·어휘",
