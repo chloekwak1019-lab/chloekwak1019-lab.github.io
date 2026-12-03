@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 3,
+    date: "2026-12-03",
+    topic: "Part 5·6 고난도 문법·어휘",
+    subtopic: "부분표현 수일치 · 접속부사 vs 접속사",
+    points: [
+      {
+        t: "① 부분표현 수일치 — a number of vs the number of",
+        b: "<b>some / most / half / percent of + 명사</b>는 of 뒤 명사에 수를 맞춥니다. 반면 <b>a number of + 복수명사</b>는 '많은 ~'로 <b>복수 동사</b>, <b>the number of + 복수명사</b>는 '~의 수'로 <b>단수 동사</b>를 씁니다."
+      },
+      {
+        t: "② 접속부사 vs 접속사 — 문장 부호(;, .)를 먼저 확인",
+        b: "세미콜론(<b>;</b>)이나 마침표(<b>.</b>) 뒤에서 쉼표(<b>,</b>)를 달고 나오는 빈칸은 <b>접속부사</b>(nonetheless, therefore, moreover) 자리입니다. although, whereas 같은 접속사나 despite 같은 전치사는 들어갈 수 없어요."
+      }
+    ],
+    words: [
+      {
+        word: "mitigate",
+        ipa: "/ˈmɪtɪɡeɪt/",
+        pos: "타동사",
+        mean: "완화하다, 경감하다",
+        ex: {
+          en: "To mitigate the impact of rising fuel prices, the logistics team redesigned its delivery routes.",
+          ko: "연료비 상승의 영향을 완화하기 위해 물류팀은 배송 경로를 재설계했다."
+        },
+        colls: [
+          { en: "mitigate risks", ko: "위험을 완화하다" },
+          { en: "mitigate the impact", ko: "영향을 경감하다" }
+        ],
+        note: "alleviate, ease의 격식체 동의어. risk, damage, impact, effect와 함께 Part 5/7에 매우 자주 나옵니다."
+      },
+      {
+        word: "plausible",
+        ipa: "/ˈplɔːzəbl/",
+        pos: "형용사",
+        mean: "그럴듯한, 타당한",
+        ex: {
+          en: "The auditor asked for a more plausible explanation for the unexpected expense.",
+          ko: "감사관은 예상치 못한 지출에 대해 더 타당한 설명을 요구했다."
+        },
+        colls: [
+          { en: "a plausible explanation", ko: "타당한 설명" },
+          { en: "plausible reason", ko: "그럴듯한 이유" }
+        ],
+        note: "명사형은 plausibility. explanation, argument, scenario와 짝을 이뤄 자주 출제됩니다."
+      },
+      {
+        word: "lucrative",
+        ipa: "/ˈluːkrətɪv/",
+        pos: "형용사",
+        mean: "수익성이 좋은, 수지맞는",
+        ex: {
+          en: "The firm secured a lucrative five-year contract with an overseas distributor.",
+          ko: "그 회사는 해외 유통업체와 수익성 높은 5년 계약을 따냈다."
+        },
+        colls: [
+          { en: "a lucrative contract", ko: "수익성 좋은 계약" },
+          { en: "lucrative market", ko: "수익성 있는 시장" }
+        ],
+        note: "profitable의 고득점 유의어. contract, deal, partnership, market을 수식할 때 단골 정답입니다."
+      },
+      {
+        word: "contingent",
+        ipa: "/kənˈtɪndʒənt/",
+        pos: "형용사",
+        mean: "~에 달려 있는, 조건부의",
+        ex: {
+          en: "Final approval of the merger remains contingent upon the board's environmental review.",
+          ko: "합병의 최종 승인은 이사회의 환경 검토에 달려 있다."
+        },
+        colls: [
+          { en: "contingent on/upon ~", ko: "~에 달려 있는" },
+          { en: "contingent plan", ko: "비상 계획" }
+        ],
+        note: "전치사 on 또는 upon과 함께 씁니다. dependent on의 고난도 대체 표현으로 900+ 변별력 문제에 자주 나옵니다."
+      },
+      {
+        word: "disseminate",
+        ipa: "/dɪˈsemɪneɪt/",
+        pos: "타동사",
+        mean: "널리 퍼뜨리다, 전파하다",
+        ex: {
+          en: "The HR department will disseminate the updated safety policy to all regional offices.",
+          ko: "인사부는 개정된 안전 정책을 모든 지역 지사에 전파할 예정이다."
+        },
+        colls: [
+          { en: "disseminate information", ko: "정보를 전파하다" },
+          { en: "widely disseminated", ko: "널리 보급된" }
+        ],
+        note: "distribute보다 '정보·지침·지식을 널리 알리다'라는 뜻에 특화돼 있습니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "A growing number of regional branches ------- transitioning to paperless billing systems this quarter.",
+        opts: ["is", "are", "has been", "was"],
+        ans: 1,
+        exp: "<b>a number of + 복수명사</b>는 '많은 ~'이라는 뜻으로 <b>복수 취급</b>하므로 복수 동사 <b>are</b>(B)가 정답입니다. (the number of와 구별하세요)"
+      },
+      {
+        q: "The final approval of the merger remains ------- upon the regulatory board's environmental assessment.",
+        opts: ["contingent", "consistent", "comparable", "compatible"],
+        ans: 0,
+        exp: "<b>be contingent upon ~</b>은 '~에 달려 있다/조건부이다'라는 뜻입니다. consistent/compatible은 with, comparable은 to/with와 짝을 이룹니다."
+      },
+      {
+        q: "The quarterly sales figures exceeded our initial projections; -------, operating costs rose sharply due to supply delays.",
+        opts: ["although", "nonetheless", "despite", "whereas"],
+        ans: 1,
+        exp: "세미콜론(;) 뒤 쉼표(,) 앞에는 문장을 연결하는 <b>접속부사 nonetheless</b>(그럼에도 불구하고)가 들어가야 합니다. although·whereas는 접속사, despite는 전치사입니다."
+      },
+      {
+        q: "To ------- the impact of rising fuel prices, the logistics team redesigned its regional delivery routes.",
+        opts: ["mitigate", "aggravate", "speculate", "fluctuate"],
+        ans: 0,
+        exp: "연료비 상승의 영향을 '완화하기 위해'라는 문맥이므로 <b>mitigate</b>(A)가 정답입니다. aggravate는 '악화시키다'로 반대 뜻입니다."
+      }
+    ]
+  },
+  {
     day: 2,
     date: "2026-12-02",
     topic: "Part 5 고난도 문법·어휘",
