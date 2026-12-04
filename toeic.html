@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 4,
+    date: "2026-12-04",
+    topic: "Part 5·6 고난도 문법·어휘",
+    subtopic: "당위성 that절 동사원형 · 부정부사 도치(No sooner ~ than)",
+    points: [
+      {
+        t: "① 당위성 that절 동사원형 (should 생략)",
+        b: "<b>recommend / suggest / insist / stipulate + that + S + (should) V원형</b> 구조에서는 주절이 과거시제라도 that절 안에 <b>동사원형</b>(수동이면 be p.p.)을 씁니다. '명시/제안하다'라는 당위성인지 단순 사실 전달인지 문맥으로 구별하세요."
+      },
+      {
+        t: "② 부정부사 도치 & 짝꿍 (No sooner ~ than)",
+        b: "<b>No sooner / Hardly / Not until</b> 등이 문두에 오면 뒤 절은 <b>조동사 + 주어 + 본동사</b>로 도치됩니다. 특히 <b>No sooner had S p.p. than ~</b>은 접속사 <b>than</b>이 짝꿍이에요(when 오답 주의)."
+      }
+    ],
+    words: [
+      {
+        word: "stipulate",
+        ipa: "/ˈstɪp.jə.leɪt/",
+        pos: "타동사",
+        mean: "규정하다, 명시하다",
+        ex: {
+          en: "The contract stipulates that all invoices be settled within 30 days.",
+          ko: "계약서는 모든 청구서가 30일 이내에 정산되어야 한다고 명시하고 있다."
+        },
+        colls: [
+          { en: "stipulate that ~", ko: "~라고 명시하다" },
+          { en: "stipulate in the agreement", ko: "계약서에 규정하다" }
+        ],
+        note: "뒤에 당위성 that절(동사원형)을 자주 이끄는 900+ 단골 동사입니다."
+      },
+      {
+        word: "imperative",
+        ipa: "/ɪmˈper.ə.tɪv/",
+        pos: "형용사",
+        mean: "반드시 해야 하는, 긴요한",
+        ex: {
+          en: "It is imperative that every department submit its budget by Friday.",
+          ko: "모든 부서가 금요일까지 예산안을 제출하는 것이 필수적이다."
+        },
+        colls: [
+          { en: "It is imperative that ~", ko: "~하는 것이 필수적이다" },
+          { en: "an imperative task", ko: "시급한 과제" }
+        ],
+        note: "necessary, essential과 함께 당위성 that절 동사원형을 부르는 형용사입니다."
+      },
+      {
+        word: "scrutinize",
+        ipa: "/ˈskruː.tɪ.naɪz/",
+        pos: "타동사",
+        mean: "면밀히 조사하다, 꼼꼼히 검토하다",
+        ex: {
+          en: "Auditors will scrutinize the quarterly expense reports next week.",
+          ko: "감사관들이 다음 주에 분기별 지출 보고서를 면밀히 검토할 예정이다."
+        },
+        colls: [
+          { en: "scrutinize financial records", ko: "재무 기록을 정밀 검토하다" },
+          { en: "scrutinize a proposal", ko: "제안서를 면밀히 살피다" }
+        ],
+        note: "examine closely의 고급 동의어로 Part 7 패러프레이징에 자주 나옵니다."
+      },
+      {
+        word: "unanimous",
+        ipa: "/juːˈnæn.ɪ.məs/",
+        pos: "형용사",
+        mean: "만장일치의",
+        ex: {
+          en: "The board reached a unanimous decision to expand overseas.",
+          ko: "이사회는 해외 확장에 대해 만장일치의 결정을 내렸다."
+        },
+        colls: [
+          { en: "unanimous approval", ko: "만장일치 승인" },
+          { en: "be unanimous in ~", ko: "~에 대해 의견이 일치하다" }
+        ],
+        note: "부사형 unanimously(만장일치로)도 Part 5·6에 빈출됩니다."
+      },
+      {
+        word: "obsolete",
+        ipa: "/ˌɑːb.səˈliːt/",
+        pos: "형용사",
+        mean: "구식의, 더 이상 쓰이지 않는",
+        ex: {
+          en: "New software updates have made the older accounting system obsolete.",
+          ko: "새 소프트웨어 업데이트로 기존 회계 시스템이 구식이 되었다."
+        },
+        colls: [
+          { en: "become obsolete", ko: "쓸모없게 되다" },
+          { en: "render ~ obsolete", ko: "~를 구식으로 만들다" }
+        ],
+        note: "outdated의 900+ 동의어로, 5형식(render/make + O + obsolete) 목적격 보어 자리에 잘 나옵니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "The external auditor recommended that the finance department ------- its expense reporting procedures immediately.",
+        opts: ["revises", "revised", "revise", "revising"],
+        ans: 2,
+        exp: "주절 동사 <b>recommended</b>가 당위(~해야 한다고 권고하다)를 나타내므로 that절에는 시제·수 일치와 무관하게 동사원형 <b>revise</b>가 와야 합니다."
+      },
+      {
+        q: "No sooner had the keynote speaker finished her remarks ------- the audience broke into applause.",
+        opts: ["when", "than", "until", "while"],
+        ans: 1,
+        exp: "비교급 <b>No sooner</b>와 짝을 이루는 접속사는 <b>than</b>입니다(Hardly/Scarcely는 when)."
+      },
+      {
+        q: "The revised vendor agreement explicitly ------- that all shipments must pass quality inspection before payment.",
+        opts: ["stipulates", "speculates", "simulates", "stagnates"],
+        ans: 0,
+        exp: "개정된 계약서가 결제 전 품질 검사를 통과해야 한다고 명확히 <b>명시한다(stipulates)</b>는 문맥이 자연스럽습니다."
+      },
+      {
+        q: "Rapid advances in cloud software have rendered several legacy filing systems virtually -------.",
+        opts: ["unanimous", "imperative", "obsolete", "lucrative"],
+        ans: 2,
+        exp: "클라우드 소프트웨어의 발전으로 기존 문서 보관 시스템이 사실상 <b>구식이 되었다(obsolete)</b>는 뜻이므로 5형식 목적격 보어로 <b>obsolete</b>가 정답입니다."
+      }
+    ]
+  },
+  {
     day: 3,
     date: "2026-12-03",
     topic: "Part 5·6 고난도 문법·어휘",
