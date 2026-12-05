@@ -426,6 +426,143 @@
 <script>
 window.SETS = [
   {
+    day: 5,
+    date: "2026-12-05 (토)",
+    topic: "건강과 일상 습관",
+    subtopic: "권고 표현(devraient / il faut) · 기간 표현(depuis)",
+    level: "B1",
+    points: [
+      {
+        t: "① 권고·의무 표현 (devraient / il faut que + 접속법)",
+        b: "DELF B1 작문·말하기에서 조언할 때 <b>Il faut + 동사원형</b>보다 조건법 <b>On devrait + 동사원형</b>(~하는 게 좋겠다)이나 <b>Il faut que + 주어 + 접속법</b>을 쓰면 훨씬 설득력 있는 B1 답안이 됩니다."
+      },
+      {
+        t: "② 계속 vs 완료 기간 (depuis / pendant)",
+        b: "과거부터 현재까지 계속되는 습관에는 <b>depuis + 기간/시점</b>(현재시제와 함께: <i>Je fais du sport depuis deux ans</i>), 끝난 기간에는 <b>pendant + 기간</b>을 구분해 쓰세요."
+      }
+    ],
+    words: [
+      {
+        word: "l'alimentation",
+        ipa: "/lali.mɑ̃.ta.sjɔ̃/",
+        pos: "명사",
+        gender: "f.",
+        mean: "식습관, 영양 섭취",
+        ex: {
+          fr: "Une alimentation équilibrée est essentielle pour rester en forme.",
+          ko: "균형 잡힌 식습관은 건강을 유지하는 데 필수적이다."
+        },
+        colls: [
+          { fr: "une alimentation saine", ko: "건강한 식단" },
+          { fr: "l'alimentation biologique", ko: "유기농 식품" }
+        ],
+        tip: "형용사 équilibré(균형 잡힌)와 함께 DELF B1 건강 주제에 거의 매번 등장합니다."
+      },
+      {
+        word: "le bien-être",
+        ipa: "/lə bjɛ̃.nɛtʁ/",
+        pos: "명사",
+        gender: "m.",
+        mean: "웰빙, 심신의 건강·안정",
+        ex: {
+          fr: "Le sommeil joue un rôle clé dans notre bien-être quotidien.",
+          ko: "수면은 우리의 일상적 심신 안정에 핵심 역할을 한다."
+        },
+        colls: [
+          { fr: "le bien-être mental", ko: "정신적 웰빙" },
+          { fr: "favoriser le bien-être", ko: "건강·안정을 증진하다" }
+        ],
+        tip: "복합명사이며 주로 단수로 사용합니다."
+      },
+      {
+        word: "se détendre",
+        ipa: "/sə de.tɑ̃dʁ/",
+        pos: "대명동사",
+        mean: "긴장을 풀다, 휴식하다",
+        ex: {
+          fr: "Après une longue semaine, j'aime me détendre en écoutant de la musique.",
+          ko: "긴 한 주가 끝나면 음악을 들으며 긴장을 푸는 것을 좋아한다."
+        },
+        colls: [
+          { fr: "se détendre un peu", ko: "잠시 휴식하다" },
+          { fr: "un moment de détente", ko: "휴식의 시간" }
+        ],
+        tip: "명사형 la détente(휴식)도 함께 알아두면 말하기·작문에 유용합니다."
+      },
+      {
+        word: "éviter",
+        ipa: "/e.vi.te/",
+        pos: "타동사",
+        mean: "피하다, 삼가다",
+        ex: {
+          fr: "Il vaut mieux éviter de boire du café tard le soir.",
+          ko: "늦은 밤에는 커피를 마시는 것을 피하는 편이 낫다."
+        },
+        colls: [
+          { fr: "éviter de + 동사원형", ko: "~하는 것을 피하다" },
+          { fr: "éviter le stress", ko: "스트레스를 피하다" }
+        ],
+        tip: "뒤에 동사원형이 올 때 반드시 전치사 de(éviter de + V)를 붙입니다!"
+      },
+      {
+        word: "quotidien(ne)",
+        ipa: "/kɔ.ti.djɛ̃/",
+        pos: "형용사",
+        mean: "매일의, 일상적인",
+        ex: {
+          fr: "La marche quotidienne réduit considérablement le stress.",
+          ko: "매일 걷기는 스트레스를 크게 줄여 준다."
+        },
+        colls: [
+          { fr: "la vie quotidienne", ko: "일상생활" },
+          { fr: "au quotidien", ko: "매일, 일상에서" }
+        ],
+        tip: "명사형 표현 au quotidien은 '매일'이라는 뜻으로 에세이에 쓰기 좋습니다."
+      },
+      {
+        word: "épuisé(e)",
+        ipa: "/e.pɥi.ze/",
+        pos: "형용사",
+        mean: "기진맥진한, 지친",
+        ex: {
+          fr: "Sans pause suffisante, on se sent vite épuisé.",
+          ko: "충분한 휴식이 없으면 금방 기진맥진해진다."
+        },
+        colls: [
+          { fr: "être complètement épuisé(e)", ko: "완전히 지치다" },
+          { fr: "épuisement professionnel", ko: "번아웃" }
+        ],
+        tip: "fatigué보다 한 단계 더 강한 표현으로 B1 어휘력 점수에 유리합니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Pour garder la santé, il vaut mieux éviter ------- trop de sucre le soir.",
+        opts: ["à manger", "de manger", "pour manger", "manger"],
+        ans: 1,
+        exp: "동사 <b>éviter</b>는 뒤에 동사원형이 올 때 반드시 전치사 <b>de</b>를 취합니다(<b>éviter de + 동사원형</b>)."
+      },
+      {
+        q: "Je pratique le yoga ------- trois ans, et cela m'aide beaucoup à me détendre.",
+        opts: ["depuis", "pendant", "dans", "pour"],
+        ans: 0,
+        exp: "과거에 시작해 <b>지금까지 계속</b>하고 있는 습관이므로 현재시제(<i>pratique</i>)와 함께 <b>depuis</b>(~째)가 정답입니다."
+      },
+      {
+        q: "Pour réduire le stress au travail, les employés ------- prendre de vraies pauses à midi.",
+        opts: ["devraient", "évitent", "détendent", "épuisent"],
+        ans: 0,
+        exp: "부드러운 권고·조언을 나타낼 때 <b>devoir의 조건법(devraient + 동사원형: ~하는 것이 좋겠다)</b>을 씁니다."
+      },
+      {
+        q: "Une ------- équilibrée et un bon sommeil sont essentiels pour le bien-être.",
+        opts: ["alimentation", "détente", "marche", "habitude"],
+        ans: 0,
+        exp: "형용사 <i>équilibrée</i>(균형 잡힌)와 가장 자연스럽게 어울려 '균형 잡힌 식습관'을 뜻하는 <b>alimentation</b>이 정답입니다."
+      }
+    ]
+  },
+  {
     day: 4,
     date: "2026-12-04",
     topic: "디지털 생활과 미디어",
