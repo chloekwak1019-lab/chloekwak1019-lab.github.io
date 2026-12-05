@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 5,
+    date: "2026-12-05",
+    topic: "Part 5·6 고난도 문법·어휘",
+    subtopic: "전치사 + 관계대명사 · 5형식 가목적어 it",
+    points: [
+      {
+        t: "① 전치사 + 관계대명사 vs 일반 관계대명사",
+        b: "빈칸 뒤에 <b>완전한 절</b>(주어+타동사+목적어 또는 수동태 완전절)이 오면 <b>which/that</b> 단독이 아니라 <b>전치사 + which</b> 자리입니다. 선행사와 어울리는 전치사(under the terms → under which)를 함께 확인하세요."
+      },
+      {
+        t: "② 5형식 가목적어 it 구문",
+        b: "<b>make / find / consider / deem + it + 형용사 + to V(또는 that절)</b> 구조에서 가목적어 자리에는 <b>that / this</b>를 쓸 수 없고 반드시 <b>it</b>만 들어갑니다."
+      }
+    ],
+    words: [
+      {
+        word: "deem",
+        ipa: "/diːm/",
+        pos: "타동사",
+        mean: "~라고 여기다, 간주하다",
+        ex: {
+          en: "Management deemed it necessary to revise the safety guidelines.",
+          ko: "경영진은 안전 지침을 개정할 필요가 있다고 판단했다."
+        },
+        colls: [
+          { en: "deem it necessary to V", ko: "~할 필요가 있다고 여기다" },
+          { en: "be deemed + 형용사", ko: "~하다고 간주되다" }
+        ],
+        note: "consider의 격식체 동의어로 5형식(deem + O + 형용사)에 자주 출제됩니다."
+      },
+      {
+        word: "conducive",
+        ipa: "/kənˈdjuː.sɪv/",
+        pos: "형용사",
+        mean: "~에 도움이 되는, 기여하는",
+        ex: {
+          en: "Quiet workstations are conducive to higher employee productivity.",
+          ko: "조용한 업무 공간은 직원들의 생산성 향상에 도움이 된다."
+        },
+        colls: [
+          { en: "be conducive to + 명사", ko: "~에 도움이 되다" },
+          { en: "a conducive environment", ko: "우호적인 환경" }
+        ],
+        note: "전치사 to와 짝을 이루는 대표 형용사입니다(to 뒤에는 명사/동명사!)."
+      },
+      {
+        word: "exemption",
+        ipa: "/ɪɡˈzemp.ʃən/",
+        pos: "명사",
+        mean: "면제, 공제",
+        ex: {
+          en: "Nonprofit organizations may apply for an exemption from local taxes.",
+          ko: "비영리 단체는 지방세 면제를 신청할 수 있다."
+        },
+        colls: [
+          { en: "tax exemption", ko: "세금 면제" },
+          { en: "grant an exemption", ko: "면제를 허가하다" }
+        ],
+        note: "동사 exempt(~를 면제하다)와 전치사 from을 함께 익혀 두세요."
+      },
+      {
+        word: "pertinent",
+        ipa: "/ˈpɜːr.tɪ.nənt/",
+        pos: "형용사",
+        mean: "관련된, 적절한",
+        ex: {
+          en: "Please attach all pertinent receipts to your reimbursement form.",
+          ko: "환급 신청서에 관련된 모든 영수증을 첨부해 주세요."
+        },
+        colls: [
+          { en: "pertinent to ~", ko: "~와 관련된" },
+          { en: "pertinent information", ko: "관련 정보" }
+        ],
+        note: "relevant의 900+ 동의어로 Part 7 동의어 문제에도 단골입니다."
+      },
+      {
+        word: "streamline",
+        ipa: "/ˈstriːm.laɪn/",
+        pos: "타동사",
+        mean: "간소화하다, 효율화하다",
+        ex: {
+          en: "The new digital portal will streamline the onboarding process.",
+          ko: "새 디지털 포털은 신규 입사 절차를 간소화할 것이다."
+        },
+        colls: [
+          { en: "streamline operations", ko: "업무를 효율화하다" },
+          { en: "streamlined procedure", ko: "간소화된 절차" }
+        ],
+        note: "simplify / make more efficient와 패러프레이징되는 빈출 동사입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "The new scheduling policy makes ------- much easier for remote staff to coordinate across time zones.",
+        opts: ["that", "it", "this", "them"],
+        ans: 1,
+        exp: "<b>makes + 가목적어 it + 형용사(much easier) + 의미상 주어(for ~) + 진목적어(to coordinate)</b> 구문이므로 <b>it</b>만 들어갈 수 있습니다."
+      },
+      {
+        q: "The terms ------- the joint venture was established were reviewed by both legal teams.",
+        opts: ["which", "under which", "that", "what"],
+        ans: 1,
+        exp: "빈칸 뒤 <i>the joint venture was established</i>가 수동태로 완전한 절이므로 <b>전치사 + 관계대명사(under which)</b>가 정답입니다(establish under the terms)."
+      },
+      {
+        q: "Adequate ventilation and natural lighting are highly ------- to maintaining focus in the office.",
+        opts: ["conducive", "pertinent", "unanimous", "obsolete"],
+        ans: 0,
+        exp: "전치사 <b>to + 동명사(maintaining)</b>와 호응하여 '~에 도움이 되다'를 뜻하는 <b>conducive</b>가 정답입니다."
+      },
+      {
+        q: "By automating invoice approvals, the accounting division aims to ------- monthly closing tasks.",
+        opts: ["streamline", "scrutinize", "stipulate", "mitigate"],
+        ans: 0,
+        exp: "청구서 승인을 자동화하여 월말 마감 업무를 <b>효율화·간소화하다(streamline)</b>라는 문맥이 가장 자연스럽습니다."
+      }
+    ]
+  },
+  {
     day: 4,
     date: "2026-12-04",
     topic: "Part 5·6 고난도 문법·어휘",
