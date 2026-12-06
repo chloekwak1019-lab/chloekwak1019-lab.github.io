@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 6,
+    date: "2026-12-06",
+    topic: "Part 5·6 고난도 문법·어휘",
+    subtopic: "가정법 도치(Should/Were/Had) · 양보 복합관계사",
+    points: [
+      {
+        t: "① 가정법 if 생략 도치 (Should / Were / Had + 주어)",
+        b: "<b>If</b>가 생략되면 <b>Should + 주어 + 동사원형</b>(미래 가정), <b>Were + 주어 + to V/명사</b>(현재 가정), <b>Had + 주어 + p.p.</b>(과거완료 가정) 순으로 도치됩니다. 주절 시제(will / would / would have p.p.)를 함께 확인하세요."
+      },
+      {
+        t: "② 복합관계부사 however vs 복합관계대명사 whatever",
+        b: "<b>however + 형용사/부사 + 주어 + 동사</b>(~아무리 …하더라도) 뒤에는 형용사·부사가 바로 붙고, <b>whatever + (명사) + 주어 + 동사</b>는 뒤에 불완전한 절이나 수식 명사가 옵니다."
+      }
+    ],
+    words: [
+      {
+        word: "ramification",
+        ipa: "/ˌræm.ɪ.fɪˈkeɪ.ʃən/",
+        pos: "명사",
+        mean: "파급 효과, (예상치 못한) 결과",
+        ex: {
+          en: "The board carefully weighed the legal ramifications of the merger.",
+          ko: "이사회는 합병의 법적 파급 효과를 신중히 검토했다."
+        },
+        colls: [
+          { en: "legal ramifications", ko: "법적 파급 효과" },
+          { en: "far-reaching ramifications", ko: "광범위한 영향" }
+        ],
+        note: "보통 복수형(ramifications)으로 쓰이며 consequence의 격식체 동의어입니다."
+      },
+      {
+        word: "substantiate",
+        ipa: "/səbˈstæn.ʃi.eɪt/",
+        pos: "타동사",
+        mean: "입증하다, 근거를 대다",
+        ex: {
+          en: "Consultants must substantiate their projections with market data.",
+          ko: "컨설턴트들은 시장 데이터로 예측치를 입증해야 한다."
+        },
+        colls: [
+          { en: "substantiate a claim", ko: "주장을 입증하다" },
+          { en: "unsubstantiated rumor", ko: "근거 없는 소문" }
+        ],
+        note: "Part 7에서 prove / back up / verify와 패러프레이징되는 단골 동사입니다."
+      },
+      {
+        word: "viable",
+        ipa: "/ˈvaɪ.ə.bəl/",
+        pos: "형용사",
+        mean: "실행 가능한, 성공할 수 있는",
+        ex: {
+          en: "Solar microgrids offer a viable alternative for remote factories.",
+          ko: "태양광 마이크로그리드는 외딴 공장에 실행 가능한 대안을 제공한다."
+        },
+        colls: [
+          { en: "economically viable", ko: "경제적으로 타당한" },
+          { en: "a viable option", ko: "실현 가능한 선택지" }
+        ],
+        note: "feasible / workable과 함께 Part 5·7에 자주 나옵니다."
+      },
+      {
+        word: "circumvent",
+        ipa: "/ˌsɜːr.kəmˈvent/",
+        pos: "타동사",
+        mean: "우회하다, 교묘히 피하다",
+        ex: {
+          en: "New encryption protocols prevent users from circumventing security checks.",
+          ko: "새 암호화 프로토콜은 사용자가 보안 검사를 우회하지 못하게 막는다."
+        },
+        colls: [
+          { en: "circumvent regulations", ko: "규정을 우회하다" },
+          { en: "circumvent an obstacle", ko: "장애물을 피하다" }
+        ],
+        note: "avoid / bypass의 고난도 동의어로 계약·규정 지문에 자주 등장합니다."
+      },
+      {
+        word: "tentative",
+        ipa: "/ˈten.tə.tɪv/",
+        pos: "형용사",
+        mean: "잠정적인, 임시의",
+        ex: {
+          en: "We have reached a tentative agreement on the delivery schedule.",
+          ko: "우리는 배송 일정에 대해 잠정 합의에 도달했다."
+        },
+        colls: [
+          { en: "tentative schedule", ko: "잠정 일정" },
+          { en: "tentatively scheduled", ko: "잠정 예정된" }
+        ],
+        note: "provisional(Day 1)과 짝을 이루는 동의어로 부사 tentatively도 빈출입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "------- the vendor fail to meet the Friday deadline, a late penalty will be deducted from the invoice.",
+        opts: ["Should", "Were", "Had", "Unless"],
+        ans: 0,
+        exp: "주절이 <i>will be deducted</i>(미래)이고 동사원형 <i>fail</i>이 이어졌으므로 <b>If the vendor should fail</b>에서 If가 생략된 <b>Should</b> 도치 구문입니다."
+      },
+      {
+        q: "------- complex the regulatory audit may seem, early preparation keeps disruptions minimal.",
+        opts: ["Whatever", "However", "Whichever", "Whenever"],
+        ans: 1,
+        exp: "바로 뒤에 <b>형용사 complex</b>를 수식해 '아무리 복잡해 보일지라도'라는 양보절을 이끄는 <b>However</b>가 정답입니다."
+      },
+      {
+        q: "The internal auditor asked the department head to ------- the travel expenses with original receipts.",
+        opts: ["substantiate", "circumvent", "expedite", "waive"],
+        ans: 0,
+        exp: "출장 경비를 원본 영수증으로 <b>입증하다·증빙하다(substantiate)</b>라는 문맥이 가장 정확합니다."
+      },
+      {
+        q: "After reviewing three proposals, the committee selected the most financially ------- plan for next year.",
+        opts: ["viable", "tentative", "obsolete", "unanimous"],
+        ans: 0,
+        exp: "재정적으로 가장 <b>실행 가능한·타당한(viable)</b> 계획을 선정했다는 문맥이 자연스럽습니다."
+      }
+    ]
+  },
+  {
     day: 5,
     date: "2026-12-05",
     topic: "Part 5·6 고난도 문법·어휘",
