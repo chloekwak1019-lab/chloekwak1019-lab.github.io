@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 7,
+    date: "2026-12-07",
+    topic: "Part 6·7 고난도 독해·어휘",
+    subtopic: "Part 7 패러프레이징 · 양보/시간 연결어",
+    points: [
+      {
+        t: "① Part 7 패러프레이징(Paraphrasing) 핵심 패턴",
+        b: "900점대 Part 7 오답을 줄이려면 지문 속 단어를 그대로 찾지 말고 <b>동의어·상위어 치환</b>을 보세요. 예: <i>free of charge → complimentary / waived</i>, <i>check carefully → scrutinize</i>, <i>postpone → defer</i>."
+      },
+      {
+        t: "② Part 6 문맥 연결어 구분 (Conversely vs Subsequently)",
+        b: "앞뒤 문장이 <b>정반대 상황</b>이면 <b>Conversely / On the contrary</b>, 시간 순서상 <b>그 뒤에 이어진 결과</b>면 <b>Subsequently / Thereafter</b>를 고릅니다."
+      }
+    ],
+    words: [
+      {
+        word: "defer",
+        ipa: "/dɪˈfɜːr/",
+        pos: "타동사",
+        mean: "미루다, 연기하다",
+        ex: {
+          en: "The board decided to defer the vote on the budget until next quarter.",
+          ko: "이사회는 예산안 표결을 다음 분기까지 연기하기로 결정했다."
+        },
+        colls: [
+          { en: "defer a decision", ko: "결정을 미루다" },
+          { en: "defer payment", ko: "지불을 유예하다" }
+        ],
+        note: "Part 7에서 postpone / put off / delay와 자주 패러프레이징됩니다."
+      },
+      {
+        word: "complimentary",
+        ipa: "/ˌkɒm.plɪˈmen.tər.i/",
+        pos: "형용사",
+        mean: "무료의; 칭찬하는",
+        ex: {
+          en: "Hotel guests receive complimentary shuttle service to the convention center.",
+          ko: "호텔 투숙객은 컨벤션 센터행 무료 셔틀 서비스를 제공받는다."
+        },
+        colls: [
+          { en: "complimentary admission", ko: "무료 입장" },
+          { en: "complimentary upgrade", ko: "무료 업그레이드" }
+        ],
+        note: "철자 주의! complementary(보완적인)와 구분해 출제됩니다."
+      },
+      {
+        word: "adversely",
+        ipa: "/ˈæd.vɜːrs.li/",
+        pos: "부사",
+        mean: "불리하게, 부정적으로",
+        ex: {
+          en: "Unpredictable weather could adversely affect agricultural exports.",
+          ko: "예측할 수 없는 날씨는 농산물 수출에 부정적인 영향을 미칠 수 있다."
+        },
+        colls: [
+          { en: "adversely affect", ko: "악영향을 미치다" },
+          { en: "adversely impact", ko: "불리하게 작용하다" }
+        ],
+        note: "Part 6·7에서 negatively / unfavorably와 바꿔 쓰이는 빈출 부사입니다."
+      },
+      {
+        word: "rectify",
+        ipa: "/ˈrek.tɪ.faɪ/",
+        pos: "타동사",
+        mean: "바로잡다, 시정하다",
+        ex: {
+          en: "Our billing team will rectify the overcharge within three business days.",
+          ko: "청구팀이 3영업일 이내에 과다 청구 문제를 시정하겠습니다."
+        },
+        colls: [
+          { en: "rectify an error", ko: "오류를 바로잡다" },
+          { en: "rectify a situation", ko: "상황을 시정하다" }
+        ],
+        note: "클레임·사과 이메일에서 correct / resolve / remedy의 격식체 동의어로 나옵니다."
+      },
+      {
+        word: "subsequently",
+        ipa: "/ˈsʌb.sɪ.kwənt.li/",
+        pos: "부사",
+        mean: "그 후에, 뒤이어",
+        ex: {
+          en: "The prototype failed safety tests and was subsequently redesigned.",
+          ko: "시제품은 안전 테스트를 통과하지 못했고 그 후 재설계되었다."
+        },
+        colls: [
+          { en: "subsequently announced", ko: "뒤이어 발표된" },
+          { en: "subsequent to ~", ko: "~에 뒤이어" }
+        ],
+        note: "Part 6 문맥 연결어 및 Part 7 시간 순서 문제의 핵심 단서입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Original: 'Attendees who register before May 10 will not be charged the workshop fee.' → Paraphrase: Early registrants are eligible for ------- workshop admission.",
+        opts: ["complimentary", "complementary", "tentative", "adversely"],
+        ans: 0,
+        exp: "<i>will not be charged</i>(요금이 부과되지 않는다)의 패러프레이징은 <b>무료의(complimentary)</b>입니다. <i>complementary</i>(보완적인)는 뜻이 다릅니다."
+      },
+      {
+        q: "The supplier missed two delivery windows. -------, our procurement office canceled the annual contract.",
+        opts: ["Subsequently", "Conversely", "Provisionally", "Notwithstanding"],
+        ans: 0,
+        exp: "공급업체가 납기를 두 번 어긴 <b>그 결과로 뒤이어</b> 계약을 해지했다는 시간·인과 흐름이므로 <b>Subsequently</b>가 정답입니다."
+      },
+      {
+        q: "Due to an unexpected software glitch, the team had to ------- the product launch by two weeks.",
+        opts: ["defer", "rectify", "expedite", "substantiate"],
+        ans: 0,
+        exp: "소프트웨어 오류 때문에 제품 출시를 2주 <b>연기하다(defer)</b>라는 문맥이 자연스럽습니다."
+      },
+      {
+        q: "Please contact customer support immediately so we can ------- the shipping discrepancy.",
+        opts: ["rectify", "circumvent", "waive", "deem"],
+        ans: 0,
+        exp: "배송 오류(<i>discrepancy</i>)를 <b>바로잡다·시정하다(rectify)</b>라는 문맥이 가장 정확합니다."
+      }
+    ]
+  },
+  {
     day: 6,
     date: "2026-12-06",
     topic: "Part 5·6 고난도 문법·어휘",
