@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 8,
+    date: "2026-12-08",
+    topic: "LC Part 2·3·4 고난도 전략",
+    subtopic: "Part 2 우회답변 · Part 3/4 화자 의도 파악",
+    points: [
+      {
+        t: "① Part 2 우회답변 (Indirect Answers) 정복 패턴",
+        b: "900+를 가르는 Part 2는 질문의 의문사에 정면으로 답하지 않고 <b>역질문·담당자 안내·이유 설명</b>으로 답합니다. 예: <i>Where is the report? → Ask Julie, she had it last.</i>"
+      },
+      {
+        t: "② Part 3·4 화자 의도 문제 (What does the speaker mean?)",
+        b: "따옴표 속 문장의 <b>문자 그대로의 뜻</b>이 아니라 <b>앞뒤 문맥에서 거절·동의·재촉·도움 요청 중 무엇을 뜻하는지</b>를 고르세요."
+      }
+    ],
+    words: [
+      {
+        word: "outsource",
+        ipa: "/ˈaʊt.sɔːrs/",
+        pos: "타동사",
+        mean: "외주를 주다, 위탁하다",
+        ex: {
+          en: "The company plans to outsource its IT support to reduce overhead costs.",
+          ko: "회사는 간접비를 줄이기 위해 IT 지원을 외주화할 계획이다."
+        },
+        colls: [
+          { en: "outsource a task", ko: "업무를 외주 주다" },
+          { en: "outsourcing firm", ko: "외주 업체" }
+        ],
+        note: "LC Part 3·4에서 비용 절감·인력 부족 대화의 단골 어휘입니다."
+      },
+      {
+        word: "malfunction",
+        ipa: "/ˌmælˈfʌŋk.ʃən/",
+        pos: "명사/자동사",
+        mean: "오작동, 고장; 오작동하다",
+        ex: {
+          en: "A printer malfunction delayed the distribution of the quarterly handouts.",
+          ko: "프린터 고장으로 분기별 유인물 배포가 지연되었다."
+        },
+        colls: [
+          { en: "equipment malfunction", ko: "장비 고장" },
+          { en: "malfunction unexpectedly", ko: "갑자기 고장 나다" }
+        ],
+        note: "Part 1·2·3에서 broken / out of order와 함께 빈출됩니다."
+      },
+      {
+        word: "reschedule",
+        ipa: "/ˌriːˈskedʒ.uːl/",
+        pos: "타동사",
+        mean: "일정을 변경하다, 다시 잡다",
+        ex: {
+          en: "Could we reschedule tomorrow's briefing for Thursday afternoon?",
+          ko: "내일 브리핑을 목요일 오후로 변경할 수 있을까요?"
+        },
+        colls: [
+          { en: "reschedule an appointment", ko: "약속을 변경하다" },
+          { en: "reschedule for next week", ko: "다음 주로 미루다" }
+        ],
+        note: "Part 2·3에서 일정 조율·지연 대화의 핵심 동사입니다."
+      },
+      {
+        word: "allocate",
+        ipa: "/ˈæl.ə.keɪt/",
+        pos: "타동사",
+        mean: "할당하다, 배분하다",
+        ex: {
+          en: "Additional funds were allocated to the marketing campaign this quarter.",
+          ko: "이번 분기 마케팅 캠페인에 추가 예산이 배정되었다."
+        },
+        colls: [
+          { en: "allocate funds", ko: "예산을 배분하다" },
+          { en: "allocate resources", ko: "자원을 할당하다" }
+        ],
+        note: "예산·공간·시간 배정 관련 LC/RC 공통 고빈출 어휘입니다."
+      },
+      {
+        word: "oversee",
+        ipa: "/ˌoʊ.vərˈsiː/",
+        pos: "타동사",
+        mean: "감독하다, 총괄하다",
+        ex: {
+          en: "Ms. Park will oversee the renovation of the main lobby.",
+          ko: "박 팀장이 메인 로비 리모델링을 총괄할 예정이다."
+        },
+        colls: [
+          { en: "oversee a project", ko: "프로젝트를 감독하다" },
+          { en: "oversee operations", ko: "운영을 총괄하다" }
+        ],
+        note: "supervise / be in charge of의 동의어로 Part 3·4 직무 질문에 자주 나옵니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "[Part 2] Q: 'Have you finalized the seating chart for the banquet?' — Best Response:",
+        opts: ["Actually, Mina is in charge of that.", "Yes, the banquet hall was very spacious.", "I sat near the front row last year.", "Around seven o'clock tonight."],
+        ans: 0,
+        exp: "본인이 담당자가 아니므로 <b>담당자(Mina)를 안내하는 우회답변</b>(A)이 정답입니다. (B)(C)는 <i>banquet/seat</i> 연상 함정입니다."
+      },
+      {
+        q: "[Part 2] Q: 'Why didn't the courier deliver the parcel this morning?' — Best Response:",
+        opts: ["There was a severe traffic accident on Route 5.", "No, I haven't mailed the invoice yet.", "Put it on the reception desk.", "Yes, every morning at nine."],
+        ans: 0,
+        exp: "<i>Why</i> 질문에 대해 교통사고라는 <b>원인</b>을 설명한 (A)가 정답입니다."
+      },
+      {
+        q: "[Part 3 의도] A: 'Can we move the client call to 3 PM?' / B: 'I have a dentist appointment at 2:30 across town.' — What does B mean?",
+        opts: ["She cannot attend the 3 PM call.", "She wants to invite the client to the clinic.", "She already finished the client call.", "She prefers an earlier time at 2:30."],
+        ans: 0,
+        exp: "시내 반대편에 2:30 치과 예약이 있다는 말은 3시 통화에 참석하기 어렵다는 <b>우회적 거절</b>입니다."
+      },
+      {
+        q: "To meet the tight deadline, management decided to ------- part of the data entry work to an external agency.",
+        opts: ["outsource", "malfunction", "reschedule", "oversee"],
+        ans: 0,
+        exp: "외부 업체(<i>external agency</i>)에 업무 일부를 <b>외주 주다(outsource)</b>라는 문맥이 정확합니다."
+      }
+    ]
+  },
+  {
     day: 7,
     date: "2026-12-07",
     topic: "Part 6·7 고난도 독해·어휘",
