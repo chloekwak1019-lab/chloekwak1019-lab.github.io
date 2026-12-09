@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 9,
+    date: "2026-12-09",
+    topic: "Part 7 다중지문 · 계약·규정 어휘",
+    subtopic: "이중·삼중지문 단서 연계 · 계약/조항 필수 어휘",
+    points: [
+      {
+        t: "① Part 7 이중·삼중지문 연계 문제 푸는 순서",
+        b: "두 지문을 다 읽고 풀지 말고, 문제에서 <b>첫 번째 지문의 키워드</b>(날짜·품목·할인 조건)를 찾은 뒤 <b>두 번째 지문(표·이메일)의 예외 조건</b>과 교차 확인하세요."
+      },
+      {
+        t: "② 계약·규정 지문 핵심 단서 (Subject to / Provided that)",
+        b: "<b>Subject to + 명사</b>(~에 따라 달라지는/승인을 요하는), <b>Provided that</b>(~라는 조건 하에), <b>Unless</b>(~하지 않는 한) 뒤의 단서 조항이 900+ 함정입니다."
+      }
+    ],
+    words: [
+      {
+        word: "comply",
+        ipa: "/kəmˈplaɪ/",
+        pos: "자동사",
+        mean: "준수하다, 따르다",
+        ex: {
+          en: "All vendors must comply with the revised safety regulations by Friday.",
+          ko: "모든 협력업체는 금요일까지 개정된 안전 규정을 준수해야 한다."
+        },
+        colls: [
+          { en: "comply with regulations", ko: "규정을 준수하다" },
+          { en: "in compliance with", ko: "~을 준수하여" }
+        ],
+        note: "자동사이므로 반드시 전치사 with와 함께 씁니다. (observe / adhere to와 동의어)"
+      },
+      {
+        word: "reimburse",
+        ipa: "/ˌriː.ɪmˈbɜːrs/",
+        pos: "타동사",
+        mean: "변제하다, 환급하다, 실비를 돌려주다",
+        ex: {
+          en: "The company will reimburse employees for approved travel expenses.",
+          ko: "회사는 승인된 출장 경비를 직원들에게 실비 정산해 줄 것이다."
+        },
+        colls: [
+          { en: "reimburse A for B", ko: "A에게 B를 변제하다" },
+          { en: "reimbursement claim", ko: "경비 청구" }
+        ],
+        note: "출장·영수증 지문에서 'reimburse 사람 for 비용' 전치사 짝이 자주 출제됩니다."
+      },
+      {
+        word: "forfeit",
+        ipa: "/ˈfɔːr.fɪt/",
+        pos: "타동사",
+        mean: "몰수당하다, 박탈당하다, 포기하다",
+        ex: {
+          en: "Late cancellations will forfeit the 20% booking deposit.",
+          ko: "늦은 취소 시 예약금 20%를 돌려받지 못하게 된다."
+        },
+        colls: [
+          { en: "forfeit a deposit", ko: "보증금을 몰수당하다" },
+          { en: "forfeit the right", ko: "권리를 상실하다" }
+        ],
+        note: "환불·취소 규정 지문에서 'lose / non-refundable'의 패러프레이징으로 나옵니다."
+      },
+      {
+        word: "binding",
+        ipa: "/ˈbaɪn.dɪŋ/",
+        pos: "형용사",
+        mean: "구속력 있는, 법적 효력이 있는",
+        ex: {
+          en: "Once signed by both parties, the agreement becomes legally binding.",
+          ko: "양측이 서명하면 계약은 법적 구속력을 갖게 된다."
+        },
+        colls: [
+          { en: "legally binding", ko: "법적 구속력이 있는" },
+          { en: "binding contract", ko: "구속력 있는 계약" }
+        ],
+        note: "계약서·합의서 독해에서 'enforceable / mandatory'와 연결됩니다."
+      },
+      {
+        word: "amendment",
+        ipa: "/əˈmend.mənt/",
+        pos: "명사",
+        mean: "개정, 수정(안)",
+        ex: {
+          en: "The committee proposed a minor amendment to the reimbursement policy.",
+          ko: "위원회는 경비 환급 규정에 소폭 수정안을 제안했다."
+        },
+        colls: [
+          { en: "make an amendment to", ko: "~을 수정하다" },
+          { en: "contract amendment", ko: "계약 변경" }
+        ],
+        note: "revision / modification과 함께 규정 변경 공지에 단골로 나옵니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "[이중지문 연계] Policy: 'Deposits are refundable only if canceled at least 7 days prior.' / Email: 'We booked for May 20 and canceled on May 16.' → Result:",
+        opts: ["The client will forfeit the deposit.", "The client will receive a full refund.", "The client must pay an extra amendment fee.", "The reservation was rescheduled to June."],
+        ans: 0,
+        exp: "5월 20일 예약을 4일 전(5월 16일)에 취소해 7일 기준을 못 맞췄으므로, 보증금을 <b>몰수당한다(forfeit)</b>가 정답입니다."
+      },
+      {
+        q: "All contractors are required to ------- with the updated data privacy guidelines.",
+        opts: ["comply", "reimburse", "forfeit", "amend"],
+        ans: 0,
+        exp: "전치사 <i>with</i>와 함께 '규정을 준수하다'를 뜻하는 자동사 <b>comply</b>가 정답입니다."
+      },
+      {
+        q: "The finance department will ------- you for any lodging costs incurred during the conference.",
+        opts: ["reimburse", "comply", "forfeit", "supersede"],
+        ans: 0,
+        exp: "<i>reimburse + 사람 + for + 비용</i>(~에게 비용을 실비 정산해주다) 구조이므로 <b>reimburse</b>가 정답입니다."
+      },
+      {
+        q: "The new terms are ------- to final approval by the legal department before taking effect.",
+        opts: ["subject", "binding", "complimentary", "unanimous"],
+        ans: 0,
+        exp: "<i>be subject to + 명사</i>(~의 승인을 조건으로 하다·~에 달려 있다) 관용 표현입니다."
+      }
+    ]
+  },
+  {
     day: 8,
     date: "2026-12-08",
     topic: "LC Part 2·3·4 고난도 전략",
