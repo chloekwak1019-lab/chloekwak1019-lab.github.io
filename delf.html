@@ -426,6 +426,143 @@
 <script>
 window.SETS = [
   {
+    day: 9,
+    date: "2026-12-09",
+    topic: "소비와 경제 생활",
+    subtopic: "수동태(La voix passive) · 부정형용사/대명사(tout / chacun)",
+    level: "B1",
+    points: [
+      {
+        t: "① 수동태 (La voix passive : être + 과거분사 + par)",
+        b: "행위의 주체보다 대상·결과가 중요할 때는 <b>주어 + être + 과거분사 (+ par 행위자)</b>를 쓰며, 과거분사는 주어의 성·수에 일치시킵니다. (예: <i>Les prix sont fixés par le marché.</i>)"
+      },
+      {
+        t: "② 전체와 개별을 나타내는 부정어 (tout vs chacun)",
+        b: "<b>tout / toute / tous / toutes + 관사 + 명사</b>는 '모든 ~'라는 전체를, 대명사 <b>chacun(e)</b>('각자')과 <b>certains(es)</b>('일부')는 항상 단수·복수 수일치를 정확히 맞춥니다."
+      }
+    ],
+    words: [
+      {
+        word: "le pouvoir d'achat",
+        ipa: "/lə pu.vwaʁ da.ʃa/",
+        pos: "명사",
+        gender: "m.",
+        mean: "구매력",
+        ex: {
+          fr: "La hausse des prix réduit directement le pouvoir d'achat des ménages.",
+          ko: "물가 상승은 가계의 구매력을 직접적으로 떨어뜨린다."
+        },
+        colls: [
+          { fr: "augmenter le pouvoir d'achat", ko: "구매력을 높이다" },
+          { fr: "baisse du pouvoir d'achat", ko: "구매력 하락" }
+        ],
+        tip: "프랑스 사회·경제 뉴스와 DELF B1 의견 말하기에서 가장 자주 쓰이는 시사 표현입니다."
+      },
+      {
+        word: "l'inflation",
+        ipa: "/lɛ̃.fla.sjɔ̃/",
+        pos: "명사",
+        gender: "f.",
+        mean: "인플레이션, 물가 상승",
+        ex: {
+          fr: "En période d'inflation, les familles comparent davantage les prix.",
+          ko: "물가 상승기에는 가정들이 가격을 더 많이 비교한다."
+        },
+        colls: [
+          { fr: "lutter contre l'inflation", ko: "인플레이션에 맞서다" },
+          { fr: "un taux d'inflation", ko: "물가상승률" }
+        ],
+        tip: "la hausse des prix(물가 상승)와 바꿔 쓸 수 있는 공식 명사입니다."
+      },
+      {
+        word: "épargner",
+        ipa: "/e.paʁ.ɲe/",
+        pos: "타동사·자동사",
+        mean: "저축하다, 아끼다",
+        ex: {
+          fr: "Il est conseillé d'épargner une petite somme chaque mois pour les imprévus.",
+          ko: "예기치 못한 일에 대비해 매달 소액이라도 저축하는 것이 좋다."
+        },
+        colls: [
+          { fr: "épargner de l'argent", ko: "돈을 저축하다" },
+          { fr: "compte d'épargne", ko: "저축 예금" }
+        ],
+        tip: "명사 l'épargne(저축)와 함께 개인 재정·소비 주제에 잘 나옵니다."
+      },
+      {
+        word: "rembourser",
+        ipa: "/ʁɑ̃.buʁ.se/",
+        pos: "타동사",
+        mean: "환불하다, 갚다, 변제하다",
+        ex: {
+          fr: "Le magasin a accepté de rembourser l'article défectueux sans frais.",
+          ko: "매장은 불량품을 수수료 없이 환불해 주기로 했다."
+        },
+        colls: [
+          { fr: "être remboursé(e)", ko: "환불받다" },
+          { fr: "rembourser un prêt", ko: "대출을 갚다" }
+        ],
+        tip: "쇼핑 클레임·서비스 불만 에세이(lettre de réclamation) 필수 동사입니다."
+      },
+      {
+        word: "abordable",
+        ipa: "/a.bɔʁ.dabl/",
+        pos: "형용사",
+        mean: "(가격이) 알맞은, 감당할 만한",
+        ex: {
+          fr: "Ce quartier propose encore des logements à un prix abordable.",
+          ko: "이 동네는 아직 감당할 만한 가격의 주거지를 제공한다."
+        },
+        colls: [
+          { fr: "à un prix abordable", ko: "합리적인 가격에" },
+          { fr: "rester abordable", ko: "부담 없는 수준을 유지하다" }
+        ],
+        tip: "bon marché / raisonnable와 비슷한 뜻의 B1 고급 형용사입니다."
+      },
+      {
+        word: "excessif / excessive",
+        ipa: "/ɛk.sɛ.sif, -iv/",
+        pos: "형용사",
+        mean: "과도한, 지나친",
+        ex: {
+          fr: "Une consommation excessive peut nuire à la fois au budget et à la planète.",
+          ko: "과도한 소비는 예산과 지구 모두에 해로울 수 있다."
+        },
+        colls: [
+          { fr: "un coût excessif", ko: "과도한 비용" },
+          { fr: "de manière excessive", ko: "지나치게" }
+        ],
+        tip: "부정적 평가를 내릴 때 trop보다 격식 있게 쓰기 좋습니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Cette année, de nombreux produits alimentaires ------- par la hausse des coûts de transport.",
+        opts: ["sont touchés", "ont touché", "touchent", "toucheront"],
+        ans: 0,
+        exp: "주어 <i>de nombreux produits</i>(남성 복수)가 운송비 상승의 영향을 '받는다'는 수동 의미이므로 <b>sont touchés</b>(성·수 일치)가 정답입니다."
+      },
+      {
+        q: "Le client a demandé au service après-vente de lui ------- le montant de sa commande annulée.",
+        opts: ["rembourser", "épargner", "augmenter", "consommer"],
+        ans: 0,
+        exp: "취소된 주문 금액을 '환불해 달라고(rembourser)' 요청했다는 문맥이 자연스럽습니다."
+      },
+      {
+        q: "Grâce aux promotions de fin de saison, ces billets de train restent ------- pour les étudiants.",
+        opts: ["abordables", "excessifs", "épuisés", "dépaysants"],
+        ans: 0,
+        exp: "시즌 마감 할인 덕분에 학생들에게 가격이 <b>부담 없는(abordables)</b> 수준이라는 뜻입니다."
+      },
+      {
+        q: "En cas d'urgence financière, il est rassurant d'avoir réussi à ------- un peu d'argent.",
+        opts: ["épargner", "annuler", "rater", "partager"],
+        ans: 0,
+        exp: "긴급 상황에 대비해 돈을 조금 <b>저축해 두었다(épargner)</b>는 문맥이 정답입니다."
+      }
+    ]
+  },
+  {
     day: 8,
     date: "2026-12-08",
     topic: "문화와 여가",
