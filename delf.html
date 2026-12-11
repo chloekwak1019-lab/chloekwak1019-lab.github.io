@@ -426,6 +426,144 @@
 <script>
 window.SETS = [
   {
+    day: 11,
+    date: "2026-12-11",
+    topic: "공공서비스와 일상 행정",
+    subtopic: "강조 구문(C'est ... qui / que) · 가능성/의심 접속법",
+    level: "B1",
+    points: [
+      {
+        t: "① 강조 구문: C'est ... qui / C'est ... que",
+        b: "강조하고 싶은 요소가 <b>주어</b>면 <code>C'est ... qui</code>, <b>목적어나 시간·장소 부사구</b>면 <code>C'est ... que</code>를 씁니다. (예: <i>C'est ce document qu'il faut envoyer.</i>)"
+      },
+      {
+        t: "② 불확실·의심 뒤 접속법: Il est possible que / Je doute que",
+        b: "확실한 사실(<i>Il est certain que</i>) 뒤에는 직설법이 오지만, <b>가능성·의심(Il est possible que, Je ne suis pas sûr que)</b> 뒤에는 <b>접속법</b>을 씁니다."
+      }
+    ],
+    words: [
+      {
+        word: "la démarche",
+        ipa: "/la de.maʁʃ/",
+        pos: "명사",
+        gender: "f.",
+        mean: "절차, 행정 수속",
+        ex: {
+          fr: "Les démarches administratives se font maintenant en ligne.",
+          ko: "행정 절차들은 이제 온라인으로 진행된다."
+        },
+        colls: [
+          { fr: "faire une démarche", ko: "절차를 밟다" },
+          { fr: "simplifier les démarches", ko: "절차를 간소화하다" }
+        ],
+        tip: "보통 복수형 les démarches(수속 전반)로 매우 자주 쓰입니다."
+      },
+      {
+        word: "le formulaire",
+        ipa: "/lə fɔʁ.my.lɛʁ/",
+        pos: "명사",
+        gender: "m.",
+        mean: "신청서, 서식, 양식",
+        ex: {
+          fr: "Vous devez remplir ce formulaire avant de prendre rendez-vous.",
+          ko: "예약을 잡기 전에 이 신청서를 작성하셔야 합니다."
+        },
+        colls: [
+          { fr: "remplir un formulaire", ko: "양식을 작성하다" },
+          { fr: "télécharger un formulaire", ko: "서식을 내려받다" }
+        ],
+        tip: "동사 remplir(채우다/작성하다)와 짝으로 외워 두세요."
+      },
+      {
+        word: "la pièce justificative",
+        ipa: "/la pjɛs ʒys.ti.fi.ka.tiv/",
+        pos: "명사",
+        gender: "f.",
+        mean: "증빙 서류",
+        ex: {
+          fr: "N'oubliez pas de joindre toutes les pièces justificatives demandées.",
+          ko: "요청된 모든 증빙 서류를 첨부하는 것을 잊지 마세요."
+        },
+        colls: [
+          { fr: "fournir une pièce justificative", ko: "증빙 서류를 제출하다" },
+          { fr: "joindre les pièces", ko: "서류를 첨부하다" }
+        ],
+        tip: "신분증은 une pièce d'identité라고 합니다."
+      },
+      {
+        word: "renouveler",
+        ipa: "/ʁə.nuv.le/",
+        pos: "타동사",
+        mean: "갱신하다, 연장하다",
+        ex: {
+          fr: "Je dois renouveler ma carte de séjour le mois prochain.",
+          ko: "나는 다음 달에 체류증을 갱신해야 한다."
+        },
+        colls: [
+          { fr: "renouveler un abonnement", ko: "정기권을 갱신하다" },
+          { fr: "renouveler un passeport", ko: "여권을 갱신하다" }
+        ],
+        tip: "현재형 단수/3인칭 복수는 je renouvelle처럼 l이 두 개로 늘어납니다."
+      },
+      {
+        word: "délivrer",
+        ipa: "/de.li.vʁe/",
+        pos: "타동사",
+        mean: "발급하다, 교부하다",
+        ex: {
+          fr: "La préfecture délivre ce certificat sous quinze jours.",
+          ko: "도청은 이 증명서를 15일 이내에 발급한다."
+        },
+        colls: [
+          { fr: "délivrer une attestation", ko: "확인서를 발급하다" },
+          { fr: "être délivré par", ko: "~에 의해 발급되다" }
+        ],
+        tip: "영어 deliver(배달하다)와 헷갈리기 쉬우니 '서류 발급' 뜻으로 기억하세요."
+      },
+      {
+        word: "obligatoire",
+        ipa: "/ɔ.bli.ɡa.twaʁ/",
+        pos: "형용사",
+        mean: "의무적인, 필수적인",
+        ex: {
+          fr: "L'assurance habitation est obligatoire pour louer un appartement.",
+          ko: "아파트를 임차할 때 주택 보험은 필수적이다."
+        },
+        colls: [
+          { fr: "être obligatoire", ko: "의무이다" },
+          { fr: "rendre obligatoire", ko: "의무화하다" }
+        ],
+        tip: "반대말은 facultatif / facultative(선택적인)입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "C'est à la mairie ------- vous devez déposer votre dossier d'inscription.",
+        opts: ["que", "qui", "dont", "où"],
+        ans: 0,
+        exp: "강조 구문 <i>C'est + 장소 부사구(à la mairie) + que</i> 구조입니다. 장소 전치사구 전체를 강조할 때는 <i>où</i>가 아니라 <b>que</b>를 씁니다."
+      },
+      {
+        q: "Il est possible que le service ------- fermé exceptionnellement vendredi matin.",
+        opts: ["soit", "est", "sera", "était"],
+        ans: 0,
+        exp: "불확실·가능성을 나타내는 <i>Il est possible que</i> 뒤에는 접속법이 와야 하므로 <i>être</i>의 접속법 <b>soit</b>가 정답입니다."
+      },
+      {
+        q: "Pour ------- votre carte de bibliothèque, apportez un justificatif de domicile.",
+        opts: ["renouveler", "soutenir", "rembourser", "annuler"],
+        ans: 0,
+        exp: "거주지 증명서를 가져와서 도서관 카드를 <b>갱신하다(renouveler)</b>가 문맥상 자연스럽습니다."
+      },
+      {
+        q: "Avant de soumettre votre demande, assurez-vous de bien remplir le -------.",
+        opts: ["formulaire", "bénévolat", "patrimoine", "trajet"],
+        ans: 0,
+        exp: "신청을 제출하기 전에 <b>신청서(formulaire)</b>를 빠짐없이 작성하라는 문맥입니다."
+      }
+    ]
+  },
+  {
     day: 10,
     date: "2026-12-10",
     topic: "사회 참여와 연대",
