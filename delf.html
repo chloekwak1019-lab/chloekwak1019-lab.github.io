@@ -426,6 +426,146 @@
 <script>
 window.SETS = [
   {
+    day: 12,
+    date: "2026-12-12",
+    topic: "이민과 다문화 사회",
+    subtopic: "관계대명사 복합형(auquel / duquel / lequel) · 제롱디프(en + -ant)",
+    level: "B1",
+    points: [
+      {
+        t: "① 전치사가 붙는 관계대명사 복합형",
+        b: "동사가 <b>à</b>를 요구하면(<i>penser à, s'intéresser à, participer à</i>) 관계대명사는 <code>auquel / à laquelle / auxquels / auxquelles</code>, <b>de</b>를 요구하면(<i>parler de, dépendre de, avoir besoin de</i>) <code>duquel / de laquelle / desquels / desquelles</code>를 씁니다. 선행사의 성·수에 일치시키는 것이 핵심입니다."
+      },
+      {
+        t: "② 제롱디프 (en + 현재분사)",
+        b: "<code>en + -ant</code>는 <b>동시성</b>(~하면서), <b>방법</b>(~함으로써), <b>조건</b>(~하면)을 나타냅니다. 제롱디프의 주어는 반드시 <b>주절의 주어와 같아야</b> 합니다. (예: <i>En apprenant le français, elle s'est intégrée plus vite.</i>)"
+      }
+    ],
+    words: [
+      {
+        word: "l'immigration",
+        ipa: "/i.mi.ɡʁa.sjɔ̃/",
+        pos: "명사",
+        gender: "f.",
+        mean: "이민, 이주 (입국)",
+        ex: {
+          fr: "L'immigration a profondément changé le visage de ce quartier.",
+          ko: "이민은 이 동네의 모습을 크게 바꾸어 놓았다."
+        },
+        colls: [
+          { fr: "la politique d'immigration", ko: "이민 정책" },
+          { fr: "un pays d'immigration", ko: "이민자들이 많이 오는 나라" }
+        ],
+        tip: "사람은 un(e) immigré(e), 동사는 immigrer. 반대 개념은 l'émigration(출국·이주)."
+      },
+      {
+        word: "s'intégrer",
+        ipa: "/sɛ̃.te.ɡʁe/",
+        pos: "대명동사",
+        mean: "적응하다, 통합되다",
+        ex: {
+          fr: "Les nouveaux arrivants s'intègrent plus facilement grâce aux cours de langue.",
+          ko: "새로 온 사람들은 언어 수업 덕분에 더 쉽게 적응한다."
+        },
+        colls: [
+          { fr: "s'intégrer à une communauté", ko: "공동체에 적응하다" },
+          { fr: "s'intégrer dans le monde du travail", ko: "노동 시장에 통합되다" }
+        ],
+        tip: "전치사 à / dans와 함께 쓰고, 명사는 l'intégration. être bien intégré(e)(잘 적응한)도 자주 씁니다."
+      },
+      {
+        word: "la diversité",
+        ipa: "/di.vɛʁ.si.te/",
+        pos: "명사",
+        gender: "f.",
+        mean: "다양성",
+        ex: {
+          fr: "La diversité culturelle est une richesse pour la ville.",
+          ko: "문화적 다양성은 도시의 자산이다."
+        },
+        colls: [
+          { fr: "la diversité culturelle", ko: "문화적 다양성" },
+          { fr: "respecter la diversité", ko: "다양성을 존중하다" }
+        ],
+        tip: "형용사 divers(e)(다양한), 부사 diversement. 작문에서 'une richesse'(자산)와 짝으로 쓰면 좋은 표현이 됩니다."
+      },
+      {
+        word: "la coutume",
+        ipa: "/ku.tym/",
+        pos: "명사",
+        gender: "f.",
+        mean: "관습, 풍습",
+        ex: {
+          fr: "Il est de coutume d'apporter un cadeau à son hôte.",
+          ko: "집주인에게 선물을 가져가는 것이 관례이다."
+        },
+        colls: [
+          { fr: "les coutumes locales", ko: "지역 풍습" },
+          { fr: "il est de coutume de + 동사원형", ko: "~하는 것이 관례이다" }
+        ],
+        tip: "관용 표현 <i>il est de coutume de…</i>를 통째로 외워 두면 작문·말하기에서 바로 쓸 수 있습니다."
+      },
+      {
+        word: "le respect",
+        ipa: "/ʁɛs.pɛ/",
+        pos: "명사",
+        gender: "m.",
+        mean: "존중, 존경",
+        ex: {
+          fr: "Le respect des autres cultures commence par l'écoute.",
+          ko: "다른 문화에 대한 존중은 경청에서 시작된다."
+        },
+        colls: [
+          { fr: "le respect de la différence", ko: "차이에 대한 존중" },
+          { fr: "manquer de respect à ~", ko: "~에게 무례하게 굴다" }
+        ],
+        tip: "동사 respecter, 형용사 respectueux / respectueuse. 동사는 사람 목적어를 바로 받습니다(respecter autrui)."
+      },
+      {
+        word: "l'origine",
+        ipa: "/ɔ.ʁi.ʒin/",
+        pos: "명사",
+        gender: "f.",
+        mean: "기원, 출신, 유래",
+        ex: {
+          fr: "Quelle que soit son origine, chacun a sa place dans la classe.",
+          ko: "출신이 무엇이든 누구나 교실에서 자기 자리가 있다."
+        },
+        colls: [
+          { fr: "être d'origine étrangère", ko: "외국 출신이다" },
+          { fr: "un mot d'origine latine", ko: "라틴어 기원의 단어" }
+        ],
+        tip: "être d'origine + 형용사로 '~ 출신이다'. 복수형은 les origines(혈통·뿌리)로도 씁니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "C'est un sujet ------- les jeunes s'intéressent beaucoup.",
+        opts: ["duquel", "auquel", "lequel", "dont"],
+        ans: 1,
+        exp: "<i>s'intéresser <b>à</b> quelque chose</i>이므로 à + lequel → <b>auquel</b>입니다. sujet가 남성 단수라 auquel 하나만 가능합니다."
+      },
+      {
+        q: "------- de nouvelles personnes au club de quartier, elle a pu pratiquer la langue tous les jours.",
+        opts: ["À rencontrer", "Rencontrant", "En rencontrant", "En rencontré"],
+        ans: 2,
+        exp: "동시성·방법을 나타내는 제롱디프는 <b>en + 현재분사</b>입니다. 과거분사(en rencontré)나 전치사 à + 동사원형은 이 자리에 올 수 없습니다."
+      },
+      {
+        q: "Il est de -------, dans ce pays, d'apporter des pâtisseries à un voisin qui emménage.",
+        opts: ["respect", "diversité", "origine", "coutume"],
+        ans: 3,
+        exp: "<i>il est de coutume de + 동사원형</i>(~하는 것이 관례이다)의 고정 표현입니다."
+      },
+      {
+        q: "Grâce aux cours de langue du quartier, elle s'est bien ------- à la vie de sa nouvelle ville.",
+        opts: ["intégrer", "intégrée", "intégration", "intégrant"],
+        ans: 1,
+        exp: "대명동사 <i>s'intégrer</i>의 복합과거는 être + 과거분사이며, 주어가 elle(여성)이라 <b>intégrée</b>로 성을 일치시킵니다."
+      }
+    ]
+  },
+  {
     day: 11,
     date: "2026-12-11",
     topic: "공공서비스와 일상 행정",
