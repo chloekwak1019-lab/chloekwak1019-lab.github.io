@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 12,
+    date: "2026-12-12",
+    topic: "Part 7 이중지문 표 연계 · Part 5 상관접속사 병치",
+    subtopic: "표·본문 대조 추론 · not only A but also B / either A or B 수일치",
+    points: [
+      {
+        t: "① 상관접속사 병치와 동사 수일치",
+        b: "<i>not only A but also B</i>, <i>either A or B</i>, <i>neither A nor B</i>는 A와 B에 <b>같은 형태</b>(명사-명사, 형용사-형용사, to부정사-to부정사)를 넣어야 하고, 동사의 수는 <b>가까운 B</b>에 맞춥니다. (예: <i>Neither the manager nor the employees <b>were</b> informed.</i>)"
+      },
+      {
+        t: "② Part 7 이중지문: 표와 두 번째 지문의 대조",
+        b: "이중지문은 첫 지문(표·안내문)에서 <b>고유명사·날짜·금액</b>을 먼저 표시하고, 두 번째 지문(이메일·메모)에서 <b>변경·예외 사항</b>만 골라 대조하세요. 표에 인쇄된 값보다 <b>나중에 온 두 번째 지문의 변경</b>이 우선하는 문항이 단골입니다."
+      }
+    ],
+    words: [
+      {
+        word: "reconcile",
+        ipa: "/ˈrek.ən.saɪl/",
+        pos: "타동사",
+        mean: "조정하다, 대사하다(장부를 맞추다); 화해시키다",
+        ex: {
+          en: "You must reconcile the monthly statement with the receipts before submitting it.",
+          ko: "제출하기 전에 월별 명세서를 영수증과 대사해 맞춰야 합니다."
+        },
+        colls: [
+          { en: "reconcile the accounts", ko: "계정을 대사하다" },
+          { en: "reconcile A with B", ko: "A를 B와 조정하다" }
+        ],
+        note: "회계·재무 지문에서 '명세서와 기록을 맞춘다'는 뜻으로 자주 나옵니다."
+      },
+      {
+        word: "outstanding",
+        ipa: "/aʊtˈstæn.dɪŋ/",
+        pos: "형용사",
+        mean: "미지급의, 미해결의; 뛰어난",
+        ex: {
+          en: "Please settle any outstanding balance before the end of the quarter.",
+          ko: "분기 말 이전에 남아 있는 미지급 잔액을 정산해 주세요."
+        },
+        colls: [
+          { en: "outstanding balance", ko: "미지급 잔액" },
+          { en: "outstanding issue", ko: "미해결 사안" }
+        ],
+        note: "칭찬(뛰어난)과 미결 두 뜻이 모두 출제됩니다. payment·balance·invoice가 미결의 힌트입니다."
+      },
+      {
+        word: "curtail",
+        ipa: "/kɜːˈteɪl/",
+        pos: "타동사",
+        mean: "줄이다, 단축하다, 축소하다",
+        ex: {
+          en: "The airline curtailed its weekend service due to a shortage of pilots.",
+          ko: "항공사는 조종사 부족 때문에 주말 운항을 축소했다."
+        },
+        colls: [
+          { en: "curtail spending", ko: "지출을 줄이다" },
+          { en: "curtail operations", ko: "운영을 축소하다" }
+        ],
+        note: "reduce / cut back의 900+ 대체 어휘입니다. 목적어로 spending·service·operations가 자주 옵니다."
+      },
+      {
+        word: "eligible",
+        ipa: "/ˈel.ɪ.dʒə.bəl/",
+        pos: "형용사",
+        mean: "자격이 있는, 적격의",
+        ex: {
+          en: "Employees become eligible for tuition reimbursement after one year of service.",
+          ko: "직원들은 1년 근무 후 등록금 환급 자격을 얻습니다."
+        },
+        colls: [
+          { en: "be eligible for ~", ko: "~의 자격이 있다" },
+          { en: "be eligible to do", ko: "~할 자격이 있다" }
+        ],
+        note: "be eligible for + 명사 / be eligible to + 동사원형 짝을 구분하세요. 명사형은 eligibility."
+      },
+      {
+        word: "incur",
+        ipa: "/ɪnˈkɜːr/",
+        pos: "타동사",
+        mean: "(비용·손실·벌칙을) 초래하다, 입다",
+        ex: {
+          en: "Late payments will incur a monthly interest charge of two percent.",
+          ko: "연체료는 월 2퍼센트의 이자를 발생시킵니다."
+        },
+        colls: [
+          { en: "incur costs", ko: "비용을 초래하다" },
+          { en: "incur a penalty", ko: "벌칙을 받다" }
+        ],
+        note: "비용·손실·벌금을 스스로 입는다는 뜻으로, 수동태(be incurred)로도 자주 쓰입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Neither the project leader nor the team members ------- aware of the revised deadline.",
+        opts: ["were", "was", "has been", "is"],
+        ans: 0,
+        exp: "<i>neither A nor B</i>는 동사의 수를 가까운 B(team members, 복수)에 맞추므로 <b>were</b>가 정답입니다."
+      },
+      {
+        q: "[Part 7 이중지문] 표에는 'Annual Maintenance Plan — Basic: 연 2회 방문, $400'이라 적혀 있는데, 이메일에 'We upgraded your plan to Premium, which includes 6 visits per year, at no additional cost for this year'라고 적혀 있다. 올해 고객이 받는 방문 횟수는?",
+        opts: ["6회", "2회", "4회", "8회"],
+        ans: 0,
+        exp: "표의 Basic(연 2회)보다 <b>나중에 온 이메일의 업그레이드(Premium, 연 6회·추가 비용 없음)</b>가 우선하므로 6회입니다. 이중지문은 최신 변경이 표를 덮어쓴다는 규칙을 기억하세요."
+      },
+      {
+        q: "At the end of each month, the accountant ------- the bank statement with the company's records.",
+        opts: ["reconciles", "curtails", "incurs", "forfeits"],
+        ans: 0,
+        exp: "은행 명세서와 회사 기록을 <b>대사해 맞추다(reconcile A with B)</b>가 문맥에 맞습니다."
+      },
+      {
+        q: "Contractors who fail to obtain the required permit will ------- a substantial fine.",
+        opts: ["incur", "curtail", "reconcile", "waive"],
+        ans: 0,
+        exp: "허가를 받지 못하면 상당한 벌금을 <b>물게 된다(incur a fine)</b>가 자연스럽습니다. curtail(축소하다)·waive(면제하다)는 문맥 불일치입니다."
+      }
+    ]
+  },
+  {
     day: 11,
     date: "2026-12-11",
     topic: "LC Part 3·4 시각정보 · Part 5 부사·병치",
