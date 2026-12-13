@@ -426,6 +426,144 @@
 <script>
 window.SETS = [
   {
+    day: 13,
+    date: "2026-12-13",
+    topic: "주거와 도시 생활",
+    subtopic: "대조 연결어(tandis que / alors que) · 대과거(plus-que-parfait)",
+    level: "B1",
+    points: [
+      {
+        t: "① 대조·비교 연결어: tandis que / alors que",
+        b: "두 사실이나 입장을 나란히 대조할 때(~인 반면에) <b>tandis que + 직설법</b> 또는 <b>alors que + 직설법</b>을 씁니다. DELF B1 에세이와 말하기에서 장단점 비교에 아주 유용해요. (예: <i>Le centre-ville est animé, tandis que la banlieue est plus calme.</i>)"
+      },
+      {
+        t: "② 대과거 (Le plus-que-parfait): 과거보다 앞선 일",
+        b: "과거 시점(복합과거·반과거)보다 <b>더 먼저 일어난 일</b>을 말할 때 <b>avoir/être의 반과거 + 과거분사</b>를 씁니다. (예: <i>Ils ont visité l'appartement qu'ils avaient trouvé en ligne.</i>)"
+      }
+    ],
+    words: [
+      {
+        word: "le loyer",
+        ipa: "/lə lwa.je/",
+        pos: "명사",
+        gender: "m.",
+        mean: "집세, 임대료",
+        ex: {
+          fr: "Le loyer de ce studio comprend l'eau et le chauffage.",
+          ko: "이 원룸의 집세에는 수도 요금과 난방비가 포함되어 있습니다."
+        },
+        colls: [
+          { fr: "payer le loyer", ko: "집세를 내다" },
+          { fr: "un loyer élevé", ko: "높은 임대료" }
+        ],
+        tip: "임대차 계약서(le bail), 보증금(la caution), 관리비(les charges)와 함께 주거 주제에서 자주 나옵니다."
+      },
+      {
+        word: "le quartier",
+        ipa: "/lə kaʁ.tje/",
+        pos: "명사",
+        gender: "m.",
+        mean: "동네, 구역",
+        ex: {
+          fr: "C'est un quartier calme, bien desservi par le métro.",
+          ko: "지하철 연결이 잘 되어 있는 조용한 동네예요."
+        },
+        colls: [
+          { fr: "un quartier résidentiel", ko: "주거 지역" },
+          { fr: "la vie de quartier", ko: "동네 생활" }
+        ],
+        tip: "도시 지문에서 '이 구역/동네'를 말할 때 가장 기본이 되는 명사입니다."
+      },
+      {
+        word: "déménager",
+        ipa: "/de.me.na.ʒe/",
+        pos: "자동사·타동사",
+        mean: "이사하다, 거처를 옮기다",
+        ex: {
+          fr: "Nous allons déménager dans un appartement plus grand le mois prochain.",
+          ko: "우리는 다음 달에 더 큰 아파트로 이사할 예정입니다."
+        },
+        colls: [
+          { fr: "déménager à Lyon", ko: "리옹으로 이사하다" },
+          { fr: "aider à déménager", ko: "이사를 돕다" }
+        ],
+        tip: "명사는 le déménagement(이사). 조동사는 avoir를 씁니다 (J'ai déménagé)."
+      },
+      {
+        word: "spacieux / spacieuse",
+        ipa: "/spa.sjø/",
+        pos: "형용사",
+        mean: "넓은, 여유 공간이 있는",
+        ex: {
+          fr: "Le salon est très spacieux et lumineux toute la journée.",
+          ko: "거실이 아주 넓고 하루 종일 햇빛이 잘 듭니다."
+        },
+        colls: [
+          { fr: "une pièce spacieuse", ko: "넓은 방" },
+          { fr: "un logement spacieux", ko: "넓은 주거 공간" }
+        ],
+        tip: "부동산·집 묘사에서 lumineux(밝은), calme(조용한)과 짝으로 자주 쓰입니다."
+      },
+      {
+        word: "le voisinage",
+        ipa: "/lə vwa.zi.naʒ/",
+        pos: "명사",
+        gender: "m.",
+        mean: "이웃, 인근 지역",
+        ex: {
+          fr: "Un bon voisinage rend la vie en immeuble beaucoup plus agréable.",
+          ko: "좋은 이웃 관계는 아파트 생활을 훨씬 쾌적하게 만듭니다."
+        },
+        colls: [
+          { fr: "les relations de voisinage", ko: "이웃 관계" },
+          { fr: "le bruit de voisinage", ko: "이웃 간 소음" }
+        ],
+        tip: "이웃 사람 한 명은 le voisin / la voisine, 이웃 전체나 관계를 말할 때는 le voisinage입니다."
+      },
+      {
+        word: "s'installer",
+        ipa: "/sɛ̃s.ta.le/",
+        pos: "대명동사",
+        mean: "자리를 잡다, 정착하다",
+        ex: {
+          fr: "Après ses études, elle s'est installée en banlieue parisienne.",
+          ko: "학업을 마친 뒤 그녀는 파리 근교에 자리를 잡았습니다."
+        },
+        colls: [
+          { fr: "s'installer en ville", ko: "도시에 정착하다" },
+          { fr: "s'installer confortablement", ko: "편안히 자리 잡다" }
+        ],
+        tip: "단순히 짐을 옮기는 déménager와 달리, 새 곳에 '정착해서 살기 시작하다'라는 뜻으로 자주 쓰입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "En centre-ville, les loyers sont très élevés, _______ en banlieue, on trouve des logements plus grands.",
+        opts: ["car", "tandis que", "donc", "afin que"],
+        ans: 1,
+        exp: "도심과 근교의 주거 조건을 대조하고 있으므로 '~인 반면에'라는 뜻의 <b>tandis que</b>가 적절합니다."
+      },
+      {
+        q: "Quand ils sont arrivés à l'agence, quelqu'un _______ déjà _______ l'appartement.",
+        opts: ["a / loué", "loue / déjà", "avait / loué", "va / louer"],
+        ans: 2,
+        exp: "부동산에 도착한 과거 시점(sont arrivés)보다 <b>더 먼저</b> 누군가 집을 빌린 것이므로 대과거(<b>avait loué</b>)를 씁니다."
+      },
+      {
+        q: "Comme notre famille s'agrandit, nous devons _______ dans une maison avec trois chambres.",
+        opts: ["déménager", "réussir", "rembourser", "annuler"],
+        ans: 0,
+        exp: "가족이 늘어나 방 3개짜리 집으로 <b>이사해야(déménager)</b> 한다는 문맥입니다."
+      },
+      {
+        q: "Nous cherchons un appartement _______ et calme pour travailler confortablement depuis la maison.",
+        opts: ["excessif", "obligatoire", "épuisé", "spacieux"],
+        ans: 3,
+        exp: "집에서 편하게 일하기 위해 조용하고 <b>넓은(spacieux)</b> 아파트를 찾는다는 뜻입니다."
+      }
+    ]
+  },
+  {
     day: 12,
     date: "2026-12-12",
     topic: "이민과 다문화 사회",
