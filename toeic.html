@@ -401,6 +401,130 @@
 <script>
 window.SETS = [
   {
+    day: 13,
+    date: "2026-12-13",
+    topic: "LC Part 2 숫자·계산 · Part 6 문장 삽입",
+    subtopic: "금액·수량 계산 표현 · 연결어와 지시어로 삽입 위치 찾기",
+    points: [
+      {
+        t: "① Part 2 숫자·계산 문제",
+        b: "음원에 <b>두 개 이상의 숫자</b>가 나오고 <i>half</i>(절반), <i>double</i>(두 배), <i>a third</i>(3분의 1), <i>twice</i>, <i>every other week</i>(격주로) 같은 표현이 붙으면 계산형입니다. 금액 문제는 <b>할인·세금·인원수</b>를 메모하며 듣고, 선택지는 숫자만 보지 말고 <b>단위(per person / in total)</b>까지 확인하세요."
+      },
+      {
+        t: "② Part 6 문장 삽입: 연결어와 지시어가 위치를 정한다",
+        b: "삽입할 문장의 <b>연결어(However / Therefore / For example)</b>와 <b>지시어(this, these, such)</b>가 가리키는 대상을 앞뒤 문장에서 찾으면 위치가 정해집니다. 빈칸 앞 문장과 뒤 문장 중 <b>의미가 끊기는 지점</b>을 먼저 표시하세요."
+      }
+    ],
+    words: [
+      {
+        word: "invoice",
+        ipa: "/ˈɪn.vɔɪs/",
+        pos: "명사",
+        mean: "청구서, 송장",
+        ex: {
+          en: "Please settle the invoice within 30 days of receipt.",
+          ko: "청구서를 받은 날로부터 30일 이내에 결제해 주세요."
+        },
+        colls: [
+          { en: "submit an invoice", ko: "청구서를 제출하다" },
+          { en: "pay an invoice", ko: "청구서를 결제하다" }
+        ],
+        note: "settle / pay / issue an invoice 짝으로 자주 나옵니다. 명세 항목은 line item."
+      },
+      {
+        word: "deduct",
+        ipa: "/dɪˈdʌkt/",
+        pos: "타동사",
+        mean: "공제하다, 빼다",
+        ex: {
+          en: "A service charge will be deducted from the total amount.",
+          ko: "총액에서 서비스 요금이 공제됩니다."
+        },
+        colls: [
+          { en: "deduct A from B", ko: "B에서 A를 공제하다" },
+          { en: "deduct expenses", ko: "비용을 공제하다" }
+        ],
+        note: "전치사는 from. 명사 deduction(공제액), 형용사 deductible(공제 가능한)."
+      },
+      {
+        word: "freight",
+        ipa: "/freɪt/",
+        pos: "명사",
+        mean: "화물; 화물 운송료",
+        ex: {
+          en: "Freight charges are calculated by weight and destination.",
+          ko: "화물 운송료는 무게와 목적지로 계산됩니다."
+        },
+        colls: [
+          { en: "freight charges", ko: "화물 운송료" },
+          { en: "air freight", ko: "항공 화물" }
+        ],
+        note: "배송 관련 지문에서 shipping과 함께 빈출. 셀 수 없는 명사로 쓰입니다."
+      },
+      {
+        word: "bulk",
+        ipa: "/bʌlk/",
+        pos: "명사",
+        mean: "(대)량, 부피",
+        ex: {
+          en: "Buying supplies in bulk significantly reduces packaging costs.",
+          ko: "소모품을 대량으로 사면 포장 비용이 크게 줄어듭니다."
+        },
+        colls: [
+          { en: "in bulk", ko: "대량으로" },
+          { en: "a bulk order", ko: "대량 주문" }
+        ],
+        note: "<i>in bulk</i>는 Part 5·7 모두 빈출인 부사구입니다. bulk discount(대량 할인)도 함께 기억하세요."
+      },
+      {
+        word: "overdue",
+        ipa: "/ˌoʊ.vərˈduː/",
+        pos: "형용사",
+        mean: "기한이 지난, 미납의",
+        ex: {
+          en: "The payment on your account is now two weeks overdue.",
+          ko: "귀하 계정의 결제 대금이 이제 2주째 연체되어 있습니다."
+        },
+        colls: [
+          { en: "an overdue payment", ko: "미납금" },
+          { en: "an overdue invoice", ko: "기한이 지난 청구서" }
+        ],
+        note: "도서 반납 연체(an overdue book)에도 씁니다. overdue fine은 연체료."
+      }
+    ],
+    quiz: [
+      {
+        q: "[Part 2 계산] 'The workshop costs $80 per person, but the second participant from the same company gets it at half price.' A company sends two employees. How much will it pay in total?",
+        opts: ["$120", "$160", "$80", "$140"],
+        ans: 0,
+        exp: "1인 $80이고 두 번째 참가자는 <b>절반(half price)</b>이므로 $80 + $40 = <b>$120</b>입니다. per person / in total 같은 단위 확인이 핵심입니다."
+      },
+      {
+        q: "[Part 6 문장 삽입] 'Most of the staff have asked for a later start time. _______. The management therefore agreed to a two-month trial period.' 빈칸에 가장 적절한 문장은?",
+        opts: [
+          "As a result, the office will open at nine instead of eight.",
+          "The building was constructed in 1998.",
+          "Employees must submit expense reports by Friday.",
+          "Parking permits are available at the front desk."
+        ],
+        ans: 0,
+        exp: "뒤 문장의 <i>therefore</i>(따라서)가 앞 내용의 <b>결과</b>를 받으므로, 근무 시작 시간이 9시로 늦춰진다는 결과 문장이 와야 합니다. 나머지는 주제와 무관합니다."
+      },
+      {
+        q: "A processing fee of three percent will be ------- from each refund.",
+        opts: ["deducting", "deducted", "deduction", "deduct"],
+        ans: 1,
+        exp: "be + 과거분사 수동태이므로 <b>deducted</b>입니다. deduct A from B(~에서 A를 공제하다) 형태도 함께 기억하세요."
+      },
+      {
+        q: "Restaurants that purchase supplies in ------- can usually negotiate lower prices with vendors.",
+        opts: ["invoice", "freight", "bulk", "overdue"],
+        ans: 2,
+        exp: "<i>in bulk</i>(대량으로)가 명사 자리에 들어가는 관용 부사구입니다. 나머지는 문맥상 맞지 않습니다."
+      }
+    ]
+  },
+  {
     day: 12,
     date: "2026-12-12",
     topic: "Part 7 이중지문 표 연계 · Part 5 상관접속사 병치",
