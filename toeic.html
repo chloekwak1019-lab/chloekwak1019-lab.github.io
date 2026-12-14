@@ -401,6 +401,130 @@
 <script>
 window.SETS = [
   {
+    day: 14,
+    date: "2026-12-14",
+    topic: "LC Part 4 광고·도표 연계 · Part 6 접속부사 & 시제 일치",
+    subtopic: "쿠폰·할인 조건 패러프레이징 · 앞뒤 맥락에 따른 접속부사 선택",
+    points: [
+      {
+        t: "① Part 4 광고·안내방송과 도표 연계",
+        b: "광고나 안내방송에서 <b>제외 조건(except / exclude)</b>이나 <b>변경된 혜택(extended until / valid only for)</b>이 들리면 도표의 날짜·등급·코드와 반드시 대조하세요. 시각정보의 문구가 음원에서 다른 단어(예: <i>free shipping</i> → <i>no delivery fee</i>)로 바뀌어 나옵니다."
+      },
+      {
+        t: "② Part 6 접속부사: 콤마(,) 뒤 자리와 논리 흐름",
+        b: "문장 맨 앞이나 주어·동사 사이에 <b>콤마(,)와 함께</b> 들어가는 자리는 접속사(Although/Because)가 아니라 <b>접속부사(Nonetheless / Consequently / Meanwhile)</b> 자리입니다. 빈칸 앞뒤 문장의 인과·대조·시간 순서를 먼저 잡으세요."
+      }
+    ],
+    words: [
+      {
+        word: "promotional",
+        ipa: "/prəˈmoʊ.ʃən.əl/",
+        pos: "형용사",
+        mean: "홍보의, 판촉의",
+        ex: {
+          en: "Customers who enter the promotional code at checkout receive 15 percent off.",
+          ko: "결제 시 프로모션 코드를 입력한 고객은 15% 할인을 받습니다."
+        },
+        colls: [
+          { en: "promotional code", ko: "할인·판촉 코드" },
+          { en: "promotional campaign", ko: "홍보 캠페인" }
+        ],
+        note: "명사 promotion(홍보·승진), 동사 promote(홍보하다·촉진하다). 이벤트 안내 지문 단골 형용사입니다."
+      },
+      {
+        word: "redeem",
+        ipa: "/rɪˈdiːm/",
+        pos: "타동사",
+        mean: "(쿠폰·상품권·포인트를) 사용하다, 교환하다",
+        ex: {
+          en: "Loyalty points can be redeemed for complimentary beverages at any branch.",
+          ko: "적립 포인트는 전 지점에서 무료 음료로 교환해 사용할 수 있습니다."
+        },
+        colls: [
+          { en: "redeem a voucher", ko: "상품권을 사용하다" },
+          { en: "redeem points for", ko: "포인트를 ~로 교환하다" }
+        ],
+        note: "Part 4·7의 쿠폰·바우처 지문에서 use 대신 자주 쓰이는 패러프레이징 동사입니다."
+      },
+      {
+        word: "nonetheless",
+        ipa: "/ˌnʌn.ðəˈles/",
+        pos: "부사",
+        mean: "그럼에도 불구하고",
+        ex: {
+          en: "The renovation took longer than expected; nonetheless, the store opened on schedule.",
+          ko: "리모델링이 예상보다 오래 걸렸지만, 그럼에도 매장은 예정대로 문을 열었습니다."
+        },
+        colls: [
+          { en: "nonetheless, + 주어 + 동사", ko: "그럼에도 불구하고 ~하다" },
+          { en: "nevertheless", ko: "동의어 (역접 접속부사)" }
+        ],
+        note: "문장과 문장을 잇는 접속부사이므로 세미콜론(;) 뒤나 새 문장 맨 앞에 쓰입니다. despite(전치사)와 구분하세요."
+      },
+      {
+        word: "consecutive",
+        ipa: "/kənˈsek.jə.tɪv/",
+        pos: "형용사",
+        mean: "연속적인, 연이은",
+        ex: {
+          en: "Our firm has won the customer service award for three consecutive years.",
+          ko: "우리 회사는 3년 연속으로 고객 서비스 상을 수상했습니다."
+        },
+        colls: [
+          { en: "for three consecutive years", ko: "3년 연속으로" },
+          { en: "consecutive days", ko: "연속된 날들" }
+        ],
+        note: "for + 숫자 + consecutive + 기간(days/months/years) 형태가 Part 5·7에서 매우 자주 출제됩니다."
+      },
+      {
+        word: "revamp",
+        ipa: "/ˌriːˈvæmp/",
+        pos: "타동사",
+        mean: "개편하다, 대폭 수리하다",
+        ex: {
+          en: "The marketing department plans to revamp the company Web site next quarter.",
+          ko: "마케팅 부서는 다음 분기에 회사 웹사이트를 전면 개편할 계획입니다."
+        },
+        colls: [
+          { en: "revamp a Web site", ko: "웹사이트를 개편하다" },
+          { en: "a complete revamp", ko: "전면 개편 (명사형)" }
+        ],
+        note: "overhaul, renovate, redesign과 의미가 겹쳐 Part 7 패러프레이징으로 자주 연결됩니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "[Part 4 시각정보 연계] 도표에 'Code SAVE10: 10% off (Valid Dec 1–14) / Code SHIPFREE: Free delivery (Valid Dec 15–20)'라고 적혀 있다. 방송에서 'Due to popular demand, the free delivery offer starts today, December 14, and runs through the 20th.'라고 말했다면, 오늘(12월 14일) 적용 가능한 코드는?",
+        opts: [
+          "SHIPFREE only",
+          "Both SAVE10 and SHIPFREE",
+          "SAVE10 only",
+          "Neither code is valid today"
+        ],
+        ans: 1,
+        exp: "도표상 SAVE10은 12월 14일까지 유효하고, 방송에서 SHIPFREE(무료 배송)가 오늘(12월 14일)부터 시작된다고 변경했으므로 <b>두 코드 모두</b> 오늘 사용할 수 있습니다."
+      },
+      {
+        q: "Ticket sales were slower than projected during the first week. -------, the festival ended up attracting a record crowd.",
+        opts: ["Although", "Consequently", "Nonetheless", "Despite"],
+        ans: 2,
+        exp: "빈칸 뒤에 콤마(,)가 있으므로 부사 자리입니다(Although·Despite 탈락). 앞의 부정적 내용(저조한 판매)과 뒤의 긍정적 결과(최다 인파)가 대조되므로 <b>Nonetheless</b>(그럼에도 불구하고)가 정답입니다."
+      },
+      {
+        q: "Gift certificates can be ------- at any participating retail location before the expiration date.",
+        opts: ["redeemed", "revamped", "incurred", "precluded"],
+        ans: 0,
+        exp: "상품권(gift certificates)을 매장에서 <b>사용하다/교환하다</b>라는 뜻의 <b>redeemed</b>가 문맥상 알맞습니다."
+      },
+      {
+        q: "Ms. Park was named top regional salesperson for four ------- quarters.",
+        opts: ["imminent", "eligible", "overdue", "consecutive"],
+        ans: 3,
+        exp: "4분기 <b>연속</b>(for four consecutive quarters)으로 최우수 영업사원에 선정되었다는 뜻이므로 <b>consecutive</b>가 정답입니다."
+      }
+    ]
+  },
+  {
     day: 13,
     date: "2026-12-13",
     topic: "LC Part 2 숫자·계산 · Part 6 문장 삽입",
