@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 15,
+    date: "2026-12-15",
+    topic: "Part 5 관계부사 · Part 7 삼중지문",
+    subtopic: "where/in which 구분 & 삼중지문 단서 교차 확인",
+    points: [
+      {
+        t: "① 관계부사 where vs 관계대명사 which",
+        b: "선행사가 장소여도 <b>뒤 문장이 완전</b>하면 <code>where</code>(또는 전치사+<code>which</code>), 주어·목적어가 빠진 <b>불완전한 문장</b>이면 <code>which</code>를 씁니다."
+      },
+      {
+        t: "② Part 7 삼중지문 교차 추적",
+        b: "이메일의 '변경된 장소/일정' 지시는 반드시 <b>메모나 공지사항의 수정 내역</b>과 연결해야 함정(기존 일정표)을 피할 수 있습니다."
+      }
+    ],
+    words: [
+      {
+        word: "escalate",
+        ipa: "/ˈeskəleɪt/",
+        pos: "자동사/타동사",
+        mean: "확대되다, 악화되다; 단계적으로 올리다",
+        ex: {
+          en: "If the complaint is not resolved within 48 hours, it will be escalated to the regional manager.",
+          ko: "불만이 48시간 안에 해결되지 않으면 지역 관리자에게 보고됩니다."
+        },
+        colls: [
+          { en: "escalate into a dispute", ko: "분쟁으로 확대되다" },
+          { en: "escalate the issue to management", ko: "사안을 경영진에게 보고하다" }
+        ],
+        note: "상위 부서나 관리자에게 사안을 보고해 올릴 때도 자주 씁니다."
+      },
+      {
+        word: "ambiguous",
+        ipa: "/æmˈbɪɡjuəs/",
+        pos: "형용사",
+        mean: "애매한, 모호한, 여러 뜻으로 해석되는",
+        ex: {
+          en: "The delivery clause in the contract is ambiguous and should be rewritten before signing.",
+          ko: "계약서의 납품 조항이 모호하므로 서명 전에 다시 작성해야 합니다."
+        },
+        colls: [
+          { en: "ambiguous wording", ko: "모호한 문구" },
+          { en: "remain ambiguous", ko: "모호한 채로 남다" }
+        ],
+        note: "계약서나 안내 문구가 불분명하다는 Part 5·7 맥락 단골 형용사입니다."
+      },
+      {
+        word: "exacerbate",
+        ipa: "/ɪɡˈzæsərbeɪt/",
+        pos: "타동사",
+        mean: "(문제·상황을) 더욱 악화시키다",
+        ex: {
+          en: "Postponing the maintenance work would only exacerbate the existing delays.",
+          ko: "유지보수 작업을 미루면 기존 지연만 더 악화될 뿐입니다."
+        },
+        colls: [
+          { en: "exacerbate the shortage", ko: "부족을 악화시키다" },
+          { en: "exacerbate existing delays", ko: "기존 지연을 악화시키다" }
+        ],
+        note: "mitigate(완화하다)의 반대 개념으로 함께 기억하면 좋습니다."
+      },
+      {
+        word: "unsolicited",
+        ipa: "/ˌʌnsəˈlɪsɪtɪd/",
+        pos: "형용사",
+        mean: "요청하지 않은, 자발적으로 보낸",
+        ex: {
+          en: "The hiring manager discards unsolicited applications that do not match any open position.",
+          ko: "채용 담당자는 공석과 맞지 않는, 요청하지 않은 지원서는 폐기합니다."
+        },
+        colls: [
+          { en: "unsolicited proposals", ko: "요청하지 않은 제안서" },
+          { en: "unsolicited feedback", ko: "요청하지 않은 피드백" }
+        ],
+        note: "채용·영업 이메일 지문에서 '지원 요청 없이 보낸 이력서/제안서'로 자주 나옵니다."
+      },
+      {
+        word: "contingency",
+        ipa: "/kənˈtɪndʒənsi/",
+        pos: "명사",
+        mean: "비상 사태, 우발 상황, 돌발 변수",
+        ex: {
+          en: "Every department must submit a contingency plan for extended power outages.",
+          ko: "모든 부서는 장기 정전에 대비한 비상 계획을 제출해야 합니다."
+        },
+        colls: [
+          { en: "contingency plan", ko: "비상 계획" },
+          { en: "for any contingencies", ko: "어떤 우발 상황에도 대비해" }
+        ],
+        note: "Day 3의 contingent(조건부의)와 어근은 같지만 명사 contingency는 주로 '비상 대비책' 문맥으로 씁니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "The facility _______ the prototype is being tested will remain closed to visitors.",
+        opts: ["which", "what", "where", "when"],
+        ans: 2,
+        exp: "빈칸 뒤 문장(the prototype is being tested)이 수동태로 완전하므로 장소 선행사 뒤 관계부사 <b>where</b>가 정답입니다."
+      },
+      {
+        q: "[Part 7 삼중지문] 일정표: 14:00 대회의실 A 점검 / 메모: A실 프로젝터 고장으로 오후 회의는 소회의실 C로 변경 / 이메일: '오후 2시 마케팅 회의 참석자분들은 변경된 장소로 오시기 바랍니다.' 회의 장소는?",
+        opts: ["소회의실 C", "대회의실 A", "온라인 화상회의실", "확인 불가"],
+        ans: 0,
+        exp: "일정표의 대회의실 A는 점검 대상이고, 메모에서 오후 회의를 소회의실 C로 변경했다고 했으므로 변경된 장소는 <b>소회의실 C</b>입니다."
+      },
+      {
+        q: "Without a clear _______ plan, a sudden server outage could halt all online orders.",
+        opts: ["remuneration", "exemption", "amendment", "contingency"],
+        ans: 3,
+        exp: "갑작스러운 서버 장애에 대비한 비상 계획이라는 뜻의 <b>contingency plan</b>이 정답입니다."
+      },
+      {
+        q: "The phrasing in clause 4 was so _______ that both legal teams interpreted it differently.",
+        opts: ["unanimous", "ambiguous", "imminent", "consecutive"],
+        ans: 1,
+        exp: "양측 법무팀이 서로 다르게 해석했을 만큼 문구가 모호했다는 뜻의 <b>ambiguous</b>가 정답입니다."
+      }
+    ]
+  },
+  {
     day: 14,
     date: "2026-12-14",
     topic: "LC Part 4 광고·도표 연계 · Part 6 접속부사 & 시제 일치",
