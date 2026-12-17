@@ -426,6 +426,143 @@
 <script>
 window.SETS = [
   {
+    day: 16,
+    date: "2026-12-17",
+    topic: "음식과 식문화",
+    subtopic: "중성 대명사 le · 결과 접속사(si bien que / de sorte que)",
+    level: "B1",
+    points: [
+      {
+        t: "① 중성 대명사 le (앞 문장·사실 전체 받기)",
+        b: "앞에서 말한 내용이나 절 전체를 '그것을'로 받을 때는 성·수에 관계없이 항상 <b>le (모음 앞 l')</b>를 씁니다. (예: <i>Est-ce qu'il vient demain ? — Oui, je le crois.</i>)"
+      },
+      {
+        t: "② 결과 접속사 si bien que / de sorte que + 직설법",
+        b: "'그 결과 ~하다'라는 실제 결과를 이어 말할 때는 <b>si bien que + 직설법</b>이나 <b>de sorte que + 직설법</b>을 씁니다. 목적('~하도록')일 때만 접속법을 씁니다."
+      }
+    ],
+    words: [
+      {
+        word: "la saveur",
+        ipa: "/la sa.vœʁ/",
+        pos: "명사",
+        gender: "f.",
+        mean: "맛, 풍미",
+        ex: {
+          fr: "Ce plat traditionnel garde toute la saveur des herbes fraîches.",
+          ko: "이 전통 요리는 신선한 허브의 풍미를 온전히 간직하고 있습니다."
+        },
+        colls: [
+          { fr: "une saveur délicate", ko: "섬세한 풍미" },
+          { fr: "relever la saveur", ko: "맛을 돋우다" }
+        ],
+        tip: "여성 명사입니다. 형용사 savoureux(맛있는)와 어근이 같습니다."
+      },
+      {
+        word: "les ingrédients",
+        ipa: "/le.z‿ɛ̃.ɡʁe.djɑ̃/",
+        pos: "명사",
+        gender: "m.pl.",
+        mean: "재료, 식재료",
+        ex: {
+          fr: "Il vaut mieux choisir des ingrédients locaux et de saison.",
+          ko: "제철 지역 식재료를 고르는 편이 좋습니다."
+        },
+        colls: [
+          { fr: "mélanger les ingrédients", ko: "재료들을 섞다" },
+          { fr: "liste des ingrédients", ko: "재료 목록" }
+        ],
+        tip: "요리 문맥에서는 보통 복수형 les ingrédients로 자주 씁니다(단수 un ingrédient)."
+      },
+      {
+        word: "cuisiner",
+        ipa: "/kɥi.zi.ne/",
+        pos: "타동사·자동사",
+        mean: "요리하다",
+        ex: {
+          fr: "Le week-end, j'aime cuisiner des plats simples pour toute la famille.",
+          ko: "주말에는 온 가족을 위해 간단한 요리를 하는 것을 좋아합니다."
+        },
+        colls: [
+          { fr: "cuisiner maison", ko: "집에서 직접 요리하다" },
+          { fr: "apprendre à cuisiner", ko: "요리하는 법을 배우다" }
+        ],
+        tip: "faire la cuisine과 비슷하며, 목적어를 받아 'cuisiner un poisson(생선을 요리하다)'처럼도 씁니다."
+      },
+      {
+        word: "savoureux / savoureuse",
+        ipa: "/sa.vu.ʁø/",
+        pos: "형용사",
+        mean: "맛있는, 풍미가 깊은",
+        ex: {
+          fr: "Nous avons partagé un repas savoureux dans un petit bistrot du quartier.",
+          ko: "우리는 동네의 작은 비스트로에서 풍미 깊은 식사를 함께했습니다."
+        },
+        colls: [
+          { fr: "un plat savoureux", ko: "맛있는 요리" },
+          { fr: "une cuisine savoureuse", ko: "풍미 있는 음식" }
+        ],
+        tip: "단순히 bon/bonne보다 '음식의 맛과 향이 풍부하다'는 느낌을 주는 B1 어휘입니다."
+      },
+      {
+        word: "équilibré(e)",
+        ipa: "/e.ki.li.bʁe/",
+        pos: "형용사",
+        mean: "균형 잡힌",
+        ex: {
+          fr: "Une alimentation équilibrée comprend des légumes, des protéines et des fruits.",
+          ko: "균형 잡힌 식단에는 채소, 단백질, 과일이 포함됩니다."
+        },
+        colls: [
+          { fr: "repas équilibré", ko: "균형 잡힌 식사" },
+          { fr: "budget équilibré", ko: "균형 잡힌 예산" }
+        ],
+        tip: "식습관뿐 아니라 일과 삶의 균형, 예산 등 다양한 주제에서 쓰입니다."
+      },
+      {
+        word: "déguster",
+        ipa: "/de.ɡys.te/",
+        pos: "타동사",
+        mean: "음미하다, 천천히 맛보다",
+        ex: {
+          fr: "On peut déguster des spécialités régionales sur ce marché couvert.",
+          ko: "이 실내 시장에서 지역 특산 음식을 맛볼 수 있습니다."
+        },
+        colls: [
+          { fr: "déguster un dessert", ko: "디저트를 음미하다" },
+          { fr: "atelier de dégustation", ko: "시식/테이스팅 워크숍" }
+        ],
+        tip: "단순히 먹다(manger)가 아니라 맛을 즐기며 천천히 맛본다는 뜻입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Tu sais si le restaurant est ouvert ce soir ? — Oui, je _______ sais.",
+        opts: ["la", "lui", "le", "en"],
+        ans: 2,
+        exp: "앞 문장의 사실('식당이 오늘 저녁에 여는지') 전체를 받을 때는 중성 대명사 <b>le</b>를 씁니다."
+      },
+      {
+        q: "Le chef a utilisé des produits frais, _______ le plat était particulièrement savoureux.",
+        opts: ["si bien que", "bien que", "afin que", "avant que"],
+        ans: 0,
+        exp: "신선한 재료를 쓴 '결과'로 요리가 맛있었다는 문맥이므로 결과 접속사 <b>si bien que + 직설법</b>이 정답입니다."
+      },
+      {
+        q: "Pour préparer cette tarte, il faut d'abord acheter tous _______ au marché.",
+        opts: ["les loyers", "les trajets", "les démarches", "les ingrédients"],
+        ans: 3,
+        exp: "타르트를 만들기 위해 시장에서 먼저 사야 할 것은 <b>식재료(les ingrédients)</b>입니다."
+      },
+      {
+        q: "Il prend son temps pour _______ ce fromage artisanal avec du pain frais.",
+        opts: ["annuler", "déguster", "déménager", "rembourser"],
+        ans: 1,
+        exp: "천천히 시간을 들여 수제 치즈를 <b>음미하다(déguster)</b>가 문맥에 맞습니다."
+      }
+    ]
+  },
+  {
     day: 15,
     date: "2026-12-15",
     topic: "스포츠와 여가 운동",
