@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 17,
+    date: "2026-12-17",
+    topic: "Part 5 대명사·접속사 변별 · Part 6 문장 삽입 심화",
+    subtopic: "부정대명사 another/other/the other · Part 6 지시어·논리 연결",
+    points: [
+      {
+        t: "① 부정대명사(another / other / the other / others) 정확한 구분",
+        b: "불특정한 '또 다른 하나'는 단수 <b>another</b>, 나머지 하나가 정해진 '마지막 하나'는 <b>the other</b>입니다. 복수명사 앞에서는 <b>other + 복수명사</b>, 혼자 쓰일 때는 <b>others</b>를 씁니다."
+      },
+      {
+        t: "② Part 6 문장 삽입: 앞뒤 지시어와 전환 신호 잡기",
+        b: "삽입 문장 안의 <b>this / such / that + 명사</b>나 <b>However / As a result</b> 같은 연결어가 앞 문장의 특정 명사·상황을 정확히 받아 주는지 대조하면 오답을 빠르게 거를 수 있습니다."
+      }
+    ],
+    words: [
+      {
+        word: "fluctuate",
+        ipa: "/ˈflʌktʃueɪt/",
+        pos: "자동사",
+        mean: "변동하다, 오르내리다",
+        ex: {
+          en: "Raw material prices tend to fluctuate sharply during peak shipping seasons.",
+          ko: "원자재 가격은 성수기 배송 기간 동안 급격히 변동하는 경향이 있습니다."
+        },
+        colls: [
+          { en: "fluctuate widely", ko: "크게 변동하다" },
+          { en: "fluctuate between A and B", ko: "A와 B 사이를 오르내리다" }
+        ],
+        note: "목적어를 바로 받지 않는 자동사입니다(수동태 불가). 명사형 fluctuation(변동)도 자주 나옵니다."
+      },
+      {
+        word: "comprehensive",
+        ipa: "/ˌkɑːmprɪˈhensɪv/",
+        pos: "형용사",
+        mean: "포괄적인, 종합적인",
+        ex: {
+          en: "The consulting firm delivered a comprehensive review of our supply chain.",
+          ko: "컨설팅 회사는 우리 공급망에 대한 종합 검토 보고서를 제출했습니다."
+        },
+        colls: [
+          { en: "comprehensive coverage", ko: "포괄적 보장/범위" },
+          { en: "comprehensive guide", ko: "종합 안내서" }
+        ],
+        note: "comprehensible(이해할 수 있는)과 혼동하기 쉬운 900+ 어휘입니다."
+      },
+      {
+        word: "accommodate",
+        ipa: "/əˈkɑːmədeɪt/",
+        pos: "타동사",
+        mean: "수용하다; (요구·일정 등에) 맞추다",
+        ex: {
+          en: "The newly expanded auditorium can accommodate up to 600 attendees.",
+          ko: "새로 확장된 강당은 최대 600명의 참석자를 수용할 수 있습니다."
+        },
+        colls: [
+          { en: "accommodate special requests", ko: "특별 요청을 수용하다" },
+          { en: "accommodate up to ~", ko: "최대 ~까지 수용하다" }
+        ],
+        note: "철자에 c 두 개, m 두 개(cc, mm)가 들어갑니다. 명사형 accommodation(숙박 시설)도 빈출입니다."
+      },
+      {
+        word: "unveil",
+        ipa: "/ʌnˈveɪl/",
+        pos: "타동사",
+        mean: "공개하다, 발표하다",
+        ex: {
+          en: "The automaker will unveil its next-generation electric sedan at next month's expo.",
+          ko: "그 자동차 제조사는 다음 달 박람회에서 차세대 전기 세단을 공개할 예정입니다."
+        },
+        colls: [
+          { en: "unveil a new product", ko: "신제품을 공개하다" },
+          { en: "unveil plans for ~", ko: "~에 대한 계획을 발표하다" }
+        ],
+        note: "launch, announce, introduce의 Part 7 패러프레이징으로 자주 등장합니다."
+      },
+      {
+        word: "subordinate",
+        ipa: "/səˈbɔːrdɪnət/",
+        pos: "명사/형용사",
+        mean: "부하 직원; 하위의, 종속된",
+        ex: {
+          en: "Effective managers delegate clearly so their subordinates know every priority.",
+          ko: "유능한 관리자는 부하 직원들이 모든 우선순위를 알 수 있도록 명확히 위임합니다."
+        },
+        colls: [
+          { en: "direct subordinate", ko: "직속 부하 직원" },
+          { en: "be subordinate to ~", ko: "~의 하위에 있다" }
+        ],
+        note: "상사를 뜻하는 superior의 반대 개념으로 인사·조직 지문에 자주 쓰입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "After the prototype passed safety checks, the engineering team built _______ model to test battery durability.",
+        opts: ["other", "others", "another", "the others"],
+        ans: 2,
+        exp: "단수 가산명사 <i>model</i> 앞에서 정해지지 않은 '또 다른 하나'를 수식하므로 <b>another</b>가 정답입니다. <i>other / the others</i>는 단수명사 앞에 올 수 없고, <i>others</i>는 단독 대명사입니다."
+      },
+      {
+        q: "_______ the updated onboarding manual covers payroll procedures in detail, new hires still have questions about health benefits.",
+        opts: ["Although", "Despite", "Therefore", "Unless"],
+        ans: 0,
+        exp: "빈칸 뒤에 주어+동사 절(<i>the updated onboarding manual covers ~</i>)이 오고 앞뒤 내용이 대조(상세히 다루지만 여전히 질문이 있다)이므로 양보 접속사 <b>Although</b>가 맞습니다. <i>Despite</i>는 전치사입니다."
+      },
+      {
+        q: "[Part 6 문맥] We are relocating our main customer service desk to the second floor this Friday. _______. As a result, wait times at the lobby kiosk are expected to drop significantly.\nQ. Which sentence best fits the blank?",
+        opts: ["The building's exterior will be repainted next spring.", "All parking permits must be renewed by the end of the month.", "Customers were notified of the holiday hours last week.", "The new space can accommodate twice as many service representatives."],
+        ans: 3,
+        exp: "앞 문장의 '2층으로 고객 서비스 데스크를 이전한다'를 <b>The new space</b>로 받고, 뒤 문장의 '그 결과 대기 시간이 크게 줄 것(<i>As a result</i>)'의 원인이 되는 <b>상담원 두 배 수용 가능</b> 내용이 논리적으로 이어집니다."
+      },
+      {
+        q: "Because energy costs _______ throughout the winter, the finance team budgeted an extra 8 percent for utilities.",
+        opts: ["accommodate", "fluctuate", "unveil", "subordinate"],
+        ans: 1,
+        exp: "겨울 동안 에너지 비용이 <b>변동하기(fluctuate)</b> 때문에 예비 예산을 편성했다는 문맥이 자연스럽습니다."
+      }
+    ]
+  },
+  {
     day: 16,
     date: "2026-12-16",
     topic: "Part 5 비교구문·부정어 도치 · Part 3 도표 연계",
