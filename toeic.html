@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 18,
+    date: "2026-12-18",
+    topic: "Part 2 우회답변 심화 · Part 5 형용사·부사 어휘 변별",
+    subtopic: "질문 유형별 우회·역질문 대응 & 빈출 형용사·부사 뉘앙스",
+    points: [
+      {
+        t: "① Part 2 우회답변 3패턴 — 모름·확인 필요 / 제3자 위임 / 역질문",
+        b: "의문사 질문(Who/Where/When)에 직접 답 대신 ① 모름·확인 필요(<i>I haven't checked yet.</i>), ② 제3자 위임(<i>Ask Ms. Park.</i>), ③ 역질문(<i>Didn't you get the memo?</i>)으로 답하는 것이 고난도 정답입니다. 유사 발음·연상어 보기는 즉시 소거하세요."
+      },
+      {
+        t: "② 형용사·부사 어휘 변별 — 빈도·정도 부사 & 필수/중단 형용사",
+        b: "빈도·정도를 나타내는 부사(<i>sporadically</i> 산발적으로 vs <i>meticulously</i> 꼼꼼하게 vs <i>predominantly</i> 주로)와 문맥상 필수/중단을 가르는 형용사는 수식 대상 명사나 앞뒤 인과 흐름으로 판별하세요."
+      }
+    ],
+    words: [
+      {
+        word: "meticulously",
+        ipa: "/məˈtɪkjələsli/",
+        pos: "부사",
+        mean: "꼼꼼하게, 세심하게",
+        ex: {
+          en: "The auditor meticulously reviewed every expense receipt from the third quarter.",
+          ko: "감사관은 3분기 모든 지출 영수증을 꼼꼼하게 검토했다."
+        },
+        colls: [
+          { en: "meticulously planned", ko: "치밀하게 계획된" },
+          { en: "meticulously inspected", ko: "꼼꼼히 검사된" }
+        ],
+        note: "형용사 meticulous(세심한)와 함께 Part 5·7에서 thorough / careful의 패러프레이징으로 자주 나옵니다."
+      },
+      {
+        word: "discontinue",
+        ipa: "/ˌdɪskənˈtɪnjuː/",
+        pos: "타동사",
+        mean: "중단하다, (제품을) 단종하다",
+        ex: {
+          en: "The manufacturer decided to discontinue its entry-level printer series next year.",
+          ko: "제조사는 내년에 보급형 프린터 시리즈를 단종하기로 결정했다."
+        },
+        colls: [
+          { en: "discontinue a service", ko: "서비스를 중단하다" },
+          { en: "discontinued model", ko: "단종된 모델" }
+        ],
+        note: "Part 7 제품 안내문에서 phase out / cease to produce의 동의어로 출제됩니다."
+      },
+      {
+        word: "predominantly",
+        ipa: "/prɪˈdɑːmɪnəntli/",
+        pos: "부사",
+        mean: "주로, 대부분",
+        ex: {
+          en: "Our client base consists predominantly of mid-sized logistics firms.",
+          ko: "우리 고객층은 주로 중견 물류 기업들로 구성되어 있다."
+        },
+        colls: [
+          { en: "predominantly used", ko: "주로 사용되는" },
+          { en: "consist predominantly of", ko: "주로 ~로 이루어지다" }
+        ],
+        note: "primarily / mainly와 같은 뜻의 900+ 고빈출 부사입니다."
+      },
+      {
+        word: "indispensable",
+        ipa: "/ˌɪndɪˈspensəbl/",
+        pos: "형용사",
+        mean: "없어서는 안 될, 필수적인",
+        ex: {
+          en: "Reliable translation tools have become indispensable for international project teams.",
+          ko: "신뢰할 수 있는 번역 도구는 국제 프로젝트 팀에 없어서는 안 될 존재가 되었다."
+        },
+        colls: [
+          { en: "indispensable tool", ko: "필수 도구" },
+          { en: "indispensable to", ko: "~에 필수적인" }
+        ],
+        note: "essential / vital의 고난도 동의어로 전치사 to 또는 for와 자주 짝을 이룹니다."
+      },
+      {
+        word: "sporadically",
+        ipa: "/spəˈrædɪkli/",
+        pos: "부사",
+        mean: "산발적으로, 때때로",
+        ex: {
+          en: "Network outages occurred sporadically throughout the afternoon before the router was replaced.",
+          ko: "라우터를 교체하기 전까지 오후 내내 네트워크 장애가 산발적으로 발생했다."
+        },
+        colls: [
+          { en: "occur sporadically", ko: "산발적으로 발생하다" },
+          { en: "sporadic delays", ko: "간헐적인 지연" }
+        ],
+        note: "consistently(일관되게)·continuously(계속)와 반대 개념으로 문맥 추론 문제에 자주 쓰입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "[Part 2] Q: Who is leading the orientation for the new interns tomorrow morning?",
+        opts: ["Yes, the interns arrived this morning.", "Actually, HR hasn't finalized the schedule yet.", "In the main conference room on the third floor.", "I really enjoyed the leadership seminar."],
+        ans: 1,
+        exp: "Who 질문에 직접 인물을 말하지 않고 '아직 인사팀이 일정을 확정하지 않았다'고 우회해 답하는 고난도 정답입니다. (A)는 의문사 질문에 Yes/No, (C)는 장소(Where), (D)는 leadership 연상어 함정입니다."
+      },
+      {
+        q: "[Part 2] Q: Have we received the revised shipping quote from Apex Logistics?",
+        opts: ["The ship departs at six tomorrow.", "Please revise the draft before noon.", "It was delivered to the second-floor reception.", "Didn't Mr. Cho forward it to you earlier?"],
+        ans: 3,
+        exp: "Yes/No 질문에 '조 과장님이 아까 전달해 드리지 않았나요?'라고 역질문으로 답해 이미 받았을 가능성을 시사하는 우회답변입니다. (A)·(B)는 유사 발음/동일어 반복, (C)는 quote(견적서)가 아닌 물품 배송으로 오해하게 만드는 함정입니다."
+      },
+      {
+        q: "The quality assurance team ------- inspected every circuit board before clearing the batch for shipment.",
+        opts: ["meticulously", "sporadically", "predominantly", "prohibitively"],
+        ans: 0,
+        exp: "출하 승인 전에 모든(every) 회로 기판을 '꼼꼼하게(meticulously)' 검사했다는 문맥이 자연스럽습니다. sporadically(산발적으로), predominantly(주로), prohibitively(터무니없이)는 문맥과 맞지 않습니다."
+      },
+      {
+        q: "Because the legacy software is no longer supported, replacing it with a cloud-based platform has become ------- for daily operations.",
+        opts: ["discontinued", "subordinate", "indispensable", "adjacent"],
+        ans: 2,
+        exp: "기존 소프트웨어가 더 이상 지원되지 않으므로 클라우드 기반 플랫폼으로 교체하는 것이 일상 업무에 '필수적인(indispensable)' 상태가 되었다는 뜻입니다."
+      }
+    ]
+  },
+  {
     day: 17,
     date: "2026-12-17",
     topic: "Part 5 대명사·접속사 변별 · Part 6 문장 삽입 심화",
