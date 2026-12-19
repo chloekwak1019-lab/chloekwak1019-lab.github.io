@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 19,
+    date: "2026-12-19",
+    topic: "Part 7 단일지문 추론·동의어 · Part 5 분사 수식",
+    subtopic: "NOT/TRUE 소거 & 문맥 어휘 · 명사 뒤 분사 수식 vs 본동사",
+    points: [
+      {
+        t: "① Part 7 NOT/TRUE · 문맥 동의어",
+        b: "NOT 문제는 지문 키워드로 3개 보기를 소거하되 <i>unless · excluding · original</i> 같은 단서 조건을 꼭 대조하세요. 동의어는 사전 1차 뜻보다 문맥 속 짝(주어·목적어)에 맞춰 고릅니다."
+      },
+      {
+        t: "② 명사 뒤 분사 수식 vs 본동사",
+        b: "긴 수식어구 뒤에 <i>will take effect</i> 같은 정동사(본동사)가 이미 있으면 빈칸은 분사 자리입니다. 명사와 능동 관계·목적어 유면 <i>-ing</i>, 수동 관계·목적어 무면 <i>p.p.</i>를 고릅니다."
+      }
+    ],
+    words: [
+      {
+        word: "endorse",
+        ipa: "/ɪnˈdɔːrs/",
+        pos: "타동사",
+        mean: "지지하다, 보증하다, (수표에) 배서하다",
+        ex: {
+          en: "The board of directors unanimously endorsed the expansion plan.",
+          ko: "이사회는 만장일치로 확장 계획을 지지(승인)했다."
+        },
+        colls: [
+          { en: "endorse a proposal", ko: "제안을 지지하다" },
+          { en: "officially endorse", ko: "공식적으로 보증하다" }
+        ],
+        note: "Part 7 동의어 문제에서 support·approve와 바꿔 쓰이는 경우가 많습니다. 수표 뒷면에 서명한다는 뜻도 가끔 출제됩니다."
+      },
+      {
+        word: "preliminary",
+        ipa: "/prɪˈlɪmɪneri/",
+        pos: "형용사",
+        mean: "예비의, 사전의, 초기의",
+        ex: {
+          en: "Preliminary figures suggest a 12 percent rise in online sales.",
+          ko: "잠정(예비) 수치는 온라인 매출이 12% 증가했음을 시사한다."
+        },
+        colls: [
+          { en: "preliminary results", ko: "예비 결과·잠정 실적" },
+          { en: "preliminary inspection", ko: "사전 점검" }
+        ],
+        note: "final(최종의)과 대조되는 단어로, 아직 확정 전 단계를 가리킬 때 자주 쓰입니다."
+      },
+      {
+        word: "exorbitant",
+        ipa: "/ɪɡˈzɔːrbɪtənt/",
+        pos: "형용사",
+        mean: "(가격·요구 등이) 터무니없이 비싼, 과도한",
+        ex: {
+          en: "Many tenants moved out due to exorbitant rent increases.",
+          ko: "많은 세입자가 터무니없는 임대료 인상 때문에 이사했다."
+        },
+        colls: [
+          { en: "exorbitant fees", ko: "과도한 수수료" },
+          { en: "exorbitant prices", ko: "터무니없는 가격" }
+        ],
+        note: "Day 11의 prohibitively(터무니없이)와 함께 묶어 두면 Part 7 패러프레이징에서 바로 잡힙니다."
+      },
+      {
+        word: "solicit",
+        ipa: "/səˈlɪsɪt/",
+        pos: "타동사",
+        mean: "(의견·지원·주문 등을) 요청하다, 모집하다",
+        ex: {
+          en: "The committee will solicit feedback from all department heads.",
+          ko: "위원회는 모든 부서장에게 피드백을 요청할 예정이다."
+        },
+        colls: [
+          { en: "solicit feedback", ko: "피드백을 요청하다" },
+          { en: "solicit donations", ko: "기부금을 모금하다" }
+        ],
+        note: "Day 15의 unsolicited(요청하지 않은)와 어근이 같습니다. request·seek의 고급 동의어로 나옵니다."
+      },
+      {
+        word: "collateral",
+        ipa: "/kəˈlætərəl/",
+        pos: "명사",
+        mean: "담보(물)",
+        ex: {
+          en: "The bank required commercial property as collateral for the loan.",
+          ko: "은행은 대출 담보로 상업용 부동산을 요구했다."
+        },
+        colls: [
+          { en: "offer as collateral", ko: "담보로 제공하다" },
+          { en: "collateral damage", ko: "부수적 피해" }
+        ],
+        note: "금융·대출 계약 지문에서 guarantee·security와 함께 등장하는 900+ 어휘입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "The revised safety guidelines ------- to all plant supervisors yesterday will take effect next Monday.",
+        opts: ["distribute", "distributing", "distributed", "were distributed"],
+        ans: 2,
+        exp: "문장의 본동사가 will take effect이므로 빈칸은 주어 guidelines를 뒤에서 수식하는 분사 자리입니다(were distributed 탈락). 안내문이 '배포된' 수동 관계이고 목적어가 없으므로 과거분사 distributed가 정답입니다."
+      },
+      {
+        q: "[안내문] \"All refund requests for seasonal passes must be submitted within 14 days of purchase, accompanied by the original receipt. Passes used more than twice are not eligible for a refund, except in cases of documented medical emergencies.\" / Q. Which is NOT true about the refund policy?",
+        opts: ["Electronic receipts are accepted as long as they show the purchase date.", "Refunds generally require applying within two weeks of buying the pass.", "A pass used three times may still be refunded with medical documentation.", "Most passes used three or more times cannot be refunded."],
+        ans: 0,
+        exp: "지문은 '원본 영수증(the original receipt) 동봉'만 명시했을 뿐 전자 영수증 허용 여부는 언급하지 않았습니다. 14일=2주, 2회 초과(3회)라도 의학적 비상사태 증빙 시 예외 인정은 모두 일치합니다."
+      },
+      {
+        q: "\"Although the vendor's initial quote seemed exorbitant, a closer breakdown showed that it covered five years of on-site maintenance.\" / Q. The word \"exorbitant\" is closest in meaning to -------.",
+        opts: ["preliminary", "reasonable", "overdue", "excessive"],
+        ans: 3,
+        exp: "초기 견적이 '터무니없이 비싸(exorbitant)' 보였지만 5년 현장 유지보수가 포함돼 있었다는 역접 맥락이므로 excessive(과도한)가 가장 가깝습니다."
+      },
+      {
+        q: "Before finalizing the new remote-work policy, HR plans to ------- anonymous feedback from employees across all regional offices.",
+        opts: ["endorse", "solicit", "curtail", "incur"],
+        ans: 1,
+        exp: "새 정책 확정 전에 직원들로부터 익명의 피드백을 '요청하다/수렴하다(solicit)'가 문맥상 자연스럽습니다. endorse(지지하다)·curtail(축소하다)·incur(초래하다)는 어울리지 않습니다."
+      }
+    ]
+  },
+  {
     day: 18,
     date: "2026-12-18",
     topic: "Part 2 우회답변 심화 · Part 5 형용사·부사 어휘 변별",
