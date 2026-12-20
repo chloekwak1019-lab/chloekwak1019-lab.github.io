@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 20,
+    date: "2026-12-20",
+    topic: "Part 5 가정법·시제 심화 · Part 7 이중지문 추론",
+    subtopic: "Should·혼합 가정법 도치 & 이메일·규정표 예외 조건 교차 대조",
+    points: [
+      {
+        t: "① 가정법 도치 & 혼합 가정법",
+        b: "<i>Should + 주어 + 동사원형</i>은 미래의 불확실한 조건(명령문·현재시제 주절 가능)을 나타내며, If절 <i>had p.p.</i>에 주절 <i>now / today</i>가 오면 혼합 가정법(<i>would + 동사원형</i>)을 씁니다."
+      },
+      {
+        t: "② Part 7 이중지문 조건·예외 대조",
+        b: "첫 지문의 인물 조건(입사 연차, 완료 여부)과 두 번째 지문의 규정·단서 조항(<i>면제 조건</i>)을 하나씩 교차 대조해 남은 절차를 정확히 골라내세요."
+      }
+    ],
+    words: [
+      {
+        word: "repercussion",
+        ipa: "/ˌriːpərˈkʌʃən/",
+        pos: "명사",
+        mean: "(부정적인) 영향, 여파, 반향",
+        ex: {
+          en: "The sudden policy shift could have serious financial repercussions for smaller suppliers.",
+          ko: "갑작스러운 정책 변화는 소규모 공급업체에 심각한 재정적 여파를 미칠 수 있다."
+        },
+        colls: [
+          { en: "serious repercussions", ko: "심각한 여파" },
+          { en: "face repercussions", ko: "여파에 직면하다" }
+        ],
+        note: "주로 복수형 repercussions로 쓰이며, 장기적이고 원치 않는 결과를 가리킬 때 ramification, consequence와 함께 빈출"
+      },
+      {
+        word: "jeopardize",
+        ipa: "/ˈdʒepərdaɪz/",
+        pos: "타동사",
+        mean: "위태롭게 하다, 위험에 빠뜨리다",
+        ex: {
+          en: "Missed safety inspections could jeopardize the company's certification renewal.",
+          ko: "안전 점검 누락은 회사의 인증 갱신을 위태롭게 할 수 있다."
+        },
+        colls: [
+          { en: "jeopardize a deal", ko: "거래를 위태롭게 하다" },
+          { en: "jeopardize one's career", ko: "경력을 위태롭게 하다" }
+        ],
+        note: "endanger, compromise와 동의어 관계로 Part 7 패러프레이징과 Part 5 어휘 문제에 단골 출제"
+      },
+      {
+        word: "perpetuate",
+        ipa: "/pərˈpetʃueɪt/",
+        pos: "타동사",
+        mean: "영속시키다, 지속시키다, 계속되게 하다",
+        ex: {
+          en: "Outdated manual workflows only perpetuate unnecessary delays across departments.",
+          ko: "구식 수작업 업무 흐름은 부서 간 불필요한 지연만 지속시킬 뿐이다."
+        },
+        colls: [
+          { en: "perpetuate a myth", ko: "잘못된 통념을 지속시키다" },
+          { en: "perpetuate delays", ko: "지연을 계속되게 하다" }
+        ],
+        note: "보통 부정적인 상황·오해·불균형을 끝내지 않고 계속 이어지게 한다는 문맥에서 자주 쓰임"
+      },
+      {
+        word: "arbitrary",
+        ipa: "/ˈɑːrbɪtreri/",
+        pos: "형용사",
+        mean: "임의적인, 제멋대로인, 독단적인",
+        ex: {
+          en: "Employees complained that the new overtime cap seemed completely arbitrary.",
+          ko: "직원들은 새 초과근무 상한선이 완전히 임의적으로 보인다고 불만을 제기했다."
+        },
+        colls: [
+          { en: "an arbitrary decision", ko: "임의적인 결정" },
+          { en: "arbitrary criteria", ko: "주관적·임의적 기준" }
+        ],
+        note: "명확한 기준이나 객관적 근거 없이 정한 결정·기준을 비판할 때 쓰이는 고난도 형용사"
+      },
+      {
+        word: "bolster",
+        ipa: "/ˈboʊlstər/",
+        pos: "타동사",
+        mean: "강화하다, 북돋우다, 지지하다",
+        ex: {
+          en: "The retailer hired temporary staff to bolster customer support during the holiday rush.",
+          ko: "그 소매업체는 연말 성수기 동안 고객 지원을 강화하기 위해 임시 직원을 채용했다."
+        },
+        colls: [
+          { en: "bolster confidence", ko: "신뢰·자신감을 북돋우다" },
+          { en: "bolster sales", ko: "매출을 끌어올리다" }
+        ],
+        note: "자신감·신뢰·매출·인력 등을 한층 더 튼튼하게 뒷받침할 때 쓰이며 strengthen, boost와 호환"
+      }
+    ],
+    quiz: [
+      {
+        q: "------- any technical difficulties arise during the live broadcast, please contact the engineering desk immediately.",
+        opts: ["Were", "Should", "Had", "Provided"],
+        ans: 1,
+        exp: "주절이 명령문(please contact)이고 빈칸 뒤 동사원형 arise가 왔으므로 미래의 불확실한 조건을 나타내는 'Should + 주어 + 동사원형' 도치 구문(= If any technical difficulties should arise)이 정답입니다. Were 뒤에는 to arise, Had 뒤에는 과거분사 arisen이 와야 하며, Provided는 도치 없이 평서문 어순으로 씁니다."
+      },
+      {
+        q: "If the logistics partner had updated the customs declaration on Friday, the shipment ------- at the port right now.",
+        opts: ["will not be held", "would not have been held", "is not being held", "would not be held"],
+        ans: 3,
+        exp: "If절이 had + p.p.(과거 사실의 반대)이지만 주절 끝에 현재 시점 부사구 right now가 있으므로 혼합 가정법(would/could + 동사원형) 자리입니다. 따라서 수동형인 (D) would not be held가 정답입니다."
+      },
+      {
+        q: "[이메일] Ms. Park: 'I completed the online safety training on December 18, so I'd like to request access to Lab B starting Monday.' / [규정표] Lab B 출입 조건: ① 안전교육 수료 필수 ② 수료 후 3영업일 이내 보안팀 신원 확인 완료 ③ 부서장 서면 승인서 제출 (단, 2년 이상 근속 선임 연구원은 ③ 면제)\nQ. What does Ms. Park still need to do to gain access to Lab B? (Assume she joined the company six months ago.)",
+        opts: ["Obtain written approval from her department head and complete security verification", "Retake the safety training course within three business days", "Wait until she has worked at the company for two years", "Submit a request to extend her Lab A access"],
+        ans: 0,
+        exp: "박 씨는 안전교육(①)만 수료했고 입사 6개월 차이므로 2년 이상 근속자 면제 대상이 아닙니다. 따라서 보안팀 신원 확인(②)과 부서장 서면 승인서 제출(③)이 모두 필요합니다."
+      },
+      {
+        q: "To ------- investor confidence ahead of the quarterly earnings call, the board announced a share buyback program.",
+        opts: ["jeopardize", "perpetuate", "bolster", "curtail"],
+        ans: 2,
+        exp: "분기 실적 발표를 앞두고 투자자 신뢰를 '강화하기(bolster)' 위해 자사주 매입을 발표했다는 문맥입니다. jeopardize(위태롭게 하다), perpetuate(영속시키다), curtail(삭감·축소하다)은 문맥에 맞지 않습니다."
+      }
+    ]
+  },
+  {
     day: 19,
     date: "2026-12-19",
     topic: "Part 7 단일지문 추론·동의어 · Part 5 분사 수식",
