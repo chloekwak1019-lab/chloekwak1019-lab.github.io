@@ -426,6 +426,144 @@
 <script>
 window.SETS = [
   {
+    day: 20,
+    date: "2026-12-21",
+    topic: "기후 변화와 에너지 전환",
+    subtopic: "부정법 구문(sans + 원형 / pour + 완료부정사) · 강조·제한 부사(notamment / surtout)",
+    level: "B1",
+    points: [
+      {
+        t: "① 부정법 구문 심화",
+        b: "'~하지 않고'는 전치사 <i>sans + 동사원형</i>(agir sans réfléchir), 과거에 한 행동 때문에 벌·칭찬을 받는 이유('~한 것 때문에')는 <i>pour + avoir/être + 과거분사</i>(condamné pour avoir pollué)를 씁니다."
+      },
+      {
+        t: "② 강조·제한 부사 활용",
+        b: "에세이·말하기에서 구체적 예를 들 때는 <i>notamment</i>(특히·예컨대), 핵심을 짚을 때는 <i>surtout</i>(무엇보다도), 극단적 사례를 더할 때는 <i>même</i>(심지어 ~조차)을 쓰면 B1 설득력이 살아납니다."
+      }
+    ],
+    words: [
+      {
+        word: "le réchauffement",
+        ipa: "/lə ʁe.ʃof.mɑ̃/",
+        pos: "명사",
+        gender: "m.",
+        mean: "온난화·기온 상승",
+        ex: {
+          fr: "Le réchauffement climatique menace de nombreuses espèces marines.",
+          ko: "기후 온난화는 수많은 해양 생물종을 위협하고 있다."
+        },
+        colls: [
+          { fr: "le réchauffement climatique", ko: "지구 온난화" },
+          { fr: "freiner le réchauffement", ko: "온난화를 늦추다" }
+        ],
+        tip: "동사 réchauffer(데우다·따뜻하게 하다)에서 나온 남성 명사입니다. '지구 온난화'는 항상 le réchauffement climatique로 씁니다."
+      },
+      {
+        word: "l'énergie",
+        ipa: "/le.nɛʁ.ʒi/",
+        pos: "명사",
+        gender: "f.",
+        mean: "에너지·활력",
+        ex: {
+          fr: "Ce pays investit massivement dans les énergies propres.",
+          ko: "이 나라는 청정에너지에 대규모로 투자하고 있다."
+        },
+        colls: [
+          { fr: "économiser l'énergie", ko: "에너지를 절약하다" },
+          { fr: "l'énergie solaire", ko: "태양광 에너지" }
+        ],
+        tip: "여성 명사(une énergie)입니다. 말하기·작문에서 '에너지를 절약하다'는 économiser de l'énergie 또는 faire des économies d'énergie로 자주 씁니다."
+      },
+      {
+        word: "polluer",
+        ipa: "/pɔ.lɥe/",
+        pos: "타동사·자동사",
+        mean: "오염시키다·공해를 일으키다",
+        ex: {
+          fr: "Les usines qui polluent la rivière devront payer une amende.",
+          ko: "강을 오염시키는 공장들은 벌금을 내야 할 것이다."
+        },
+        colls: [
+          { fr: "polluer l'atmosphère", ko: "대기를 오염시키다" },
+          { fr: "moins polluer", ko: "오염을 덜 시키다" }
+        ],
+        tip: "명사형은 la pollution(오염·공해)입니다. environnement(환경), déchets(쓰레기)와 함께 환경 주제 필수 동사입니다."
+      },
+      {
+        word: "diminuer",
+        ipa: "/di.mi.nɥe/",
+        pos: "타동사·자동사",
+        mean: "줄이다·감소하다",
+        ex: {
+          fr: "Il faut diminuer notre consommation d'électricité en hiver.",
+          ko: "겨울철 전기 소비를 줄여야 한다."
+        },
+        colls: [
+          { fr: "diminuer les émissions", ko: "배출량을 줄이다" },
+          { fr: "diminuer progressivement", ko: "점진적으로 줄어들다" }
+        ],
+        tip: "타동사(~을 줄이다)와 자동사(~가 줄어들다) 모두로 쓰여 활용도가 높습니다. 반대말은 augmenter(늘리다·증가하다)입니다."
+      },
+      {
+        word: "la sécheresse",
+        ipa: "/la seʃ.ʁɛs/",
+        pos: "명사",
+        gender: "f.",
+        mean: "가뭄·건조",
+        ex: {
+          fr: "La sécheresse prolongée a gravement affecté les récoltes.",
+          ko: "장기화된 가뭄이 수확에 심각한 타격을 주었다."
+        },
+        colls: [
+          { fr: "une période de sécheresse", ko: "가뭄 기간" },
+          { fr: "lutter contre la sécheresse", ko: "가뭄에 맞서 싸우다" }
+        ],
+        tip: "형용사 sec / sèche(마른·건조한)에서 온 여성 명사입니다. 이상기후·자연재해 독해 지문에 단골로 등장합니다."
+      },
+      {
+        word: "préserver",
+        ipa: "/pʁe.zɛʁ.ve/",
+        pos: "타동사",
+        mean: "보존하다·보호하다·유지하다",
+        ex: {
+          fr: "Chacun doit agir pour préserver la biodiversité.",
+          ko: "모두가 생물 다양성을 보존하기 위해 행동해야 한다."
+        },
+        colls: [
+          { fr: "préserver la planète", ko: "지구를 보호하다" },
+          { fr: "préserver les ressources", ko: "자원을 보존하다" }
+        ],
+        tip: "protéger(보호하다)와 비슷하지만, 자원을 훼손하지 않고 '오래 보존·유지하다'라는 뉘앙스로 DELF B1 환경 에세이에서 특히 선호됩니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "On ne peut pas régler la crise climatique ------- changer nos habitudes de transport.",
+        opts: ["pour", "afin", "sans", "malgré"],
+        ans: 2,
+        exp: "'교통 습관을 바꾸지 않고서는 기후 위기를 해결할 수 없다'는 문맥이므로 전치사 sans + 동사원형(changer)이 정답입니다."
+      },
+      {
+        q: "Cette entreprise a été condamnée pour ------- des produits chimiques dans la mer.",
+        opts: ["avoir rejeté", "rejeter", "rejetant", "rejeté"],
+        ans: 0,
+        exp: "선고·처벌의 이유(~한 것 때문에)를 말할 때는 'pour + 완료 부정사(avoir/être + 과거분사)'를 씁니다."
+      },
+      {
+        q: "Plusieurs villes encouragent les déplacements doux, ------- en créant de nouvelles pistes cyclables.",
+        opts: ["à peine", "pourtant", "guère", "notamment"],
+        ans: 3,
+        exp: "앞의 '친환경 이동 장려'에 대해 구체적 사례(새 자전거 도로 조성)를 덧붙이는 자리이므로 notamment(특히·예컨대)이 자연스럽습니다."
+      },
+      {
+        q: "Nous devons ------- les forêts tropicales si nous voulons limiter le réchauffement.",
+        opts: ["polluer", "préserver", "diminuer", "critiquer"],
+        ans: 1,
+        exp: "온난화를 제한하려면 열대우림을 '보존해야(préserver)' 한다는 문맥입니다."
+      }
+    ]
+  },
+  {
     day: 19,
     date: "2026-12-20",
     topic: "언론·여론과 공론장",
