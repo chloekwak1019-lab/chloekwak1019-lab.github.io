@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 22,
+    date: "2026-12-22",
+    topic: "Part 5·6 전치사·접속사 구문 & 수동태·관용 표현 · Part 7 의도 추론",
+    subtopic: "전치사구(barring / upon / prior to) 변별 & Part 7 문맥상 화자 의도·다음 행동 추론",
+    points: [
+      {
+        t: "① 900+ 고난도 전치사 함정",
+        b: "<b>barring</b>(~이 없다면), <b>upon</b>(~하자마자), <b>prior to</b>(~이전에)처럼 접속사·부사와 헷갈리기 쉬운 전치사는 뒤에 <i>명사구만 오는지, 절이 오는지</i>부터 먼저 가려야 오답을 피합니다."
+      },
+      {
+        t: "② Part 7 행동·의도 패러프레이징",
+        b: "지문의 <i>consolidate A with B</i>(A와 B를 통합·대조하다)나 <i>erroneous</i>(잘못된) 같은 단어가 선택지에서는 <i>cross-check</i>, <i>inaccurate</i>처럼 평이한 표현으로 바뀌어 나옵니다."
+      }
+    ],
+    words: [
+      {
+        word: "prerogative",
+        ipa: "/prɪˈrɒɡətɪv/",
+        pos: "명사",
+        mean: "특권, 고유 권한",
+        ex: {
+          en: "Management reserves the prerogative to modify shift assignments with advance notice.",
+          ko: "경영진은 사전 통지 후 교대 근무 배정을 변경할 수 있는 고유 권한을 보유한다."
+        },
+        colls: [
+          { en: "reserve the prerogative", ko: "고유 권한을 보유하다" },
+          { en: "management prerogative", ko: "경영진의 고유 권한" }
+        ],
+        note: "권리·특권을 뜻하는 privilege와 비슷하지만, 직책이나 지위에 따라 당연히 가지는 고유 권한 뉘앙스로 인사·노무 규정 지문에 자주 나옵니다."
+      },
+      {
+        word: "erroneous",
+        ipa: "/ɪˈroʊniəs/",
+        pos: "형용사",
+        mean: "잘못된, 틀린, 오류의",
+        ex: {
+          en: "The billing department issued a revised statement to correct the erroneous charges.",
+          ko: "청구 부서는 잘못된 요금을 바로잡기 위해 수정된 명세서를 발행했다."
+        },
+        colls: [
+          { en: "erroneous information", ko: "잘못된 정보" },
+          { en: "erroneous assumption", ko: "잘못된 가정" }
+        ],
+        note: "error의 형용사형으로 inaccurate, flawed와 함께 오답·정정 안내 이메일에서 자주 패러프레이징됩니다."
+      },
+      {
+        word: "unwarranted",
+        ipa: "/ʌnˈwɔːrəntɪd/",
+        pos: "형용사",
+        mean: "정당하지 않은, 부당한, 불필요한",
+        ex: {
+          en: "The committee dismissed the complaint as completely unwarranted after reviewing the audit logs.",
+          ko: "위원회는 감사 기록을 검토한 뒤 해당 민원이 전혀 타당하지 않다고 기각했다."
+        },
+        colls: [
+          { en: "unwarranted delay", ko: "부당한 지연" },
+          { en: "unwarranted criticism", ko: "부당한 비판" }
+        ],
+        note: "warrant(정당화하다·보증하다)에서 파생된 단어로, unjustified·groundless와 동의어로 출제됩니다."
+      },
+      {
+        word: "commence",
+        ipa: "/kəˈmens/",
+        pos: "타동사/자동사",
+        mean: "시작하다, 개시하다",
+        ex: {
+          en: "Construction on the new logistics hub will commence immediately following permit approval.",
+          ko: "새 물류 허브 공사는 인허가 승인 직후 즉시 개시될 예정이다."
+        },
+        colls: [
+          { en: "commence operations", ko: "영업을 개시하다" },
+          { en: "commence construction", ko: "공사를 시작하다" }
+        ],
+        note: "Part 7 공고·계약서에서 begin이나 start의 격식 있는 동의어로 자주 바뀌어 나옵니다. 명사형은 commencement(개시·졸업식)입니다."
+      },
+      {
+        word: "consolidate",
+        ipa: "/kənˈsɑːlɪdeɪt/",
+        pos: "타동사",
+        mean: "통합하다, 합치다; (입지를) 공고히 하다",
+        ex: {
+          en: "The firm plans to consolidate its three regional warehouses into a single automated facility.",
+          ko: "회사는 세 곳의 지역 물류 창고를 하나의 자동화 시설로 통합할 계획이다."
+        },
+        colls: [
+          { en: "consolidate shipments", ko: "화물을 합배송하다" },
+          { en: "consolidate departments", ko: "부서를 통합하다" }
+        ],
+        note: "물류·M&A·조직 개편 지문에서 merge, combine, centralize와 짝지어 자주 출제되는 고득점 필수 동사입니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "------- unforeseen weather disruptions, the outdoor ribbon-cutting ceremony will proceed as scheduled at 10:00 A.M.",
+        opts: ["Providing", "Whereas", "In case", "Barring"],
+        ans: 3,
+        exp: "뒤에 명사구(unforeseen weather disruptions)가 왔으므로 전치사가 필요합니다. Barring은 '~이 없다면(unless there is)'을 뜻하는 전치사로 문맥상 가장 자연스럽습니다. Providing·Whereas·In case는 접속사입니다(전치사는 in case of)."
+      },
+      {
+        q: "All temporary badges must be returned to the security desk ------- the conclusion of the facility tour.",
+        opts: ["prior", "upon", "until", "beside"],
+        ans: 1,
+        exp: "시점 명사(the conclusion) 앞에서 '~하자마자 / ~시에'를 뜻하는 전치사 upon이 정답입니다. prior는 단독 전치사로 쓸 수 없고 prior to 형태여야 하며, until은 계속되는 상태와 쓰여 일회성 반납 동작(be returned)과 어울리지 않습니다."
+      },
+      {
+        q: "Memo: \"Ms. Sato, please note that the vendor sent over an erroneous invoice yesterday. Before we process any payment, could you consolidate the revised line items with our purchase order and send the updated file to Accounting?\"\nQ. What is Ms. Sato asked to do first?",
+        opts: ["Cross-check the corrected invoice figures against the purchase order", "Issue an immediate payment to the vendor", "Contact the vendor to report a delayed shipment", "Forward yesterday's original invoice directly to Accounting"],
+        ans: 0,
+        exp: "지문의 consolidate the revised line items with our purchase order(수정된 세부 항목을 발주서와 맞춰 하나로 정리하다)를 cross-check(대조 확인)로 패러프레이징한 A가 정답입니다. 대금 지급 전(Before we process any payment)에 할 일이며, 어제 온 잘못된 청구서를 그대로 보내는 것도 아닙니다."
+      },
+      {
+        q: "Following several months of regulatory review, the airline will officially ------- direct flights between Seoul and Lyon next month.",
+        opts: ["waive", "forfeit", "commence", "curtail"],
+        ans: 2,
+        exp: "수개월의 규제 검토를 거쳐 다음 달 직항 노선을 공식적으로 '개시하다(commence)'라는 문맥입니다. waive(면제하다)·forfeit(몰수당하다)·curtail(축소하다)은 흐름과 맞지 않습니다."
+      }
+    ]
+  },
+  {
     day: 21,
     date: "2026-12-21",
     topic: "Part 5 명사·형용사 어형 변별 · Part 3·4 회화·재진술",
