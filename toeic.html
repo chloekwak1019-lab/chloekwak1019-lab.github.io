@@ -401,6 +401,125 @@
 <script>
 window.SETS = [
   {
+    day: 25,
+    date: "2026-12-25",
+    topic: "Part 5 병렬·시간/조건 시제 · Part 7 조건 추론",
+    subtopic: "상관·등위 병렬 & 시간·조건 부사절 미래 대용 현재시제 & Part 7 예외 조건 소거",
+    points: [
+      {
+        t: "① 병렬 구조와 시간·조건 부사절 시제",
+        b: "<i>not only A but also B / rather than</i> 앞뒤는 문법 형태(to부정사·동명사·명사구)를 맞추고, <i>until / once / as soon as</i> 등 시간·조건 부사절에서는 미래 일도 <b>현재시제</b>(수동태 <i>is approved</i> 등)를 씁니다."
+      },
+      {
+        t: "② Part 7 조건·예외 문항 소거법",
+        b: "할인·환불·지원 자격 문제에서는 본문 끝이나 각주에 붙는 <i>unless / provided that / except for</i> 같은 예외 단서를 먼저 체크해야 함정 보기를 거를 수 있습니다."
+      }
+    ],
+    words: [
+      {
+        word: "impede",
+        ipa: "/ɪmˈpiːd/",
+        pos: "타동사",
+        mean: "방해하다, 지연시키다, 저해하다",
+        ex: {
+          en: "Severe winter storms may impede the timely delivery of raw materials.",
+          ko: "심한 겨울 폭풍이 원자재의 적시 배송을 지연시킬 수 있다."
+        },
+        colls: [
+          { en: "impede progress", ko: "진행을 방해하다" },
+          { en: "impede traffic flow", ko: "교통 흐름을 저해하다" }
+        ],
+        note: "hinder(방해하다)·obstruct(가로막다)와 같은 뜻으로, 주로 progress, growth, efficiency, delivery 등을 목적어로 취합니다."
+      },
+      {
+        word: "vigilant",
+        ipa: "/ˈvɪdʒɪlənt/",
+        pos: "형용사",
+        mean: "경계하는, 방심하지 않는, 바짝 주의하는",
+        ex: {
+          en: "Staff must remain vigilant against suspicious emails requesting account credentials.",
+          ko: "직원들은 계정 정보를 요구하는 의심스러운 이메일을 계속 경계해야 한다."
+        },
+        colls: [
+          { en: "remain vigilant", ko: "경계심을 늦추지 않다" },
+          { en: "vigilant against", ko: "~에 대해 경계하는" }
+        ],
+        note: "보안·안전 공지문에서 remain vigilant / stay vigilant 형태로 자주 쓰이며, 명사형은 vigilance(경계, 주의)입니다."
+      },
+      {
+        word: "compelling",
+        ipa: "/kəmˈpelɪŋ/",
+        pos: "형용사",
+        mean: "설득력 있는, 강력한, 눈길을 끄는",
+        ex: {
+          en: "The marketing team presented a compelling argument for expanding online ads.",
+          ko: "마케팅팀은 온라인 광고를 확대해야 하는 설득력 있는 근거를 제시했다."
+        },
+        colls: [
+          { en: "compelling reason", ko: "설득력 있는 이유" },
+          { en: "compelling evidence", ko: "강력한 증거" }
+        ],
+        note: "convincing(설득력 있는)·persuasive와 유사어입니다. 동사 compel(강요하다)에서 파생됐지만 형용사 compelling은 주로 '강력히 납득이 가는' 뜻으로 쓰입니다."
+      },
+      {
+        word: "retract",
+        ipa: "/rɪˈtrækt/",
+        pos: "타동사",
+        mean: "철회하다, 취소하다, 거두어들이다",
+        ex: {
+          en: "The publisher had to retract the article after discovering inaccurate statistics.",
+          ko: "출판사는 부정확한 통계를 발견한 뒤 그 기사를 철회해야 했다."
+        },
+        colls: [
+          { en: "retract a statement", ko: "성명을 철회하다" },
+          { en: "retract an offer", ko: "제안을 거두어들이다" }
+        ],
+        note: "withdraw(철회하다)의 동의어로 보도·계약·제안 맥락에 자주 나옵니다. (예: retract a bid/claim)"
+      },
+      {
+        word: "consensus",
+        ipa: "/kənˈsensəs/",
+        pos: "명사",
+        mean: "합의, 의견 일치",
+        ex: {
+          en: "Board members failed to reach a consensus on the proposed merger.",
+          ko: "이사진은 제안된 합병안에 대해 합의에 도달하지 못했다."
+        },
+        colls: [
+          { en: "reach a consensus", ko: "합의에 이르다" },
+          { en: "by consensus", ko: "합의에 따라" }
+        ],
+        note: "불가산·단수 형태로 reach a consensus / build a consensus 연어로 자주 출제됩니다. 명사 자리 어휘 문제와 철자에 주의하세요."
+      }
+    ],
+    quiz: [
+      {
+        q: "The construction crew will not begin remodeling the lobby until the revised floor plan ------- by the safety inspector.",
+        opts: ["will be finalized", "is finalized", "finalized", "will finalize"],
+        ans: 1,
+        exp: "until이 이끄는 시간 부사절에서는 미래의 일이라도 will을 쓰지 않고 현재시제가 미래를 대신합니다. 주어(the revised floor plan)가 최종 확정되는 대상이므로 현재 수동태 is finalized가 정답입니다."
+      },
+      {
+        q: "The committee recommended investing in automated inventory software rather than ------- additional warehouse staff.",
+        opts: ["hire", "to hire", "hired", "hiring"],
+        ans: 3,
+        exp: "등위상관 표현 rather than 앞의 목적어 형태(investing, 동명사)와 문법적 형태를 맞춰야 하므로 동명사 hiring이 정답입니다."
+      },
+      {
+        q: "[Part 7 조건 추론] Read the policy notice and answer the question.\n\"Premium Upgrade Offer: Existing corporate clients are eligible for a complimentary migration to our Cloud Enterprise plan through December 31, provided that their account has remained active for at least six consecutive months without overdue balances. Clients on monthly trial plans or seasonal accounts must submit a written waiver request first.\"\n\nQ. Who qualifies for the complimentary migration automatically without a waiver request?",
+        opts: ["Corporate clients with six months of active service and no overdue balance", "Monthly trial users who apply before December 31", "Seasonal account holders with any payment history", "All new corporate clients signing up in December"],
+        ans: 0,
+        exp: "provided that(~라는 조건으로) 이하에 따라 최소 6개월 연속 활성 상태이고 미납액(overdue balances)이 없는 기존 법인 고객만 별도 면제 신청서(waiver request) 없이 무료 전환 대상이 됩니다."
+      },
+      {
+        q: "Outdated approval workflows often ------- rapid decision-making when urgent supply chain issues arise.",
+        opts: ["retract", "compel", "impede", "attest"],
+        ans: 2,
+        exp: "구식 승인 절차가 긴급한 공급망 문제 발생 시 신속한 의사결정을 '방해하다/지연시키다(impede)'라는 문맥입니다. retract(철회하다), compel(강요하다), attest(입증하다)는 문맥상 어울리지 않습니다."
+      }
+    ]
+  },
+  {
     day: 24,
     date: "2026-12-24",
     topic: "Part 5 대명사·수일치·관계사 고난도 · Part 7 문장 삽입",
