@@ -426,6 +426,143 @@
 <script>
 window.SETS = [
   {
+    day: 25,
+    date: "2026-12-26",
+    topic: "농업·지역 생산과 시골 생활",
+    subtopic: "간접 의문문(ce qui / ce que / si) · 대립 연결어(en revanche / au contraire)",
+    level: "B1",
+    points: [
+      {
+        t: "① 간접 의문문: ce qui / ce que / si",
+        b: "<i>Je me demande...</i>, <i>Savez-vous...</i> 뒤에 의문사가 올 때는 주어·동사 도치 없이 평서문 어순을 씁니다. 주어를 묻는 말은 <b>ce qui</b>(+ 동사), 목적어를 묻는 말은 <b>ce que</b>(+ 주어+동사), 예/아니오 질문은 <b>si</b>로 바꿉니다. (예: <i>Savez-vous <b>ce qui</b> pousse ici ?</i>)"
+      },
+      {
+        t: "② 대립·전환 연결어: en revanche vs au contraire",
+        b: "앞의 사실과 다른 장단점·측면을 나란히 비교해 전환할 때는 <b>en revanche</b>(~인 반면에)를 씁니다. 반면 앞의 진술(특히 부정문)을 정면으로 뒤집어 반박할 때는 <b>au contraire</b>(그와는 반대로)가 알맞습니다."
+      }
+    ],
+    words: [
+      {
+        word: "la campagne",
+        ipa: "/la kɑ̃.paɲ/",
+        pos: "명사",
+        gender: "f.",
+        mean: "시골, 전원, 지방; 캠페인, 선거 운동",
+        ex: {
+          fr: "Beaucoup de jeunes familles rêvent de s'installer à la campagne pour profiter du calme.",
+          ko: "많은 젊은 가족이 조용함을 누리기 위해 시골에 정착하는 것을 꿈꾼다."
+        },
+        colls: [
+          { fr: "vivre à la campagne", ko: "시골에서 살다" },
+          { fr: "lancer une campagne", ko: "캠페인을 시작하다" }
+        ],
+        tip: "전원·시골 뜻일 때는 전치사 à와 함께 'à la campagne'로 씁니다. '캠페인' 뜻으로도 B1 독해에 자주 나옵니다."
+      },
+      {
+        word: "cultiver",
+        ipa: "/kyl.ti.ve/",
+        pos: "타동사",
+        mean: "재배하다, 경작하다; (능력·취미를) 가꾸다, 기르다",
+        ex: {
+          fr: "Mon grand-père cultive des légumes de saison sans produits chimiques dans son jardin.",
+          ko: "할아버지는 정원에서 화학 약품 없이 제철 채소를 재배하신다."
+        },
+        colls: [
+          { fr: "cultiver la terre", ko: "땅을 경작하다" },
+          { fr: "cultiver des légumes", ko: "채소를 재배하다" }
+        ],
+        tip: "농작물뿐만 아니라 'cultiver son esprit(정신을 수양하다)'처럼 비유적 표현에도 씁니다. 명사형은 la culture(농업·문화)입니다."
+      },
+      {
+        word: "récolter",
+        ipa: "/ʁe.kɔl.te/",
+        pos: "타동사",
+        mean: "수확하다, 거두어들이다; (성과·자료를) 모으다",
+        ex: {
+          fr: "Les agriculteurs ont commencé à récolter le blé dès le début du mois de juillet.",
+          ko: "농부들은 7월 초부터 밀을 수확하기 시작했다."
+        },
+        colls: [
+          { fr: "récolter les fruits", ko: "과일을 수확하다" },
+          { fr: "récolter des fonds", ko: "기금을 모으다" }
+        ],
+        tip: "명사형 la récolte(수확, 수확량)와 함께 기억하세요. 설문·서명·기금을 모을 때도 유용한 동사입니다."
+      },
+      {
+        word: "le producteur / la productrice",
+        ipa: "/lə pʁɔ.dyk.tœʁ / la -tʁis/",
+        pos: "명사",
+        gender: "m./f.",
+        mean: "생산자, 농가; (영화·방송) 제작자",
+        ex: {
+          fr: "Acheter directement chez le producteur permet de payer un prix plus juste.",
+          ko: "생산자에게 직접 구매하면 더 공정한 가격을 지불할 수 있다."
+        },
+        colls: [
+          { fr: "producteur local", ko: "지역 생산자" },
+          { fr: "du producteur au consommateur", ko: "산지 직송으로" }
+        ],
+        tip: "소비자(le consommateur)의 반대말로 환경·소비 주제 에세이에서 단골 짝꿍으로 쓰입니다."
+      },
+      {
+        word: "local(e)",
+        ipa: "/lɔ.kal/",
+        pos: "형용사",
+        mean: "지역의, 현지의, 고장의",
+        ex: {
+          fr: "Le marché du dimanche met en valeur le savoir-faire des artisans locaux.",
+          ko: "일요일 시장은 지역 장인들의 노하우를 돋보이게 한다."
+        },
+        colls: [
+          { fr: "les produits locaux", ko: "지역 특산물" },
+          { fr: "l'économie locale", ko: "지역 경제" }
+        ],
+        tip: "남성 복수형이 -s가 아니라 'locaux'로 불규칙하게 변하는 점에 주의하세요(여성 복수형은 locales)."
+      },
+      {
+        word: "biologique",
+        ipa: "/bjɔ.lɔ.ʒik/",
+        pos: "형용사",
+        mean: "유기농의, 친환경적인; 생물학의",
+        ex: {
+          fr: "De plus en plus de cantines scolaires proposent des repas issus de l'agriculture biologique.",
+          ko: "점점 더 많은 학교 급식소가 유기농업에서 나온 식사를 제공한다."
+        },
+        colls: [
+          { fr: "agriculture biologique", ko: "유기농업" },
+          { fr: "produit biologique (bio)", ko: "유기농 제품" }
+        ],
+        tip: "일상 회화와 마트 표지판에서는 줄여서 불변 형용사 'bio'(des légumes bio)로 아주 자주 씁니다."
+      }
+    ],
+    quiz: [
+      {
+        q: "Savez-vous ------- pousse le mieux dans cette région pendant l'hiver ?",
+        opts: ["ce que", "ce qui", "si", "dont"],
+        ans: 1,
+        exp: "빈칸 뒤에 동사(pousse)가 바로 이어지므로 주어 역할을 하는 간접 의문사 ce qui가 정답입니다. ce que는 목적어 자리(+ 주어+동사)에 씁니다."
+      },
+      {
+        q: "La vie en ville offre de nombreux services ; -------, la campagne garantit davantage de calme et d'air pur.",
+        opts: ["afin de", "puisque", "à cause de", "en revanche"],
+        ans: 3,
+        exp: "도시 생활의 장점과 대비해 시골 생활의 다른 장점을 나란히 대조하며 전환하므로 en revanche(~인 반면에)가 알맞습니다."
+      },
+      {
+        q: "Les habitants de ce village attendent le mois d'octobre pour ------- les pommes et préparer du cidre.",
+        opts: ["récolter", "rembourser", "licencier", "annuler"],
+        ans: 0,
+        exp: "사과를 '수확하다'라는 뜻이 필요하므로 récolter가 정답입니다. (rembourser 환불하다, licencier 해고하다, annuler 취소하다)"
+      },
+      {
+        q: "Pour soutenir l'économie de notre région, j'essaie d'acheter des produits ------- au marché du samedi.",
+        opts: ["trompeurs", "épuisés", "locaux", "défectueux"],
+        ans: 2,
+        exp: "지역 경제를 돕기 위해 '지역(현지)' 농산물을 산다는 문맥이므로 locaux(local의 남성 복수형)가 알맞습니다."
+      }
+    ]
+  },
+  {
     day: 24,
     date: "2026-12-25",
     topic: "의료·병원과 건강 관리",
