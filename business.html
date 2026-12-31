@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0e2526">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="민주님의 비즈니스 영어 공부장 — 일정 조율과 정중한 요청, 후속 연락에 쓰는 실무 표현과 실전 퀴즈.">
+<meta name="description" content="민주님의 실전 비즈니스 영어 — 상황별 핵심 문장, 오피스 상황극(Role-play), 실전 대응 퀴즈.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="비즈 영어">
-<title>💼 비즈니스 영어 공부장 · 민주님</title>
+<title>💼 비즈니스 영어 상황·회화 · 민주님</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>💼</text></svg>">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.css">
@@ -156,45 +156,43 @@
   .point p{margin-top:5px;font-size:12px;line-height:1.62;color:#3d5551;letter-spacing:-.01em}
   .point b{color:#0d3d37;font-weight:800}
 
-  /* ── 표현 카드 ──────────────────────── */
-  .words{display:grid;gap:9px;margin-top:9px}
-  .word{
-    background:var(--card);border-radius:var(--r);padding:14px 15px 12px;
+  /* 섹션 헤더 */
+  .sec__head{display:flex;align-items:center;gap:7px;padding:16px 3px 8px}
+  .sec__head h3{font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .sec__head em{font-style:normal;font-size:10px;font-weight:700;color:#4d7a72;background:#e2efec;padding:2px 7px;border-radius:99px}
+  .sec__head .sec__hint{margin-left:auto;font-size:10.5px;font-weight:700;color:var(--muted)}
+
+  /* ── 핵심 문장 카드 ─────────────────── */
+  .sents{display:grid;gap:10px}
+  .sent{
+    background:var(--card);border-radius:var(--r);padding:14px 15px 13px;
     box-shadow:var(--shadow-sm);border:1px solid rgba(226,236,234,.9);
     position:relative;transition:border-color .2s var(--ease),box-shadow .2s var(--ease);
   }
-  .word.is-memo{border-color:#bfe2d6;box-shadow:0 4px 14px rgba(31,138,112,.10)}
-  .word__head{display:flex;align-items:flex-start;gap:10px}
-  .word__no{
+  .sent.is-done{border-color:#bfe2d6;box-shadow:0 4px 14px rgba(31,138,112,.10)}
+  .sent__top{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:8px}
+  .sent__no{
     flex:none;width:22px;height:22px;border-radius:8px;background:#e8f1ef;color:#5d8680;
-    font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:3px;
+    font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;
   }
-  .word.is-memo .word__no{background:var(--mint-soft);color:var(--emerald)}
-  .word__body{flex:1;min-width:0}
-  .word__t{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
-  .word__t h3{
+  .sent.is-done .sent__no{background:var(--mint-soft);color:var(--emerald)}
+  .tone{
+    font-size:10px;font-weight:800;color:#8a6413;background:#fff4dc;
+    border:1px solid #f6dca0;padding:2px 8px;border-radius:99px;letter-spacing:-.01em;
+  }
+  .sent__en{
     font-family:"Source Serif 4",Georgia,"Noto Sans KR",serif;
-    font-size:19px;font-weight:700;color:var(--ink);letter-spacing:-.01em;line-height:1.25;
+    font-size:18px;line-height:1.45;font-weight:700;color:var(--ink);letter-spacing:-.005em;
   }
-  .word__pos{
-    font-size:9.5px;font-weight:800;color:#2c6a62;background:#e3f1ee;border-radius:5px;
-    padding:2px 5px;letter-spacing:.01em;
+  .sent__ko{margin-top:7px;font-size:13px;font-weight:600;color:#1c3b37;line-height:1.5;letter-spacing:-.02em}
+  .sent__when,.sent__alt{margin-top:7px;font-size:11.5px;line-height:1.6;color:#5d7a76;letter-spacing:-.01em}
+  .sent__when b,.sent__alt b{
+    display:inline-block;font-size:9.5px;font-weight:800;color:#2c6a62;background:#e3f1ee;
+    border-radius:5px;padding:1.5px 5px;margin-right:5px;vertical-align:1px;
   }
-  .word__ipa{font-size:11px;color:var(--muted-2);margin-top:2px;font-family:"Noto Sans KR",sans-serif;letter-spacing:0}
-  .word__mean{margin-top:5px;font-size:13px;font-weight:700;color:#1c3b37;line-height:1.45;letter-spacing:-.02em}
-  .memo{
-    flex:none;width:30px;height:30px;border-radius:9px;border:1.5px solid #d6e5e2;background:#fff;
-    display:flex;align-items:center;justify-content:center;transition:all .18s var(--ease);margin-top:1px;
-  }
-  .memo__box{width:15px;height:15px;border-radius:5px;border:1.5px solid #aecac5;transition:all .18s var(--ease)}
-  .memo[aria-pressed="true"]{background:var(--emerald);border-color:var(--emerald)}
-  .memo[aria-pressed="true"] .memo__box{border-color:#fff;background:#fff;position:relative}
-  .memo[aria-pressed="true"] .memo__box::after{
-    content:"";position:absolute;left:3.5px;top:1px;width:5px;height:9px;
-    border:solid var(--emerald);border-width:0 2px 2px 0;transform:rotate(42deg);
-  }
+  .sent__alt b{color:#8a6413;background:#fff5da}
+  .sent__acts{display:flex;gap:5px;margin-top:11px;flex-wrap:wrap;align-items:center}
 
-  .pron{display:flex;gap:5px;margin-top:11px;flex-wrap:wrap}
   .pbtn{
     font-size:11px;font-weight:700;color:#2f6b63;background:#eef6f4;border:1px solid #dcebe8;
     padding:6px 10px;border-radius:9px;transition:all .15s var(--ease);text-decoration:none;
@@ -202,30 +200,64 @@
   }
   .pbtn:active{transform:scale(.96);background:#e1f0ec}
   .pbtn.is-speaking{background:#fdf1d8;border-color:#f0d28f;color:#8a6413}
-  .pbtn--link{margin-left:auto;color:#4a7f77;background:#fff;border-color:#dcebe8}
+  .pbtn--copy{margin-left:auto;color:#4a7f77;background:#fff;border-color:#dcebe8}
 
-  .ex{margin-top:11px;background:#f7fbfa;border-radius:12px;padding:10px 11px}
-  .ex__en{display:flex;gap:6px;align-items:flex-start}
-  .ex__spk{flex:none;font-size:11px;line-height:1.6;opacity:.75}
-  .ex__spk:active{opacity:1}
-  .ex__en p{font-size:12.5px;line-height:1.6;color:#22332f;font-weight:500;letter-spacing:-.005em}
-  .ex__ko{margin-top:5px;padding-left:20px;font-size:11.5px;line-height:1.55;color:#7d9290}
-
-  .colls{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
-  .coll{
-    font-size:10.5px;font-weight:600;color:#2f6b63;background:#eaf4f2;border-radius:7px;
-    padding:4px 7px;line-height:1.4;
+  .scheck{
+    font-size:11px;font-weight:700;color:#2f6b63;background:#fff;border:1px solid #dcebe8;
+    padding:6px 10px;border-radius:9px;transition:all .15s var(--ease);
+    display:inline-flex;align-items:center;gap:4px;
   }
-  .coll b{font-weight:800;color:#13453f}
+  .scheck:active{transform:scale(.96)}
+  .scheck[aria-pressed="true"]{background:var(--emerald);border-color:var(--emerald);color:#fff}
 
-  .note{margin-top:9px;font-size:11px;line-height:1.6;color:#7a8f8c;letter-spacing:-.01em}
-  .note b{
-    font-size:9.5px;font-weight:800;color:#8a6413;background:#fff5da;border-radius:5px;
-    padding:1.5px 5px;margin-right:5px;letter-spacing:0;
+  /* ── 실전 상황극 (Role-Play) ─────────── */
+  .rp{
+    margin-top:14px;background:linear-gradient(180deg,#f8fbfa,#eef5f3);
+    border:1px solid #d9e8e4;border-radius:18px;padding:13px 12px 14px;
   }
+  .rp__head{display:flex;align-items:center;gap:7px;padding:0 2px}
+  .rp__head h3{font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+  .rp__head em{font-style:normal;font-size:10px;font-weight:700;color:#8a6413;background:#fff4dc;border:1px solid #f6dca0;padding:2px 7px;border-radius:99px}
+  .rp__title{margin-top:7px;padding:0 2px;font-size:13px;font-weight:800;color:var(--teal);letter-spacing:-.02em;line-height:1.45}
+  .rp__setting{margin-top:4px;padding:0 2px;font-size:11.5px;line-height:1.6;color:#5d7a76;letter-spacing:-.01em}
+  .rp__tools{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px;padding:0 2px}
+  .rp__lines{display:grid;gap:9px;margin-top:12px}
+
+  .bubble{max-width:88%;display:flex;flex-direction:column;gap:3px}
+  .bubble--me{margin-left:auto;align-items:flex-end}
+  .bubble--them{margin-right:auto;align-items:flex-start}
+  .bubble__who{font-size:10px;font-weight:700;color:#7d9290;padding:0 4px;letter-spacing:-.01em}
+  .bubble__who b{font-weight:800;color:var(--teal)}
+  .bubble--me .bubble__who b{color:#0e5a50}
+  .bubble__box{padding:9px 12px 10px;max-width:100%;transition:box-shadow .2s var(--ease)}
+  .bubble--me .bubble__box{
+    background:linear-gradient(135deg,#165a52,#1f8a70);color:#fff;
+    border-radius:16px 5px 16px 16px;box-shadow:0 4px 12px rgba(22,90,82,.18);
+  }
+  .bubble--them .bubble__box{
+    background:#fff;color:#172826;border:1px solid #e2ecea;
+    border-radius:5px 16px 16px 16px;box-shadow:var(--shadow-sm);
+  }
+  .bubble.is-speaking .bubble__box{box-shadow:0 0 0 2px var(--amber)}
+  .bubble__en{font-size:13px;line-height:1.55;font-weight:600;letter-spacing:-.005em;
+    font-family:"Source Serif 4",Georgia,"Noto Sans KR",serif;font-weight:600}
+  .bubble--me .bubble__en{color:#fff}
+  .bubble--them .bubble__en{color:#172826}
+  .bubble__ko{margin-top:4px;font-size:11.5px;line-height:1.55;letter-spacing:-.01em}
+  .bubble--me .bubble__ko{color:rgba(255,255,255,.84)}
+  .bubble--them .bubble__ko{color:#7d9290}
+  .rp.rp-hide-ko .bubble__ko{display:none}
+  .bubble__acts{display:flex;gap:4px;padding:0 2px}
+  .minisay{
+    font-size:10.5px;font-weight:700;color:#2f6b63;background:#fff;border:1px solid #dcebe8;
+    padding:3px 7px;border-radius:7px;line-height:1.3;transition:all .15s var(--ease);
+  }
+  .minisay:active{transform:scale(.94);background:#e1f0ec}
+  .minisay.is-speaking{background:#fdf1d8;border-color:#f0d28f}
+  .rp__hint{margin-top:10px;padding:0 3px;font-size:10.5px;line-height:1.55;color:#8aa19d;letter-spacing:-.01em}
 
   /* ── 퀴즈 ───────────────────────────── */
-  .quiz{margin-top:12px}
+  .quiz{margin-top:4px}
   .quiz__head{
     display:flex;align-items:center;gap:7px;padding:0 3px 8px;
   }
@@ -238,10 +270,6 @@
   }
   .q__no{font-size:10.5px;font-weight:800;color:#7fa09b;letter-spacing:.06em;margin-bottom:7px}
   .q__sent{font-size:13px;line-height:1.65;color:#172826;font-weight:600;letter-spacing:-.01em}
-  .q__sent .blank{
-    display:inline-block;min-width:64px;text-align:center;color:var(--teal);
-    border-bottom:2px solid #a9cfc8;font-weight:800;letter-spacing:.02em;padding:0 2px;
-  }
   .q__sent .qnum{
     font-size:10px;font-weight:800;color:#fff;background:#9fbcb7;border-radius:5px;
     padding:1px 5px;margin-right:5px;vertical-align:1.5px;
@@ -251,6 +279,7 @@
     display:flex;align-items:center;gap:9px;text-align:left;
     padding:9px 11px;border-radius:11px;border:1px solid #e4eeec;background:#fbfdfc;
     font-size:12.5px;font-weight:600;color:#2a3d3a;transition:all .16s var(--ease);
+    line-height:1.45;
   }
   .opt i{
     flex:none;font-style:normal;width:19px;height:19px;border-radius:6px;background:#e8f1ef;
@@ -311,20 +340,20 @@
 
   <!-- ══ 헤더 ══ -->
   <header class="hero">
-    <p class="hero__eyebrow">BIZ ENGLISH · DAILY</p>
+    <p class="hero__eyebrow">BIZ ENGLISH · SITUATIONS &amp; ROLE-PLAY</p>
     <div class="hero__row">
       <div>
-        <h1 class="hero__title">💼 비즈니스 영어 공부장 · 민주님</h1>
-        <p class="hero__sub">일정 조율 · 정중한 요청 · 후속 연락 — 매일 쓰는 실무 표현</p>
+        <h1 class="hero__title">💼 비즈니스 영어 상황·회화 · 민주님</h1>
+        <p class="hero__sub">상황별 핵심 문장 · 오피스 상황극(Role-play) · 실전 대응 퀴즈</p>
       </div>
       <div class="badge" aria-label="비즈니스 영어">
         <b>BIZ</b><i>ENGLISH</i>
       </div>
     </div>
     <div class="hero__chips">
-      <span class="hchip">📅 <b id="heroSets">1</b>세트</span>
-      <span class="hchip">🔤 <b id="heroWords">6</b>표현</span>
-      <span class="hchip">❓ <b id="heroQuiz">4</b>문제</span>
+      <span class="hchip">📅 <b id="heroSets">1</b>상황</span>
+      <span class="hchip">💬 <b id="heroSent">6</b>문장</span>
+      <span class="hchip">🎭 <b id="heroRp">1</b>상황극</span>
     </div>
   </header>
 
@@ -333,26 +362,27 @@
     <!-- ══ 요약 바 ══ -->
     <section class="stats" aria-label="학습 현황">
       <div class="stat">
-        <span class="stat__k">📚 총 표현</span>
-        <span class="stat__v" id="statTotal">0<small>개</small></span>
+        <span class="stat__k">💬 연습한 문장</span>
+        <span class="stat__v" id="statSent">0<small>/ 0</small></span>
+        <span class="bar" aria-hidden="true"><i id="barSent"></i></span>
       </div>
       <div class="stat">
-        <span class="stat__k">✅ 암기 완료</span>
-        <span class="stat__v" id="statDone">0<small>/ 0</small></span>
-        <span class="bar" aria-hidden="true"><i id="barMemo"></i></span>
+        <span class="stat__k">🎭 상황극 확인</span>
+        <span class="stat__v" id="statRp">0<small>/ 0</small></span>
+        <span class="bar" aria-hidden="true"><i id="barRp"></i></span>
       </div>
       <div class="stat stat--wide">
-        <span class="stat__k">❓ 오늘의 문제</span>
+        <span class="stat__k">❓ 실전 대응 퀴즈</span>
         <span class="stat__v" id="statQuiz">0<small>/ 0</small><em id="statQuizRate">정답률 0%</em></span>
         <span class="bar bar--quiz" aria-hidden="true"><i id="barQuiz"></i></span>
       </div>
     </section>
 
     <!-- ══ 필터 ══ -->
-    <nav class="filters" id="filters" role="tablist" aria-label="표현 필터">
+    <nav class="filters" id="filters" role="tablist" aria-label="문장 연습 필터">
       <button class="fchip is-active" role="tab" aria-selected="true" data-filter="all">전체 <b data-n="all">0</b></button>
-      <button class="fchip" role="tab" aria-selected="false" data-filter="todo">미암기 <b data-n="todo">0</b></button>
-      <button class="fchip" role="tab" aria-selected="false" data-filter="done">암기 <b data-n="done">0</b></button>
+      <button class="fchip" role="tab" aria-selected="false" data-filter="todo">연습 전 <b data-n="todo">0</b></button>
+      <button class="fchip" role="tab" aria-selected="false" data-filter="done">연습 완료 <b data-n="done">0</b></button>
     </nav>
 
     <!-- ══ Day 세트 목록 (최신 Day가 맨 위) ══ -->
@@ -360,8 +390,8 @@
 
     <div class="foot">
       <b id="footDate">2026-12-31 (목)</b> 기준 · 이 공부장은 브라우저에 학습 기록이 저장됩니다.<br>
-      🔊는 미국식(en-US)·영국식(en-GB) 음성으로 읽어요. 음성이 없으면 <b>사전 ↗</b>에서 들어 보세요.<br>
-      암기 체크와 문제 풀이는 <b>이 브라우저에만</b> 저장되고 다른 기기와 동기화되지 않아요.
+      🔊는 미국식(en-US)·영국식(en-GB) 음성으로 읽어요. 음성이 없으면 작은 버튼은 잠시 꺼 둘 수 있어요.<br>
+      연습 체크와 퀴즈 풀이는 <b>이 브라우저에만</b> 저장되고 다른 기기와 동기화되지 않아요.
       <div class="foot__links">
         <button type="button" id="resetAll">기록 초기화</button>
         <a href="./index.html">🏠 처음으로</a>
@@ -380,161 +410,192 @@
        {
          day: 2,                                   // Day 번호
          date: "2027-01-01",                       // YYYY-MM-DD (요일 자동 계산)
-         topic: "주제",                              // 주제
-         subtopic: "세부 주제",                      // 선택
-         points: [                                 // 오늘의 핵심 포인트 1~2개
-           { t: "제목", b: "설명 (HTML <b> 사용 가능)" }
+         topic: "상황 주제",                         // 주제
+         subtopic: "세부 상황",                      // 선택
+         points: [                                 // 실전 팁 2개 (HTML <b> 사용 가능)
+           { t: "① 제목", b: "설명" }
          ],
-         words: [                                  // 표현 6개
-           { word: "word", ipa: "/wɜːd/", pos: "구동사",
-             mean: "한국어 뜻",
-             ex: { en: "Example sentence.", ko: "예문 해석." },
-             colls: [{ en: "collocation", ko: "뜻" }],
-             note: "실무 포인트 설명" }
+         sentences: [                              // 상황별 핵심 문장 6개
+           { en: "Complete English sentence.",
+             ko: "한국어 뜻.",
+             tone: "정중·이메일",                    // 톤 배지
+             when: "언제 쓰는지",
+             alt: "조금 더 격식/캐주얼한 대안 1줄" }
          ],
-         quiz: [                                   // 실전 문제 4개
-           { q: "문장 ------- 문장.", opts: ["A보기","B보기","C보기","D보기"],
-             ans: 1,                                // 정답 index (0=A, 1=B, 2=C, 3=D)
+         roleplay: {                               // 실전 상황극 (대화문)
+           title: "상황극 제목",
+           setting: "누가 · 언제 · 어떤 상황인지",
+           lines: [ { who: "Minju", role: "기획팀 · 나", en: "Line.", ko: "해석." } ]
+         },
+         quiz: [                                   // 실전 대응 퀴즈 4문항 (4지선다)
+           { q: "상황 질문?", opts: ["A","B","C","D"],
+             ans: 2,                                // 정답 index (0=A, 1=B, 2=C, 3=D)
              exp: "한국어 해설 (HTML <b> 사용 가능)" }
          ]
        }
 
      · 배열 순서 = 화면 순서입니다. (날짜 내림차순으로 자동 정렬도 됩니다)
-     · 저장 키: 암기 "biz-en-memo-v1", 문제 "biz-en-quiz-v1" (localStorage)
+     · 저장 키: 문장 연습 체크 "biz-en-sent-v2", 실전 퀴즈 "biz-en-quiz-v2" (localStorage)
      ══════════════════════════════════════════════════════════════════════ -->
 <script>
 window.SETS = [
   {
     day: 1,
     date: "2026-12-31",
-    topic: "이메일·회의 첫걸음: 일정 조율과 정중한 요청",
-    subtopic: "완곡 요청(Would it be possible / Could you) · 후속 연락(circle back / follow up)",
+    topic: "회의 일정 조율과 정중한 변경 요청",
+    subtopic: "시간이 겹칠 때 · 미뤄야 할 때 · 바로 대안 제시하기",
     points: [
       {
-        t: "① 직설보다 완곡한 요청 패턴",
-        b: "비즈니스 이메일에서는 <b>Please do X</b>보다 <b>Would you mind ~ing?</b>, <b>Would it be possible to ~?</b>, <b>Could you please ~ by Friday?</b>처럼 상대에게 선택권과 여유를 주는 표현이 훨씬 프로페셔널하게 들립니다. 마감 기한(<b>by EOD</b>, <b>by Friday</b>)을 함께 적으면 회신율이 올라갑니다."
+        t: "① 사과 → 이유(짧게) → 대안 시간 순서",
+        b: "일정을 바꿀 때는 길게 변명하기보다 <b>Sorry for the short notice</b> → <b>something urgent came up</b> → <b>Would Thursday at 2 PM work instead?</b>처럼 상대가 바로 결정할 수 있게 <b>대안 시간 1~2개</b>를 같이 제시하는 게 핵심입니다."
       },
       {
-        t: "② 부드러운 재확인(Follow-up)의 공식",
-        b: "답장이 없을 때 직설적으로 묻기보다 <b>I'm following up on...</b>, <b>Just circling back on...</b>으로 가볍게 리마인드하고, <b>Let me know what works best for you.</b>로 상대가 편하게 답하도록 닫아 줍니다."
+        t: "② 거절·변경도 공을 상대에게 넘기는 말투",
+        b: "<b>I can't make it</b>처럼 딱딱하게 끊기보다 <b>I'm afraid I have a conflict at that time</b>으로 부드럽게 말하고, <b>Please let me know what works best for you</b>로 닫아 줍니다."
       }
     ],
-    words: [
+    sentences: [
       {
-        word: "circle back",
-        ipa: "/ˈsɜːrkl bæk/",
-        pos: "구동사",
-        mean: "다시 논의하다, 추후 재확인하다",
-        ex: {
-          en: "Let's circle back on the budget once we get the final figures.",
-          ko: "최종 수치가 나오면 예산 건은 다시 논의하죠."
-        },
-        colls: [
-          { en: "circle back with ~", ko: "~에게 다시 연락하다" },
-          { en: "circle back to this", ko: "이 안건으로 다시 돌아오다" }
-        ],
-        note: "회의 중 결론이 나지 않은 주제를 매끄럽게 미룰 때 자주 쓰이는 자연스러운 표현."
+        en: "I'm afraid I have a conflict with our 2 PM call. Would it be possible to move it to 4 PM?",
+        ko: "죄송하지만 오후 2시 통화와 일정이 겹칩니다. 오후 4시로 옮길 수 있을까요?",
+        tone: "정중·이메일",
+        when: "기존 회의 시간에 다른 급한 일정이 생겨 변경을 요청할 때",
+        alt: "Something came up at 2 PM—could we bump our call to 4? (동료·슬랙)"
       },
       {
-        word: "touch base",
-        ipa: "/tʌtʃ beɪs/",
-        pos: "구동사",
-        mean: "간단히 연락하다, 진행 상황을 맞추다",
-        ex: {
-          en: "I just wanted to touch base before tomorrow's client call.",
-          ko: "내일 고객사 통화 전에 간단히 상황 맞추려고 연락드렸어요."
-        },
-        colls: [
-          { en: "touch base with ~", ko: "~와 간단히 공유하다" },
-          { en: "touch base later this week", ko: "이번 주 후반에 다시 연락하다" }
-        ],
-        note: "격식 이메일보다 동료나 익숙한 파트너와의 짧은 체크인에 잘 어울립니다."
+        en: "Sorry for the short notice, but could we push our meeting back by 30 minutes?",
+        ko: "갑자기 말씀드려 죄송하지만, 회의를 30분만 미룰 수 있을까요?",
+        tone: "정중·메신저",
+        when: "당일이나 직전에 조금만 늦춰야 할 때",
+        alt: "Running about 30 minutes behind—okay to start at 2:30 instead?"
       },
       {
-        word: "pencil in",
-        ipa: "/ˈpensl ɪn/",
-        pos: "구동사",
-        mean: "임시로 일정을 잡아 두다",
-        ex: {
-          en: "Shall I pencil you in for Tuesday at 2 PM?",
-          ko: "화요일 오후 2시로 일단 가예약해 둘까요?"
-        },
-        colls: [
-          { en: "pencil in a meeting", ko: "회의를 임시로 잡다" },
-          { en: "pencil someone in", ko: "~의 일정을 가예약하다" }
-        ],
-        note: "확정 전 우선 캘린더에 표시해 둘 때 쓰며, 확정일 때는 lock in이나 confirm을 씁니다."
+        en: "Would Tuesday at 10 AM or Wednesday afternoon work better for you?",
+        ko: "화요일 오전 10시와 수요일 오후 중 언제가 더 편하신가요?",
+        tone: "표준·이메일",
+        when: "일정을 처음 잡거나 다시 잡을 때 구체적 선택지 2개 주기",
+        alt: "I'm open Tue morning or Wed afternoon—which works best?"
       },
       {
-        word: "loop in",
-        ipa: "/luːp ɪn/",
-        pos: "구동사",
-        mean: "(이메일·대화·업무에) 참조로 넣다, 공유하다",
-        ex: {
-          en: "I'll loop Sarah in so she has visibility on the timeline.",
-          ko: "사라 님도 일정을 볼 수 있게 참조에 넣겠습니다."
-        },
-        colls: [
-          { en: "loop someone in on ~", ko: "~건에 누군가를 포함시키다" },
-          { en: "keep someone in the loop", ko: "~에게 계속 상황을 공유하다" }
-        ],
-        note: "이메일에서 CC를 추가할 때 'I'm looping in [이름] for visibility.' 패턴이 실무에서 매우 유용합니다."
+        en: "If neither of those works, please feel free to suggest another time that suits your schedule.",
+        ko: "두 시간 다 어려우시면 편하신 다른 시간을 말씀해 주세요.",
+        tone: "정중·협업",
+        when: "제시한 대안이 상대에게 안 맞을 수 있을 때 유연함 보여주기",
+        alt: "Happy to work around your calendar if those don't fit."
       },
       {
-        word: "push back",
-        ipa: "/pʊʃ bæk/",
-        pos: "구동사",
-        mean: "(일정·마감을) 뒤로 미루다, 연기하다",
-        ex: {
-          en: "Could we push back the kickoff meeting by 30 minutes?",
-          ko: "킥오프 회의를 30분만 뒤로 미룰 수 있을까요?"
-        },
-        colls: [
-          { en: "push back a deadline", ko: "마감을 연기하다" },
-          { en: "push back by a day", ko: "하루 미루다" }
-        ],
-        note: "제안에 반대하다(push back on a proposal)는 뜻도 있으니 뒤에 오는 명사로 구분하세요."
+        en: "Thanks for being so flexible! I'll send out an updated calendar invite shortly.",
+        ko: "흔쾌히 조율해 주셔서 감사합니다! 곧 변경된 캘린더 초대장을 보내드릴게요.",
+        tone: "따뜻·마무리",
+        when: "일정 변경이 확정된 직후 감사 인사와 마무리",
+        alt: "Appreciate you accommodating the change—sending the new invite now."
       },
       {
-        word: "action item",
-        ipa: "/ˈækʃn ˈaɪtəm/",
-        pos: "명사구",
-        mean: "(회의 후) 실행 과제, 후속 조치 항목",
-        ex: {
-          en: "Here is a quick recap of today's action items and owners.",
-          ko: "오늘 회의의 실행 과제와 담당자를 간단히 정리했습니다."
-        },
-        colls: [
-          { en: "assign action items", ko: "실행 과제를 배정하다" },
-          { en: "follow up on action items", ko: "후속 과제를 점검하다" }
-        ],
-        note: "회의록 마무리 문단에서 Action Items / Next Steps 소제목과 함께 쓰는 필수 표현."
+        en: "Just circling back on Thursday's meeting—does 3 PM still work on your end?",
+        ko: "목요일 회의 건으로 다시 확인드립니다. 그쪽에서도 오후 3시 괜찮으실까요?",
+        tone: "부드러운 확인",
+        when: "답장이 없거나 회의 전날 최종 확정할 때",
+        alt: "Quick check—are we still good for 3 PM on Thursday?"
       }
     ],
+    roleplay: {
+      title: "급한 고객사 이슈로 주간 회의를 옮기는 상황",
+      setting: "화요일 오후 1시, 기획팀 민주(Minju)가 파트너사 담당자 알렉스(Alex)에게 2시 화상 회의를 변경 요청하는 상황",
+      lines: [
+        {
+          who: "Minju",
+          role: "기획팀 · 나",
+          en: "Hi Alex, sorry for the short notice, but something urgent came up with a client launch at 2 PM.",
+          ko: "안녕하세요 알렉스, 갑자기 말씀드려 죄송하지만 오후 2시에 고객사 런칭 관련 급한 건이 생겼어요."
+        },
+        {
+          who: "Alex",
+          role: "파트너사",
+          en: "No worries at all, Minju. Should we push it back later today or move it to tomorrow?",
+          ko: "괜찮아요, 민주 님. 오늘 오후 늦게로 미룰까요, 아니면 내일로 옮길까요?"
+        },
+        {
+          who: "Minju",
+          role: "기획팀 · 나",
+          en: "I'd love to keep the momentum going. Would 4 PM today or 10 AM tomorrow work better for you?",
+          ko: "진행 흐름을 이어가고 싶어서요. 오늘 오후 4시랑 내일 오전 10시 중 언제가 더 편하신가요?"
+        },
+        {
+          who: "Alex",
+          role: "파트너사",
+          en: "I'm actually booked at 4 today, so tomorrow at 10 AM works much better on my end.",
+          ko: "오늘 4시는 이미 일정이 있어서, 내일 오전 10시가 훨씬 좋겠네요."
+        },
+        {
+          who: "Minju",
+          role: "기획팀 · 나",
+          en: "Tomorrow at 10 AM it is. Should I loop in Sarah as well so she can review the timeline?",
+          ko: "그럼 내일 오전 10시로 할게요. 일정 검토하실 수 있게 사라 님도 같이 초대할까요?"
+        },
+        {
+          who: "Alex",
+          role: "파트너사",
+          en: "Yes, please! That would be really helpful. I'll share the latest draft ahead of the call.",
+          ko: "네, 부탁드려요! 큰 도움이 될 것 같아요. 회의 전에 최신 초안을 먼저 공유하겠습니다."
+        },
+        {
+          who: "Minju",
+          role: "기획팀 · 나",
+          en: "Thanks for being so flexible! I'll send out an updated calendar invite shortly.",
+          ko: "흔쾌히 조율해 주셔서 감사합니다! 곧 변경된 캘린더 초대장을 보내드릴게요."
+        },
+        {
+          who: "Alex",
+          role: "파트너사",
+          en: "Sounds great—talk to you tomorrow morning!",
+          ko: "좋아요, 내일 오전에 봬요!"
+        }
+      ]
+    },
     quiz: [
       {
-        q: "I'm ------- in our design lead on this thread so she can review the mockups.",
-        opts: ["touching", "pushing", "looping", "penciling"],
+        q: "오후 2시 회의와 다른 일정이 겹쳐서 변경을 요청해야 합니다. 가장 프로페셔널한 첫 마디는?",
+        opts: [
+          "I can't do 2 PM today. Let's change it.",
+          "Why did you book 2 PM? I'm busy.",
+          "I'm afraid I have a conflict at 2 PM. Would it be possible to move it to 4 PM?",
+          "You have to move the meeting because I have work."
+        ],
         ans: 2,
-        exp: "이메일 스레드에 사람을 포함시켜 상황을 공유할 때는 <b>loop someone in</b>을 씁니다."
+        exp: "<b>I'm afraid I have a conflict</b>로 부드럽게 사정을 알리고, <b>Would it be possible to ~?</b>와 함께 대안 시간(4 PM)을 바로 제시하는 것이 가장 깔끔합니다."
       },
       {
-        q: "Since the keynote speaker is still traveling, let's ------- the Q&A session to next Monday.",
-        opts: ["push back", "circle back", "touch base", "keep up"],
+        q: "상대가 일정 변경을 흔쾌히 수락했습니다. 캘린더를 다시 보내기 전 가장 자연스러운 답변은?",
+        opts: [
+          "Thanks for being so flexible! I'll send out an updated invite shortly.",
+          "Thank you. I will not forget next time.",
+          "Okay, good. See you then.",
+          "Sorry again, I feel really bad about this."
+        ],
         ans: 0,
-        exp: "회의·세션·마감을 뒤로 미루고 연기할 때는 <b>push back</b>이 자연스럽습니다."
+        exp: "지나친 사과를 반복하기보다 <b>Thanks for being so flexible!</b>로 감사하고 다음 행동(updated invite)을 바로 안내하는 것이 신뢰감을 줍니다."
       },
       {
-        q: "Thanks for joining today! I'll email the meeting summary and ------- by 5 PM.",
-        opts: ["touch bases", "pencil ins", "loop ins", "action items"],
+        q: "제안한 두 가지 시간이 상대에게 다 안 맞을 수 있을 때, 공을 부드럽게 넘기는 문장은?",
+        opts: [
+          "Pick one of these two.",
+          "When are you free? Tell me quickly.",
+          "I don't have any other times.",
+          "If neither of those works, please feel free to suggest another time."
+        ],
         ans: 3,
-        exp: "회의 요약과 함께 담당자가 수행할 후속 실행 과제를 뜻하는 표현은 <b>action items</b>입니다."
+        exp: "<b>If neither of those works</b>로 배려하면서 상대가 편한 시간을 제안할 수 있게 열어 두는 실무 단골 문장입니다."
       },
       {
-        q: "We don't have final approval yet, so I'll ------- a tentative review call for Thursday.",
-        opts: ["circle back", "pencil in", "loop in", "follow up"],
+        q: "회의 전날, 상대에게 아직 확답이 없어 부드럽게 최종 확인할 때 가장 알맞은 표현은?",
+        opts: [
+          "Why didn't you answer my email about tomorrow?",
+          "Just circling back on tomorrow's meeting—does 3 PM still work on your end?",
+          "Are you coming or not?",
+          "Please hurry and confirm the time now."
+        ],
         ans: 1,
-        exp: "최종 확정 전(tentative)에 임시로 일정을 잡아 둘 때는 <b>pencil in</b>을 사용합니다."
+        exp: "재촉하는 뉘앙스 없이 <b>Just circling back on ~</b>과 <b>does 3 PM still work on your end?</b>로 가볍게 확인하는 표현이 가장 자연스럽습니다."
       }
     ]
   }
@@ -545,19 +606,21 @@ window.SETS = [
 (function () {
   "use strict";
 
-  var MEMO_KEY = "biz-en-memo-v1";
-  var QUIZ_KEY = "biz-en-quiz-v1";
+  var SENT_KEY = "biz-en-sent-v2";
+  var QUIZ_KEY = "biz-en-quiz-v2";
 
   var setsEl   = document.getElementById("sets");
   var toastEl  = document.getElementById("toast");
   var state    = { filter: "all" };
-  var memo     = {};
+  var sentState = {};   // 문장 연습 체크 + 상황극 확인 체크
   var quizState = {};
+  var rpUI      = {};   // 날짜별 UI 상태 { hideKo, playing }
+  var rpToken   = 0;
 
-  try { memo = JSON.parse(localStorage.getItem(MEMO_KEY) || "{}") || {}; } catch (e) { memo = {}; }
+  try { sentState = JSON.parse(localStorage.getItem(SENT_KEY) || "{}") || {}; } catch (e) { sentState = {}; }
   try { quizState = JSON.parse(localStorage.getItem(QUIZ_KEY) || "{}") || {}; } catch (e) { quizState = {}; }
 
-  function persistMemo() { try { localStorage.setItem(MEMO_KEY, JSON.stringify(memo)); } catch (e) {} }
+  function persistSent() { try { localStorage.setItem(SENT_KEY, JSON.stringify(sentState)); } catch (e) {} }
   function persistQuiz() { try { localStorage.setItem(QUIZ_KEY, JSON.stringify(quizState)); } catch (e) {} }
 
   /* ── 날짜 유틸 ───────────────────────── */
@@ -593,73 +656,95 @@ window.SETS = [
     });
   }
 
-  function memoKey(set, w) { return (set.day || set.date || "day") + "::" + w.word; }
-  function quizKey(set, i) { return (set.day || set.date || "day") + "-" + (i + 1); }
+  function dayId(set) { return String(set.day || set.date || "day"); }
+  function sentKey(set, i) { return dayId(set) + "::s" + (i + 1); }
+  function rpKey(set) { return dayId(set) + "::rp"; }
+  function quizKey(set, i) { return dayId(set) + "-" + (i + 1); }
 
-  function allWords() {
-    var out = [];
-    sortedSets().forEach(function (set) {
-      (set.words || []).forEach(function (w, i) { out.push({ set: set, w: w, i: i }); });
-    });
-    return out;
+  function findSet(id) {
+    var list = sortedSets();
+    for (var i = 0; i < list.length; i++) if (dayId(list[i]) === String(id)) return list[i];
+    return null;
   }
 
-  function dictUrl(word) {
-    return "https://dictionary.cambridge.org/dictionary/english/" + encodeURIComponent(String(word || "").toLowerCase());
+  function getRpUI(set) {
+    var id = dayId(set);
+    if (!rpUI[id]) rpUI[id] = { hideKo: false, playing: false };
+    return rpUI[id];
   }
 
-  /* ── 표현 카드 ───────────────────────── */
-  function wordHTML(set, w, idx) {
-    var key = memoKey(set, w);
-    var done = !!memo[key];
+  /* ── 핵심 문장 카드 ──────────────────── */
+  function sentHTML(set, s, idx) {
+    var key = sentKey(set, idx);
+    var done = !!sentState[key];
     var h = [];
 
-    h.push('<article class="word' + (done ? " is-memo" : "") + '" data-word="' + esc(key) + '">');
-    h.push('  <div class="word__head">');
-    h.push('    <span class="word__no" aria-hidden="true">' + (idx + 1) + "</span>");
-    h.push('    <div class="word__body">');
-    h.push('      <div class="word__t"><h3>' + esc(w.word) + "</h3>");
-    if (w.pos) h.push('        <span class="word__pos">' + esc(w.pos) + "</span>");
-    h.push("      </div>");
-    if (w.ipa) h.push('      <div class="word__ipa">' + esc(w.ipa) + "</div>");
-    if (w.mean) h.push('      <p class="word__mean">' + esc(w.mean) + "</p>");
-    h.push("    </div>");
-    h.push('    <button class="memo" type="button" data-memo="' + esc(key) + '" aria-pressed="' + (done ? "true" : "false") + '" aria-label="' + esc(w.word) + ' 암기 완료 표시"></button>');
+    h.push('<article class="sent' + (done ? " is-done" : "") + '" data-sent="' + esc(key) + '">');
+    h.push('  <div class="sent__top">');
+    h.push('    <span class="sent__no" aria-hidden="true">' + (idx + 1) + "</span>");
+    if (s.tone) h.push('    <span class="tone">' + esc(s.tone) + "</span>");
     h.push("  </div>");
-
-    h.push('  <div class="pron">');
-    h.push('    <button class="pbtn" type="button" data-say="' + esc(w.word) + '" data-lang="en-US">🇺🇸 미국식</button>');
-    h.push('    <button class="pbtn" type="button" data-say="' + esc(w.word) + '" data-lang="en-GB">🇬🇧 영국식</button>');
-    h.push('    <a class="pbtn pbtn--link" href="' + esc(dictUrl(w.word)) + '" target="_blank" rel="noopener noreferrer">📖 사전 ↗</a>');
+    h.push('  <p class="sent__en" lang="en">' + esc(s.en) + "</p>");
+    if (s.ko) h.push('  <p class="sent__ko">' + esc(s.ko) + "</p>");
+    if (s.when) h.push('  <p class="sent__when"><b>이럴 때</b>' + esc(s.when) + "</p>");
+    if (s.alt) h.push('  <p class="sent__alt"><b>바꿔 말하기</b>' + esc(s.alt) + "</p>");
+    h.push('  <div class="sent__acts">');
+    h.push('    <button class="pbtn" type="button" data-say="' + esc(s.en) + '" data-lang="en-US">🇺🇸 미국식</button>');
+    h.push('    <button class="pbtn" type="button" data-say="' + esc(s.en) + '" data-lang="en-GB">🇬🇧 영국식</button>');
+    h.push('    <button class="scheck" type="button" data-sent-check="' + esc(key) + '" aria-pressed="' + (done ? "true" : "false") + '" aria-label="문장 연습 완료 체크">' + (done ? "✓ 연습 완료" : "○ 연습 체크") + "</button>");
+    h.push('    <button class="pbtn pbtn--copy" type="button" data-copy="' + esc(s.en) + '" aria-label="문장 복사">📋 복사</button>');
     h.push("  </div>");
-
-    if (w.ex && w.ex.en) {
-      h.push('  <div class="ex">');
-      h.push('    <div class="ex__en">');
-      h.push('      <button class="ex__spk" type="button" data-say="' + esc(w.ex.en) + '" data-lang="en-US" aria-label="예문 읽어 주기">🔊</button>');
-      h.push("      <p>" + esc(w.ex.en) + "</p>");
-      h.push("    </div>");
-      if (w.ex.ko) h.push('    <p class="ex__ko">' + esc(w.ex.ko) + "</p>");
-      h.push("  </div>");
-    }
-
-    if ((w.colls || []).length) {
-      h.push('  <div class="colls">');
-      (w.colls || []).forEach(function (c) {
-        var en = typeof c === "string" ? c : c.en;
-        var ko = typeof c === "string" ? "" : (c.ko || "");
-        h.push('    <span class="coll">📌 <b>' + esc(en) + "</b>" + (ko ? " " + esc(ko) : "") + "</span>");
-      });
-      h.push("  </div>");
-    }
-
-    if (w.note) h.push('  <p class="note"><b>실무</b>' + esc(w.note) + "</p>");
-
     h.push("</article>");
     return h.join("\n");
   }
 
-  /* ── 문제 카드 ───────────────────────── */
+  /* ── 실전 상황극 ─────────────────────── */
+  function roleplayHTML(set) {
+    var rp = set.roleplay;
+    if (!rp) return "";
+    var id = dayId(set);
+    var ui = getRpUI(set);
+    var done = !!sentState[rpKey(set)];
+    var lines = rp.lines || [];
+    var h = [];
+
+    h.push('<section class="rp' + (ui.hideKo ? " rp-hide-ko" : "") + '" data-rp="' + esc(id) + '">');
+    h.push('  <div class="rp__head"><h3>🎭 실전 상황극</h3><em>Role-Play · ' + lines.length + "컷</em></div>");
+    if (rp.title) h.push('  <p class="rp__title">' + esc(rp.title) + "</p>");
+    if (rp.setting) h.push('  <p class="rp__setting">' + esc(rp.setting) + "</p>");
+    h.push('  <div class="rp__tools">');
+    if (ui.playing) {
+      h.push('    <button class="pbtn is-speaking" type="button" data-rp-stop="' + esc(id) + '">■ 전체 듣기 중지</button>');
+    } else {
+      h.push('    <button class="pbtn" type="button" data-rp-play="' + esc(id) + '">▶ 전체 대화 듣기</button>');
+    }
+    h.push('    <button class="pbtn" type="button" data-rp-ko="' + esc(id) + '" aria-pressed="' + (ui.hideKo ? "true" : "false") + '">' + (ui.hideKo ? "👀 해석 보기" : "🙈 해석 가리기") + "</button>");
+    h.push('    <button class="scheck" type="button" data-rp-check="' + esc(rpKey(set)) + '" aria-pressed="' + (done ? "true" : "false") + '">' + (done ? "✓ 연습 완료" : "○ 상황극 체크") + "</button>");
+    h.push("  </div>");
+    h.push('  <div class="rp__lines">');
+    lines.forEach(function (ln, i) {
+      var role = String(ln.role || "");
+      var isMe = role.indexOf("나") >= 0 || String(ln.who || "").toLowerCase() === "minju";
+      var side = isMe ? "me" : "them";
+      h.push('    <div class="bubble bubble--' + side + '" data-line="' + i + '">');
+      h.push('      <p class="bubble__who"><b>' + esc(ln.who || "") + "</b>" + (role ? " · " + esc(role) : "") + "</p>");
+      h.push('      <div class="bubble__box">');
+      h.push('        <p class="bubble__en" lang="en">' + esc(ln.en || "") + "</p>");
+      if (ln.ko) h.push('        <p class="bubble__ko">' + esc(ln.ko) + "</p>");
+      h.push("      </div>");
+      h.push('      <div class="bubble__acts">');
+      h.push('        <button class="minisay" type="button" data-say="' + esc(ln.en || "") + '" data-lang="en-US" aria-label="이 대사 미국식으로 듣기">🇺🇸 듣기</button>');
+      h.push('        <button class="minisay" type="button" data-say="' + esc(ln.en || "") + '" data-lang="en-GB" aria-label="이 대사 영국식으로 듣기">🇬🇧</button>');
+      h.push("      </div>");
+      h.push("    </div>");
+    });
+    h.push("  </div>");
+    h.push('  <p class="rp__hint">💡 해석을 가린 채 전체 듣기 → 따라 말하기(쉐도잉) 순서로 연습해 보세요.</p>');
+    h.push("</section>");
+    return h.join("\n");
+  }
+
+  /* ── 실전 대응 퀴즈 카드 ─────────────── */
   function quizHTML(set, q, idx) {
     var key = quizKey(set, idx);
     var picked = quizState[key];
@@ -670,8 +755,7 @@ window.SETS = [
 
     h.push('<article class="q' + (answered ? " is-answered" : "") + '" data-q="' + esc(key) + '" data-ans="' + q.ans + '">');
     h.push('  <p class="q__no">Q' + (idx + 1) + "</p>");
-    var sent = String(q.q || "").replace(/-{3,}/g, '<span class="blank">-------</span>');
-    h.push('  <p class="q__sent"><span class="qnum">' + (idx + 1) + "</span>" + sent + "</p>");
+    h.push('  <p class="q__sent"><span class="qnum">' + (idx + 1) + "</span>" + esc(q.q || "") + "</p>");
     h.push('  <div class="opts" role="group" aria-label="Q' + (idx + 1) + ' 보기">');
     (q.opts || []).forEach(function (opt, i) {
       var cls = "opt";
@@ -696,25 +780,27 @@ window.SETS = [
 
   /* ── Day 블록 ────────────────────────── */
   function dayHTML(set) {
-    var words = set.words || [];
-    var visible = words.map(function (w, i) { return { w: w, i: i }; }).filter(function (it) {
-      var done = !!memo[memoKey(set, it.w)];
-      if (state.filter === "todo") return !done;
-      if (state.filter === "done") return done;
-      return true;
+    var sents = set.sentences || [];
+    var visible = [];
+    sents.forEach(function (s, i) {
+      var done = !!sentState[sentKey(set, i)];
+      if (state.filter === "todo" && done) return;
+      if (state.filter === "done" && !done) return;
+      visible.push({ s: s, i: i });
     });
     if (!visible.length) return "";
 
-    var doneCount = words.filter(function (w) { return !!memo[memoKey(set, w)]; }).length;
-    var allDone = words.length > 0 && doneCount === words.length;
+    var doneCount = 0;
+    sents.forEach(function (s, i) { if (sentState[sentKey(set, i)]) doneCount++; });
+    var allDone = sents.length > 0 && doneCount === sents.length;
     var h = [];
 
-    h.push('<section class="day" data-day="' + esc(set.day || set.date) + '">');
+    h.push('<section class="day" data-day="' + esc(dayId(set)) + '">');
     h.push('  <div class="day__head">');
     h.push('    <div class="day__top">');
     h.push('      <span class="day__no">Day ' + esc(set.day || 1) + "</span>");
     h.push('      <span class="day__date">' + esc(fmtDate(set.date)) + "</span>");
-    h.push('      <span class="day__prog' + (allDone ? " is-done" : "") + '">' + (allDone ? "다 외웠어요 ✨" : doneCount + "/" + words.length) + "</span>");
+    h.push('      <span class="day__prog' + (allDone ? " is-done" : "") + '">' + (allDone ? "다 연습했어요 ✨" : doneCount + "/" + sents.length) + "</span>");
     h.push("    </div>");
     h.push('    <h2 class="day__topic">' + esc(set.topic || "") +
       (set.subtopic ? ' <span>(' + esc(set.subtopic) + ")</span>" : "") + "</h2>");
@@ -728,16 +814,21 @@ window.SETS = [
       h.push("  </div>");
     }
 
-    h.push('  <div class="words">');
-    visible.forEach(function (it) { h.push(wordHTML(set, it.w, it.i)); });
+    h.push('  <div class="sec__head"><h3>💬 상황별 핵심 문장</h3><em>' + sents.length + '문장</em><span class="sec__hint">눌러서 발음 · 복사</span></div>');
+    h.push('  <div class="sents">');
+    visible.forEach(function (it) { h.push(sentHTML(set, it.s, it.i)); });
     h.push("  </div>");
 
-    if ((set.quiz || []).length && state.filter === "all") {
-      h.push('  <section class="quiz">');
-      h.push('    <div class="quiz__head"><h3>오늘의 실전 문제</h3><em>실무 표현 퀴즈</em>');
-      h.push('      <span class="quiz__score" data-score="' + esc(set.day || set.date) + '"></span></div>');
-      (set.quiz || []).forEach(function (q, i) { h.push(quizHTML(set, q, i)); });
-      h.push("  </section>");
+    if (state.filter === "all") {
+      h.push(roleplayHTML(set));
+
+      if ((set.quiz || []).length) {
+        h.push('  <section class="quiz">');
+        h.push('    <div class="quiz__head"><h3>이 상황에서 어떻게 말할까?</h3><em>실전 대응 퀴즈</em>');
+        h.push('      <span class="quiz__score" data-score="' + esc(dayId(set)) + '"></span></div>');
+        (set.quiz || []).forEach(function (q, i) { h.push(quizHTML(set, q, i)); });
+        h.push("  </section>");
+      }
     }
 
     h.push("</section>");
@@ -746,22 +837,32 @@ window.SETS = [
 
   function emptyHTML() {
     if (state.filter === "todo") {
-      return '<div class="empty"><span>🎉</span><b>지금은 다 외웠어요</b><p>새 Day가 올라오면 다시 채워져요.<br>내일 또 만나요.</p></div>';
+      return '<div class="empty"><span>🎉</span><b>지금은 다 연습했어요</b><p>새 Day가 올라오면 다시 채워져요.<br>내일 또 만나요.</p></div>';
     }
-    return '<div class="empty"><span>🗂️</span><b>아직 암기한 표현이 없어요</b><p>표현 카드 오른쪽 체크 버튼을 눌러<br>외운 표현을 표시해 보세요.</p></div>';
+    return '<div class="empty"><span>🗂️</span><b>아직 연습 완료한 문장이 없어요</b><p>문장 카드의 <b>○ 연습 체크</b> 버튼을 눌러<br>연습한 문장을 표시해 보세요.</p></div>';
   }
 
   /* ── 렌더 ────────────────────────────── */
   function render() {
-    var flat = allWords();
-    var total = flat.length;
-    var doneCount = flat.filter(function (x) { return !!memo[memoKey(x.set, x.w)]; }).length;
+    var list = sortedSets();
+    var totalSent = 0, doneSent = 0, totalRp = 0, doneRp = 0;
+    list.forEach(function (set) {
+      (set.sentences || []).forEach(function (s, i) {
+        totalSent++;
+        if (sentState[sentKey(set, i)]) doneSent++;
+      });
+      if (set.roleplay) {
+        totalRp++;
+        if (sentState[rpKey(set)]) doneRp++;
+      }
+    });
 
-    document.getElementById("statTotal").innerHTML = total + "<small>개</small>";
-    document.getElementById("statDone").innerHTML = doneCount + "<small>/ " + total + "</small>";
-    document.getElementById("barMemo").style.width = (total ? Math.round(doneCount / total * 100) : 0) + "%";
+    document.getElementById("statSent").innerHTML = doneSent + "<small>/ " + totalSent + "</small>";
+    document.getElementById("barSent").style.width = (totalSent ? Math.round(doneSent / totalSent * 100) : 0) + "%";
+    document.getElementById("statRp").innerHTML = doneRp + "<small>/ " + totalRp + "</small>";
+    document.getElementById("barRp").style.width = (totalRp ? Math.round(doneRp / totalRp * 100) : 0) + "%";
 
-    var todaySet = sortedSets()[0] || { quiz: [] };
+    var todaySet = list[0] || { quiz: [] };
     var tq = todaySet.quiz || [];
     var answered = 0, correct = 0;
     tq.forEach(function (q, i) {
@@ -772,23 +873,23 @@ window.SETS = [
     document.getElementById("statQuiz").innerHTML = answered + "<small>/ " + tq.length + '</small><em id="statQuizRate">정답률 ' + rate + "%</em>";
     document.getElementById("barQuiz").style.width = (tq.length ? Math.round(answered / tq.length * 100) : 0) + "%";
 
-    document.getElementById("heroSets").textContent = sortedSets().length;
-    document.getElementById("heroWords").textContent = total;
-    document.getElementById("heroQuiz").textContent = tq.length;
+    document.getElementById("heroSets").textContent = list.length;
+    document.getElementById("heroSent").textContent = totalSent;
+    document.getElementById("heroRp").textContent = totalRp;
 
-    var counts = { all: total, todo: total - doneCount, done: doneCount };
+    var counts = { all: totalSent, todo: totalSent - doneSent, done: doneSent };
     Object.keys(counts).forEach(function (k) {
       var b = document.querySelector('[data-n="' + k + '"]');
       if (b) b.textContent = counts[k];
     });
 
     var html = "";
-    sortedSets().forEach(function (set) { html += dayHTML(set); });
+    list.forEach(function (set) { html += dayHTML(set); });
     setsEl.innerHTML = html || emptyHTML();
 
-    // 문제 점수 라벨
+    // 퀴즈 점수 라벨
     Array.prototype.forEach.call(document.querySelectorAll("[data-score]"), function (el) {
-      var set = sortedSets().filter(function (s) { return String(s.day || s.date) === el.getAttribute("data-score"); })[0];
+      var set = findSet(el.getAttribute("data-score"));
       if (!set) return;
       var qs = set.quiz || [], a = 0, c = 0;
       qs.forEach(function (q, i) {
@@ -799,8 +900,46 @@ window.SETS = [
       el.textContent = a + "/" + qs.length + " 풀이 · 정답률 " + pct + "%";
     });
 
-    var latest = sortedSets()[0];
+    var latest = list[0];
     if (latest && latest.date) document.getElementById("footDate").textContent = fmtDate(latest.date);
+  }
+
+  /* ── 클립보드 복사 ───────────────────── */
+  function fallbackCopy(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-1000px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (e) { return false; }
+  }
+
+  function copySentence(text, btn) {
+    function ok() {
+      toast("복사됨 📋");
+      if (!btn) return;
+      var prev = btn.getAttribute("data-label") || btn.textContent;
+      btn.setAttribute("data-label", prev);
+      btn.textContent = "✓ 복사됨";
+      clearTimeout(btn._cpT);
+      btn._cpT = setTimeout(function () { if (btn.isConnected) btn.textContent = prev; }, 1600);
+    }
+    function fail() { toast("복사하지 못했어요. 길게 눌러 직접 복사해 주세요."); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, function () {
+        if (fallbackCopy(text)) ok(); else fail();
+      });
+    } else {
+      if (fallbackCopy(text)) ok(); else fail();
+    }
   }
 
   /* ── 필터 ────────────────────────────── */
@@ -814,44 +953,6 @@ window.SETS = [
       c.setAttribute("aria-selected", on ? "true" : "false");
     });
     render();
-  });
-
-  /* ── 암기 토글 ───────────────────────── */
-  setsEl.addEventListener("click", function (e) {
-    var btn = e.target.closest ? e.target.closest("[data-memo]") : null;
-    if (!btn) return;
-    var key = btn.getAttribute("data-memo");
-    if (memo[key]) delete memo[key]; else memo[key] = 1;
-    persistMemo();
-    render();
-    if (memo[key]) toast("암기 완료로 표시했어요 ✅");
-  });
-
-  /* ── 문제 풀이 ───────────────────────── */
-  setsEl.addEventListener("click", function (e) {
-    if (!e.target.closest) return;
-
-    var retry = e.target.closest("[data-retry]");
-    if (retry) {
-      delete quizState[retry.getAttribute("data-retry")];
-      persistQuiz();
-      render();
-      return;
-    }
-
-    var opt = e.target.closest(".opt");
-    if (!opt || opt.disabled) return;
-    var card = opt.closest(".q");
-    if (!card) return;
-    var key = card.getAttribute("data-q");
-    if (typeof quizState[key] === "number") return;
-    var ans = Number(card.getAttribute("data-ans"));
-    var pick = Number(opt.getAttribute("data-opt"));
-    quizState[key] = pick;
-    persistQuiz();
-    render();
-    if (pick === ans) toast("정답이에요 ✅ 해설을 확인해 보세요");
-    else toast("아쉬워요 ❌ 해설에서 포인트를 확인하세요");
   });
 
   /* ── 발음 (Web Speech API) ───────────── */
@@ -884,13 +985,29 @@ window.SETS = [
     return exact || near || any || null;
   }
 
+  function clearHighlight() {
+    Array.prototype.forEach.call(document.querySelectorAll(".bubble.is-speaking"), function (b) {
+      b.classList.remove("is-speaking");
+    });
+  }
+
+  function haltRoleplay() {
+    rpToken++;
+    var was = false;
+    Object.keys(rpUI).forEach(function (k) { if (rpUI[k].playing) { rpUI[k].playing = false; was = true; } });
+    clearHighlight();
+    return was;
+  }
+
   function speak(text, btn, lang) {
     if (!synth || typeof window.SpeechSynthesisUtterance !== "function") {
-      toast("이 브라우저는 음성 재생을 지원하지 않아요. 사전 ↗에서 들어 보세요.");
+      toast("이 브라우저는 음성 재생을 지원하지 않아요. 작은 발음 버튼을 잠시 꺼 두세요.");
       return;
     }
     try {
+      var was = haltRoleplay();
       synth.cancel();
+      if (was) render();
       var u = new window.SpeechSynthesisUtterance(text);
       var v = pickVoice(lang);
       u.lang = (v && v.lang) ? v.lang : (lang || "en-US");
@@ -902,14 +1019,147 @@ window.SETS = [
       u.onend = u.onerror = function () { if (btn) btn.classList.remove("is-speaking"); };
       synth.speak(u);
     } catch (err) {
-      toast("음성을 재생하지 못했어요. 사전 ↗에서 들어 보세요.");
+      toast("음성을 재생하지 못했어요.");
     }
   }
 
+  /* ── 상황극 전체 듣기 ────────────────── */
+  function highlightBubble(id, idx) {
+    clearHighlight();
+    var rp = setsEl.querySelector('.rp[data-rp="' + String(id).replace(/"/g, "") + '"]');
+    if (!rp) return;
+    var b = rp.querySelector('.bubble[data-line="' + idx + '"]');
+    if (b) b.classList.add("is-speaking");
+  }
+
+  function stopRoleplay(id, silent) {
+    rpToken++;
+    var set = findSet(id);
+    var was = false;
+    if (set) {
+      var ui = getRpUI(set);
+      if (ui.playing) { ui.playing = false; was = true; }
+    }
+    clearHighlight();
+    if (synth) { try { synth.cancel(); } catch (e) {} }
+    if (!silent) {
+      if (was) render();
+      toast("재생을 멈췄어요");
+    }
+  }
+
+  function startRoleplay(id) {
+    var set = findSet(id);
+    if (!set || !set.roleplay) return;
+    if (!synth || typeof window.SpeechSynthesisUtterance !== "function") {
+      toast("이 브라우저는 음성 재생을 지원하지 않아요.");
+      return;
+    }
+    stopRoleplay(id, true);
+    var ui = getRpUI(set);
+    ui.playing = true;
+    var token = ++rpToken;
+    render();
+    var lines = set.roleplay.lines || [];
+    var i = 0;
+    var v = pickVoice("en-US");
+
+    function step() {
+      if (token !== rpToken || !getRpUI(set).playing) return;
+      if (i >= lines.length) {
+        getRpUI(set).playing = false;
+        clearHighlight();
+        render();
+        toast("상황극 재생 끝! 🎧");
+        return;
+      }
+      var idx = i;
+      highlightBubble(id, idx);
+      try {
+        var u = new window.SpeechSynthesisUtterance(lines[idx].en || "");
+        u.lang = v ? v.lang : "en-US";
+        if (v) u.voice = v;
+        u.rate = 0.92;
+        u.onend = function () { if (token === rpToken) { i++; setTimeout(step, 380); } };
+        u.onerror = function () { if (token === rpToken) { getRpUI(set).playing = false; clearHighlight(); render(); } };
+        synth.speak(u);
+      } catch (err) {
+        getRpUI(set).playing = false;
+        render();
+        toast("음성을 재생하지 못했어요.");
+      }
+    }
+    step();
+  }
+
+  /* ── 클릭 처리 (이벤트 위임) ─────────── */
   setsEl.addEventListener("click", function (e) {
-    var b = e.target.closest ? e.target.closest("[data-say]") : null;
-    if (!b) return;
-    speak(b.getAttribute("data-say"), b, b.getAttribute("data-lang"));
+    if (!e.target.closest) return;
+    var t = e.target;
+
+    var sc = t.closest("[data-sent-check]");
+    if (sc) {
+      var k = sc.getAttribute("data-sent-check");
+      if (sentState[k]) delete sentState[k]; else sentState[k] = 1;
+      persistSent();
+      render();
+      if (sentState[k]) toast("연습 완료로 체크했어요 ✅");
+      return;
+    }
+
+    var rc = t.closest("[data-rp-check]");
+    if (rc) {
+      var rk = rc.getAttribute("data-rp-check");
+      if (sentState[rk]) delete sentState[rk]; else sentState[rk] = 1;
+      persistSent();
+      render();
+      if (sentState[rk]) toast("상황극 연습 완료로 체크했어요 🎭");
+      return;
+    }
+
+    var cp = t.closest("[data-copy]");
+    if (cp) { copySentence(cp.getAttribute("data-copy"), cp); return; }
+
+    var rko = t.closest("[data-rp-ko]");
+    if (rko) {
+      var setId = rko.getAttribute("data-rp-ko");
+      var setKo = findSet(setId);
+      if (setKo) { var ui = getRpUI(setKo); ui.hideKo = !ui.hideKo; render(); }
+      return;
+    }
+
+    var rpl = t.closest("[data-rp-play]");
+    if (rpl) { startRoleplay(rpl.getAttribute("data-rp-play")); return; }
+
+    var rps = t.closest("[data-rp-stop]");
+    if (rps) { stopRoleplay(rps.getAttribute("data-rp-stop"), false); return; }
+
+    var retry = t.closest("[data-retry]");
+    if (retry) {
+      delete quizState[retry.getAttribute("data-retry")];
+      persistQuiz();
+      render();
+      return;
+    }
+
+    var opt = t.closest(".opt");
+    if (opt && !opt.disabled) {
+      var card = opt.closest(".q");
+      if (!card) return;
+      var qkey = card.getAttribute("data-q");
+      if (typeof quizState[qkey] === "number") return;
+      var ans = Number(card.getAttribute("data-ans"));
+      var pick = Number(opt.getAttribute("data-opt"));
+      quizState[qkey] = pick;
+      persistQuiz();
+      render();
+      if (pick === ans) toast("정답이에요 ✅ 해설을 확인해 보세요");
+      else toast("아쉬워요 ❌ 해설에서 포인트를 확인하세요");
+      return;
+    }
+
+    var say = t.closest("[data-say]");
+    if (say) { speak(say.getAttribute("data-say"), say, say.getAttribute("data-lang")); return; }
   });
 
   /* ── 토스트 ──────────────────────────── */
@@ -923,9 +1173,9 @@ window.SETS = [
 
   /* ── 초기화 ──────────────────────────── */
   document.getElementById("resetAll").addEventListener("click", function () {
-    if (!window.confirm("암기 체크와 문제 풀이 기록을 모두 지울까요?")) return;
-    memo = {}; quizState = {};
-    persistMemo(); persistQuiz();
+    if (!window.confirm("문장 연습 체크와 퀴즈 기록을 모두 지울까요?")) return;
+    sentState = {}; quizState = {};
+    persistSent(); persistQuiz();
     render();
     toast("기록을 초기화했어요");
   });
