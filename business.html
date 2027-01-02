@@ -440,6 +440,126 @@
 <script>
 window.SETS = [
   {
+    day: 2,
+    date: "2027-01-02",
+    topic: "미회신 리마인드와 정중한 팔로업",
+    subtopic: "답장이 없을 때 재요청하기 · 진행 상황 확인 · 기한 상기시키기",
+    points: [
+      {
+        t: "① 비난 대신 '확인차 여쭙는다'는 톤으로 시작",
+        b: "<b>Why haven't you replied?</b>처럼 따지는 뉘앙스는 피하고, <b>Just checking in on...</b>이나 <b>I wanted to follow up on...</b>으로 가볍게 스레드를 다시 올려 줍니다. 상대가 놓쳤을 가능성을 열어 두는 게 훨씬 답장률이 높아요."
+      },
+      {
+        t: "② 기한과 필요한 행동은 한 가지로 좁히기",
+        b: "단순히 \"확인 부탁드립니다\"보다 <b>Could you confirm by Tuesday noon so we can lock in the schedule?</b>처럼 <b>이유 + 정확한 시점 + 딱 하나의 요청</b>을 적어 주면 상대가 바로 처리할 수 있습니다."
+      }
+    ],
+    sentences: [
+      {
+        en: "Just checking in on the proposal I sent over on Wednesday—have you had a chance to take a look?",
+        ko: "수요일에 보내 드린 제안서 관련해서 확인차 연락드렸어요. 혹시 살펴보실 시간이 되셨을까요?",
+        tone: "표준·이메일",
+        when: "보낸 지 2~3일 지난 첫 번째 정중한 리마인드 이메일/메시지",
+        alt: "Quick nudge on Wednesday's proposal—any thoughts so far? (친한 동료·슬랙)"
+      },
+      {
+        en: "I wanted to gently follow up on the budget approval, as we're hoping to finalize the plan by Friday.",
+        ko: "금요일까지 계획을 확정하려고 해서 예산 승인 건을 조심스럽게 다시 여쭙습니다.",
+        tone: "정중·이메일",
+        when: "결재나 승인이 밀려 전체 일정에 영향을 줄 때",
+        alt: "Looping back on the budget approval—we'll need a green light by Friday to stay on track."
+      },
+      {
+        en: "To keep things moving on our end, could you confirm your preference by tomorrow at 3 PM?",
+        ko: "저희 쪽 작업을 이어 가기 위해, 내일 오후 3시까지 선호하시는 안을 확정해 주실 수 있을까요?",
+        tone: "정중·마감 요청",
+        when: "답장이 늦어져 다음 단계가 막혔을 때 구체적 기한 제시",
+        alt: "If you can let me know which option works by 3 PM tomorrow, I'll take it from there."
+      },
+      {
+        en: "I'm sure things are busy on your end, so please don't hesitate to let me know if you need more time.",
+        ko: "많이 바쁘실 텐데, 시간이 더 필요하시면 부담 없이 말씀해 주세요.",
+        tone: "배려·이메일",
+        when: "상대방을 배려하면서도 답장을 자연스럽게 끌어내고 싶을 때",
+        alt: "No rush if you're swamped—just let me know a realistic ETA when you get a sec."
+      },
+      {
+        en: "If I haven't heard back by Thursday, I'll proceed with Option A unless you'd prefer otherwise.",
+        ko: "목요일까지 별도 말씀이 없으시면, 다른 의견이 없으신 것으로 알고 A안으로 진행하겠습니다.",
+        tone: "단호·실무",
+        when: "여러 번 리마인드했는데도 회신이 없어 결정을 앞으로 밀어야 할 때",
+        alt: "Unless I hear otherwise by Thursday, I'll go ahead with Option A to keep the launch on schedule."
+      },
+      {
+        en: "Thanks in advance for getting back to me on this—really appreciate your help.",
+        ko: "바쁘신 중에도 회신해 주셔서 미리 감사드립니다. 정말 큰 도움이 됩니다.",
+        tone: "마무리·공통",
+        when: "리마인드 메일 끝에서 부담 없이 호의적으로 닫을 때",
+        alt: "Appreciate you taking a look whenever you get a chance!"
+      }
+    ],
+    roleplay: {
+      title: "1분기 런칭 예산 승인 리마인드하기",
+      setting: "민주(기획팀)가 사흘 전 보낸 Q1 런칭 예산안에 답이 없어, 마케팅팀 David에게 슬랙으로 팔로업하는 상황",
+      lines: [
+        { who: "Minju", role: "기획팀 · 나", en: "Hi David! Just checking in on the Q1 launch budget I sent over on Wednesday—have you had a chance to take a look?", ko: "안녕하세요 David! 수요일에 보내 드린 1분기 런칭 예산안 확인차 연락드렸어요. 혹시 살펴보실 시간이 되셨을까요?" },
+        { who: "David", role: "마케팅팀", en: "Hey Minju, so sorry for the delay! It's been a crazy week and that thread totally got buried.", ko: "안녕하세요 민주 님, 늦어서 정말 죄송해요! 이번 주가 너무 정신없어서 메시지가 완전히 묻혔네요." },
+        { who: "Minju", role: "기획팀 · 나", en: "No worries at all—I'm sure things are busy on your end. Do you think you could give it a quick review soon?", ko: "전혀 괜찮아요. 많이 바쁘실 거예요. 혹시 조만간 간단히 검토해 주실 수 있을까요?" },
+        { who: "David", role: "마케팅팀", en: "Yes, I can definitely prioritize it. When do you need the final sign-off?", ko: "네, 꼭 우선적으로 볼게요. 최종 승인은 언제까지 필요하신가요?" },
+        { who: "Minju", role: "기획팀 · 나", en: "To keep things moving on our end, could you confirm by tomorrow at 3 PM? We need to lock in the vendor quote by Friday.", ko: "저희 쪽 작업을 이어 가기 위해 내일 오후 3시까지 확정해 주실 수 있을까요? 금요일까지 업체 견적을 마무리해야 해서요." },
+        { who: "David", role: "마케팅팀", en: "Got it. I'll look at it first thing tomorrow morning and flag anything that needs adjusting.", ko: "알겠습니다. 내일 아침 첫 일정으로 확인하고 조정이 필요한 부분이 있으면 바로 공유할게요." },
+        { who: "Minju", role: "기획팀 · 나", en: "That would be great. If there's anything missing on my side, just let me know and I'll send it right over.", ko: "좋습니다. 제 쪽에서 빠진 자료가 있으면 바로 말씀해 주세요, 즉시 보내 드릴게요." },
+        { who: "David", role: "마케팅팀", en: "Will do. Thanks for the gentle nudge, Minju!", ko: "그럴게요. 부드럽게 리마인드해 줘서 고마워요, 민주 님!" }
+      ]
+    },
+    quiz: [
+      {
+        q: "보낸 지 사흘 지난 제안서에 답이 없을 때, 첫 리마인드 이메일의 도입으로 가장 자연스러운 표현은?",
+        opts: [
+          "Why didn't you reply to my Wednesday email?",
+          "Please read my email right now and respond.",
+          "Just checking in on the proposal I sent over on Wednesday—have you had a chance to take a look?",
+          "I already sent you this once, so don't forget it again."
+        ],
+        ans: 2,
+        exp: "첫 리마인드는 압박 대신 <b>Just checking in on...</b>으로 부드럽게 다시 꺼내 주는 게 답장률과 관계 모두에 가장 좋습니다."
+      },
+      {
+        q: "승인이 밀려 전체 일정이 지연될 것 같을 때, 기한과 이유를 함께 전하는 프로페셔널한 문장은?",
+        opts: [
+          "I wanted to gently follow up on the budget approval, as we're hoping to finalize the plan by Friday.",
+          "You're delaying everyone's work, so approve it today.",
+          "Whenever you feel like it, maybe check the budget sometime.",
+          "I have no idea when we need this, just checking."
+        ],
+        ans: 0,
+        exp: "<b>I wanted to gently follow up on...</b> 뒤에 <b>as we're hoping to finalize by Friday</b>처럼 이유와 기한을 붙이면 상대가 우선순위를 바로 이해합니다."
+      },
+      {
+        q: "두 번 리마인드했는데도 회신이 없어, 기본안(A안)으로 진행할 수밖에 없는 상황에 가장 알맞은 문장은?",
+        opts: [
+          "Never mind, I'll just cancel the whole project.",
+          "I guess you don't care about this decision.",
+          "Please tell me why you are ignoring my emails.",
+          "If I haven't heard back by Thursday, I'll proceed with Option A unless you'd prefer otherwise."
+        ],
+        ans: 3,
+        exp: "무작정 기다리기보다 <b>unless you'd prefer otherwise</b>로 열린 여지를 남기면서 기본 진행안과 기준 시점을 알려 주면 업무가 멈추지 않습니다."
+      },
+      {
+        q: "상대가 바쁠 걸 알면서도 부담 없이 회신 시점을 묻고 싶을 때 가장 어울리는 표현은?",
+        opts: [
+          "Drop everything and reply immediately.",
+          "I'm sure things are busy on your end, so please don't hesitate to let me know if you need more time.",
+          "You must not be working hard enough on my request.",
+          "This is your last warning before I escalate."
+        ],
+        ans: 1,
+        exp: "<b>I'm sure things are busy on your end</b>로 공감을 먼저 건네고 시간 조율 여지를 주면, 상대가 편하게 예상 회신 시점(ETA)을 답해 주기 쉽습니다."
+      }
+    ]
+  },
+  {
     day: 1,
     date: "2026-12-31",
     topic: "회의 일정 조율과 정중한 변경 요청",
